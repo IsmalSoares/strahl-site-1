@@ -19,7 +19,7 @@ BASE = {'teste': '/strahl-site-1/', 'local': '/', 'producao': '/'}[MODO]
 EXT = '.html' if MODO == 'local' else ''
 
 ROTAS = {
-    'home': '', 'cekton': 'linhas/tomadas-e-plugues-industriais', 'storm-block': 'linhas/storm-block', 'schuko': 'linhas/schuko',
+    'home': '', 'cekton': 'linhas/tomadas-e-plugues-industriais', 'storm-block': 'linhas/storm-block', 'data-block': 'linhas/data-block', 'schuko': 'linhas/schuko',
     'mining-termoplastica': 'linhas/tomadas-e-plugues-mining-block',
     'mining-ultrarresistente': 'linhas/tomadas-e-plugues-mining-block/ultrarresistente',
     'mining-aluminio': 'linhas/tomadas-e-plugues-mining-block/carcaca-de-aluminio',
@@ -50,6 +50,7 @@ SEO = {
     'cursos': ('Cursos e Treinamentos | STRAHL', 'Cursos e treinamentos STRAHL sobre caixas em policarbonato, padrões de entrada e tomadas industriais. Envie a sua sugestão de tema.'),
     'cekton': ('Tomadas e Plugues Industriais Cekton | STRAHL', None),
     'storm-block': ('Tomadas e Plugues Industriais IP67 Storm Block | STRAHL', None),
+    'data-block': ('Plugues e Acoplamentos para Data Centers IP67 Data Block | STRAHL', None),
     'schuko': ('Tomadas e Plugues Schuko, Padrão Alemão | STRAHL', None),
     'mining-termoplastica': ('Tomadas e Plugues Mining Block com Bloqueio Mecânico | STRAHL', None),
     'mining-ultrarresistente': ('Mining Block Ultrarresistente 16A a 63A | STRAHL', None),

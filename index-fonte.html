@@ -14,7 +14,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;600;700;800;900&family=Barlow:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/main.css?v=20261107f">
+<link rel="stylesheet" href="assets/css/main.css?v=20261130e">
 <!-- Schema.org: dados estruturados para buscas e AI Overviews -->
 <script type="application/ld+json">
 {
@@ -51,6 +51,7 @@
         <div class="dropdown-panel">
           <a onclick="goTo('cekton')" class="active-sub" href="javascript:void(0)">Linha Cekton</a>
           <a onclick="goTo('storm-block')" href="javascript:void(0)">Linha Storm Block</a>
+          <a onclick="goTo('data-block')" href="javascript:void(0)">Linha Data Block · Data Centers</a>
           <div class="dropdown-sub-wrap">
             <a class="dropdown-sub-trigger" href="javascript:void(0)">Linha Mining Block <img src="assets/images/icons/chevron_right.svg" class="icon icon-navy" style="width:24px;height:24px"></a>
             <div class="dropdown-sub-panel">
@@ -149,6 +150,7 @@
       <div class="mobile-nav-group-bd">
         <a class="mobile-nav-link" href="javascript:void(0)" onclick="goTo('cekton')">Linha Cekton <img src="assets/images/icons/chevron_right.svg" class="icon icon-navy" style="width:20px;height:20px"></a>
         <a class="mobile-nav-link" href="javascript:void(0)" onclick="goTo('storm-block')">Linha Storm Block <img src="assets/images/icons/chevron_right.svg" class="icon icon-navy" style="width:20px;height:20px"></a>
+        <a class="mobile-nav-link" href="javascript:void(0)" onclick="goTo('data-block')">Linha Data Block · Data Centers <img src="assets/images/icons/chevron_right.svg" class="icon icon-navy" style="width:20px;height:20px"></a>
 
         <!-- Sub-grupo: Mining Block -->
         <div class="mobile-nav-group" id="mnav-mining">
@@ -848,6 +850,33 @@
     </div>
   </section>
 
+  <!-- ── 4b. DESTAQUE: LINHA DATA BLOCK (data centers) ── -->
+  <section class="hn-ur hn-db">
+    <div class="container">
+      <div class="hn-ur-grid">
+        <div>
+          <img src="assets/images/data-block/logo-linha-data-block-branco.png" alt="Linha Data Block" class="hn-db-logo" loading="lazy">
+          <span class="hn-badge">Nova linha · Data centers</span>
+          <h2>Plugues e acoplamentos para <span>data centers</span></h2>
+          <p class="hn-ur-lead">Data centers de nuvem e de Inteligência Artificial trabalham em carga máxima, 24 horas por dia. A Linha Data Block tem contatos com banho de prata, que conduzem melhor e aquecem menos, e grau de proteção IP67 em toda a linha. De 16A a 250A, para data centers Tier III e IV.</p>
+          <div class="hn-proofs">
+            <div class="hn-proof"><strong>Banho de prata</strong><span>Menos resistência no contato e menos calor em operação contínua.</span></div>
+            <div class="hn-proof"><strong>IP67</strong><span>Protegida contra poeira, condensação e vazamentos da refrigeração.</span></div>
+            <div class="hn-proof"><strong>16A a 250A</strong><span>Plugues e acoplamentos com 3, 4 ou 5 polos, de 24V a 690V.</span></div>
+            <div class="hn-proof"><strong>Anel de compressão</strong><span>Pino e bucha firmes, com parafusos em aço inox.</span></div>
+          </div>
+          <div class="hn-hero-actions" style="margin-top:0">
+            <button class="btn-primary" onclick="goTo('data-block')">CONHEÇA A LINHA <img src="assets/images/icons/arrow_forward.svg" class="icon icon-white" style="width:18px;height:18px"></button>
+            <button class="btn-secondary" onclick="abrirKitTecnico('Linha Data Block')">SOLICITAR KIT TÉCNICO</button>
+          </div>
+        </div>
+        <a class="hn-db-foto" href="javascript:void(0)" onclick="goTo('data-block')">
+          <img src="assets/images/data-block/fusao-data-block.jpg" alt="Plugue e acoplamento Data Block IP67 para data centers" loading="lazy">
+        </a>
+      </div>
+    </div>
+  </section>
+
   <!-- ── 5. TOMADAS E PLUGUES INDUSTRIAIS (todas as linhas) + FORNECIMENTO PARA FABRICANTES (OEM) ── -->
   <section class="py-section" id="hn-tomadas">
     <div class="container">
@@ -855,7 +884,7 @@
         <div>
           <div class="section-label">Tomadas e plugues industriais</div>
           <h2 class="section-title">A escolha certa em tomadas e plugues industriais</h2>
-          <p>A STRAHL fabrica tomadas e plugues industriais há 40 anos, em São Paulo. São quatro linhas, de 16A a 630A, desenvolvidas para o que acontece no chão de fábrica: água, poeira, impacto, vibração e manobra sob carga.</p>
+          <p>A STRAHL fabrica tomadas e plugues industriais há 40 anos, em São Paulo. São cinco linhas, de 16A a 630A, desenvolvidas para o que acontece no chão de fábrica e nas salas elétricas: água, poeira, impacto, vibração, manobra sob carga e operação contínua.</p>
           <p>Quem especifica STRAHL compra de quem projeta, fabrica e testa o produto no Brasil. Por isso a reposição chega rápido, a garantia é atendida pelo próprio fabricante e a engenharia acompanha o projeto do começo ao fim.</p>
         </div>
         <ul class="hn-tom-motivos">
@@ -875,6 +904,10 @@
         <a class="hn-tom-card" href="javascript:void(0)" onclick="goTo('storm-block')">
           <span class="hn-tom-img"><img src="assets/images/Storm%20Block/4575W.jpg" alt="Linha IP67 Storm Block®" loading="lazy"></span>
           <span class="hn-tom-body"><span class="hn-tom-tag">Linha IP67</span><strong>Storm Block®</strong><span class="hn-tom-dest">IP67 em toda a linha, com parafusos inox e prensa-cabo tipo pinça.</span><span class="hn-tom-spec">16A a 200A · negativos e containers</span></span>
+        </a>
+        <a class="hn-tom-card" href="javascript:void(0)" onclick="goTo('data-block')">
+          <span class="hn-tom-img"><img src="assets/images/data-block/produto-acoplamento.jpg" alt="Linha Data Block® para data centers" loading="lazy"></span>
+          <span class="hn-tom-body"><span class="hn-tom-tag">Data centers</span><strong>Data Block®</strong><span class="hn-tom-dest">Contatos com banho de prata para operação contínua 24h × 7.</span><span class="hn-tom-spec">16A a 250A · IP67</span></span>
         </a>
         <a class="hn-tom-card" href="javascript:void(0)" onclick="goTo('mining-termoplastica')">
           <span class="hn-tom-img"><img src="assets/images/mining/bm_tomada_sobrepor.jpg" alt="Mining Block® Bloqueio Mecânico" loading="lazy"></span>
@@ -2440,7 +2473,7 @@
         <div class="section-label">Compare as linhas</div>
         <h2 class="section-title" style="margin-bottom:8px">Qual linha de tomadas e plugues escolher?</h2>
         <div style="width:56px;height:3px;background:var(--red);margin:0 auto"></div>
-        <p>A STRAHL tem quatro linhas de tomadas e plugues. Veja qual combina com a corrente e o ambiente da sua aplicação.</p>
+        <p>A STRAHL tem cinco linhas de tomadas e plugues. Veja qual combina com a corrente e o ambiente da sua aplicação.</p>
       </div>
       <div style="overflow-x:auto;-webkit-overflow-scrolling:touch">
         <table class="cat-spec-table lr-compare">
@@ -2448,6 +2481,7 @@
           <tbody>
               <tr class="lr-current"><td><strong>Cekton</strong></td><td>16A a 200A</td><td>IP44 e IP67</td><td>Uso industrial geral, máquinas, obras e extensões</td><td><strong>Você está aqui</strong></td></tr>
               <tr><td><strong>Storm Block</strong></td><td>16A a 200A</td><td>IP67 em toda a linha</td><td>Áreas com água, umidade e contaminantes: portos, usinas, saneamento</td><td><a onclick="goTo('storm-block')">Ver linha →</a></td></tr>
+              <tr><td><strong>Data Block</strong></td><td>16A a 250A</td><td>IP67 · contatos com banho de prata</td><td>Data centers, salas de IA, PDUs, geradores e UPS em operação contínua</td><td><a onclick="goTo('data-block')">Ver linha →</a></td></tr>
               <tr><td><strong>Mining Block</strong></td><td>16A a 630A</td><td>IP67 · bloqueio mecânico</td><td>Mineração e indústria pesada, com proteção contra manobra em carga (NR10)</td><td><a onclick="goTo('mining-termoplastica')">Ver linha →</a></td></tr>
               <tr><td><strong>Schuko</strong></td><td>16A · 250V</td><td>IP44</td><td>Equipamentos com plugue padrão alemão (DIN 49440/41)</td><td><a onclick="goTo('schuko')">Ver linha →</a></td></tr>
           </tbody>
@@ -3900,7 +3934,7 @@
         <div class="section-label">Compare as linhas</div>
         <h2 class="section-title" style="margin-bottom:8px">Qual linha de tomadas e plugues escolher?</h2>
         <div style="width:56px;height:3px;background:var(--red);margin:0 auto"></div>
-        <p>A STRAHL tem quatro linhas de tomadas e plugues. Veja qual combina com a corrente e o ambiente da sua aplicação.</p>
+        <p>A STRAHL tem cinco linhas de tomadas e plugues. Veja qual combina com a corrente e o ambiente da sua aplicação.</p>
       </div>
       <div style="overflow-x:auto;-webkit-overflow-scrolling:touch">
         <table class="cat-spec-table lr-compare">
@@ -3908,6 +3942,7 @@
           <tbody>
               <tr><td><strong>Cekton</strong></td><td>16A a 200A</td><td>IP44 e IP67</td><td>Uso industrial geral, máquinas, obras e extensões</td><td><a onclick="goTo('cekton')">Ver linha →</a></td></tr>
               <tr class="lr-current"><td><strong>Storm Block</strong></td><td>16A a 200A</td><td>IP67 em toda a linha</td><td>Áreas com água, umidade e contaminantes: portos, usinas, saneamento</td><td><strong>Você está aqui</strong></td></tr>
+              <tr><td><strong>Data Block</strong></td><td>16A a 250A</td><td>IP67 · contatos com banho de prata</td><td>Data centers, salas de IA, PDUs, geradores e UPS em operação contínua</td><td><a onclick="goTo('data-block')">Ver linha →</a></td></tr>
               <tr><td><strong>Mining Block</strong></td><td>16A a 630A</td><td>IP67 · bloqueio mecânico</td><td>Mineração e indústria pesada, com proteção contra manobra em carga (NR10)</td><td><a onclick="goTo('mining-termoplastica')">Ver linha →</a></td></tr>
               <tr><td><strong>Schuko</strong></td><td>16A · 250V</td><td>IP44</td><td>Equipamentos com plugue padrão alemão (DIN 49440/41)</td><td><a onclick="goTo('schuko')">Ver linha →</a></td></tr>
           </tbody>
@@ -4101,6 +4136,747 @@
   </footer>
 
 </div><!-- /page-storm-block -->
+
+
+<!-- ══════════════ PAGE: DATA BLOCK ══════════════
+     Fonte: catálogo Linha_DATA_BLOCK-web.pdf (assets/images/data-block/, não publicado).
+     No site: só plugues e acoplamentos de 16A a 250A. Gerado por build_datablock.py. -->
+<div class="page" id="page-data-block">
+
+  <!-- Breadcrumb -->
+  <div class="breadcrumb">
+    <div class="breadcrumb-inner">
+      <span onclick="goTo('home')">Home</span>
+      <span class="sep">/</span>
+      <span>Tomadas e Plugues</span>
+      <span class="sep">/</span>
+      <span class="current">Linha Data Block</span>
+    </div>
+  </div>
+
+  <!-- HERO -->
+  <div class="linha-hero db-hero">
+    <div class="linha-hero-bg">
+      <img src="assets/images/data-block/datacenter-corredor.jpg" alt="Corredor de racks em data center">
+    </div>
+    <div class="container">
+      <div class="linha-hero-inner">
+        <div>
+          <img src="assets/images/data-block/logo-linha-data-block-branco.png" alt="Linha Data Block" class="db-hero-logo">
+          <div class="serie-tag">16A a 250A · IP67 · Operação contínua 24h × 7</div>
+          <h1>Plugues e Acoplamentos<br>para <span>Data Centers</span></h1>
+          <p class="desc">Plugues e acoplamentos industriais para data centers, de 16A a 250A, com contatos em banho de prata e grau de proteção IP67. Desenvolvida para data centers Tier III e IV e salas de Inteligência Artificial.</p>
+          <div class="kit-grupo"><button class="btn-primary kit-btn" onclick="abrirKitTecnico('Linha Data Block')">SOLICITAR KIT TÉCNICO <img src="assets/images/icons/arrow_forward.svg" class="icon icon-white" style="width:18px;height:18px"></button><p class="kit-nota">Precisa de DWG, datasheet ou de um dado técnico que ainda não está no site? Nossa equipe técnica envia para você.</p></div>
+        </div>
+        <div class="linha-hero-img">
+          <div class="linha-hero-img-card">
+            <img src="assets/images/data-block/Data-Block-Plugue-e-Acoplamento-Azul.jpg" alt="Plugue e acoplamento Data Block IP67 STRAHL">
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- COMPONENTS STRIP -->
+  <div class="components-strip">
+    <div class="container">
+      <div class="comp-strip-inner">
+        <div class="comp-item"><span class="comp-num">01</span><div><div class="comp-lbl">Contatos com Banho de Prata</div></div></div>
+        <div style="width:1px;height:40px;background:var(--gray-border)"></div>
+        <div class="comp-item"><span class="comp-num">02</span><div><div class="comp-lbl">Anel de Compressão</div></div></div>
+        <div style="width:1px;height:40px;background:var(--gray-border)"></div>
+        <div class="comp-item"><span class="comp-num">03</span><div><div class="comp-lbl">Vedação IP67</div></div></div>
+        <div style="width:1px;height:40px;background:var(--gray-border)"></div>
+        <div class="comp-item"><span class="comp-num">04</span><div><div class="comp-lbl">Parafusos Inox</div></div></div>
+        <div style="width:1px;height:40px;background:var(--gray-border)"></div>
+        <div class="comp-item"><span class="comp-num">05</span><div><div class="comp-lbl">Prensa-Cabo Pinça</div></div></div>
+        <div style="width:1px;height:40px;background:var(--gray-border)"></div>
+        <div class="comp-item"><span class="comp-num">06</span><div><div class="comp-lbl">16A a 250A</div></div></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── CONTEÚDO RICO: RESUMO DA LINHA ── -->
+  <section class="py-section" style="background:var(--white)">
+    <div class="container">
+      <div class="lr-summary">
+        <div>
+          <div class="section-label">Sobre a linha</div>
+          <h2>O que é a Linha Data Block?</h2>
+          <p>Data centers de nuvem e de Inteligência Artificial trabalham em carga máxima, 24 horas por dia, 7 dias por semana. Cada conexão elétrica é um ponto crítico: um contato que aquece pode virar uma parada. A Linha Data Block® é a linha de plugues e acoplamentos industriais da STRAHL para esse ambiente, de 16A a 250A, com 3, 4 ou 5 polos. Os códigos têm o sufixo DB.</p>
+          <p>De 16A a 200A a construção é a mesma da Linha Storm Block, com contatos de latão que recebem banho de prata no lugar do níquel. A versão de 250A segue a Mining Block Carcaça de Alumínio, com contatos em cobre eletrolítico e banho de prata. Toda a linha tem grau de proteção IP67, anel de compressão nas buchas, parafusos em aço inox e prensa-cabo tipo pinça.</p>
+          <button class="btn-primary" style="margin-top:8px" onclick="abrirKitTecnico('Linha Data Block')">SOLICITAR KIT TÉCNICO <img src="assets/images/icons/arrow_forward.svg" class="icon icon-white" style="width:18px;height:18px"></button>
+          <p class="kit-nota">Precisa de DWG, datasheet ou de um dado técnico que ainda não está no site? Nossa equipe técnica envia para você.</p>
+        </div>
+        <div class="lr-facts">
+          <h3>Em resumo</h3>
+          <dl>
+            <dt>Correntes</dt><dd>16A · 32A · 63A · 125A · 200A · 250A</dd>
+            <dt>Polos</dt><dd>2P+T · 3P+T · 3P+N+T</dd>
+            <dt>Tensão</dt><dd>24V a 690V</dd>
+            <dt>Proteção</dt><dd>IP67 em toda a linha</dd>
+            <dt>Produtos</dt><dd>Plugue · acoplamento</dd>
+            <dt>Contatos 16A a 200A</dt><dd>Latão com banho de prata, com anel de compressão nas buchas</dd>
+            <dt>Contatos 250A</dt><dd>Cobre eletrolítico com banho de prata</dd>
+            <dt>Fixação</dt><dd>Parafusos em aço inox · prensa-cabo tipo pinça</dd>
+            <dt>Normas</dt><dd>NBR IEC 60309 · CEE 17 · VDE 0623</dd>
+            <dt>Regime</dt><dd>Operação contínua 24h × 7</dd>
+          </dl>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TIER III -->
+  <section class="db-tier">
+    <div class="db-tier-img"><img src="assets/images/data-block/data-center-corredor.jpg" alt="Corredor de racks em data center" loading="lazy"></div>
+    <div class="db-tier-body">
+      <div class="section-label" style="color:#5ec8ff">Classificação Tier III do Uptime Institute</div>
+      <h2>A segurança dos seus dados começa na energia</h2>
+      <p>Um data center Tier III é mantido simultaneamente: qualquer componente pode passar por manutenção sem desligar a operação, com redundância N+1 e mais de um caminho de energia. A Linha Data Block foi pensada para esse padrão, com engate rápido e seguro para trocar e manobrar circuitos sem improviso.</p>
+      <div class="db-tier-num">
+        <div><strong>99,982%</strong><span>disponibilidade</span></div>
+        <div><strong>N+1</strong><span>redundância</span></div>
+        <div><strong>≤ 1,6 h</strong><span>de parada por ano</span></div>
+      </div>
+      <p class="db-tier-fonte">Fonte: Uptime Institute (uptimeinstitute.com)</p>
+    </div>
+  </section>
+
+  <!-- DIFERENCIAIS -->
+  <section class="py-section diferenciais-section">
+    <div class="container">
+      <div style="display:flex;align-items:center;gap:16px;margin-bottom:40px">
+        <div style="width:4px;height:32px;background:var(--red);border-radius:2px"></div>
+        <div class="section-title" style="margin-bottom:0">Diferenciais Data Block</div>
+      </div>
+      <div class="db-difs">
+        <div class="db-dif">
+          <span class="db-dif-ico"><img src="assets/images/icons/water_drop.svg" class="icon icon-white" alt=""></span>
+          <div><h3>IP67 em toda a linha</h3><p>Totalmente protegida contra poeira e contra imersão temporária. Resiste a vazamentos da refrigeração, condensação e lavagem.</p></div>
+        </div>
+        <div class="db-dif">
+          <span class="db-dif-ico"><img src="assets/images/icons/bolt.svg" class="icon icon-white" alt=""></span>
+          <div><h3>Contatos com banho de prata</h3><p>A prata é o metal de maior condutividade elétrica: menos resistência no contato, menos calor e mais vida útil.</p></div>
+        </div>
+        <div class="db-dif">
+          <span class="db-dif-ico"><img src="assets/images/icons/shield.svg" class="icon icon-white" alt=""></span>
+          <div><h3>Baixo aquecimento em 24h × 7</h3><p>O anel de compressão mantém o pino e a bucha firmes, com baixa elevação de temperatura em operação contínua.</p></div>
+        </div>
+        <div class="db-dif">
+          <span class="db-dif-ico"><img src="assets/images/icons/lock.svg" class="icon icon-white" alt=""></span>
+          <div><h3>Parafusos em aço inox</h3><p>Não oxidam e mantêm o aperto dos terminais ao longo dos anos, o que evita mau contato e pontos quentes.</p></div>
+        </div>
+        <div class="db-dif">
+          <span class="db-dif-ico"><img src="assets/images/icons/electrical_services.svg" class="icon icon-white" alt=""></span>
+          <div><h3>Engate codificado</h3><p>Posição horária por tensão conforme a NBR IEC 60309: um equipamento não se conecta ao circuito de tensão errada.</p></div>
+        </div>
+        <div class="db-dif">
+          <span class="db-dif-ico"><img src="assets/images/icons/verified_user.svg" class="icon icon-white" alt=""></span>
+          <div><h3>Fabricação nacional · ISO 9001</h3><p>Fabricada em São Paulo, com pronta entrega, suporte técnico da fábrica e projetos especiais.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DESTAQUE: BANHO DE PRATA -->
+  <section class="py-section" style="background:var(--white)">
+    <div class="container">
+      <div class="db-prata">
+        <div class="db-prata-img"><img src="assets/images/data-block/contato-banho-prata-ret.jpg" alt="Buchas de contato com banho de prata da Linha Data Block" loading="lazy"></div>
+        <div>
+          <div class="section-label">Destaques técnicos</div>
+          <h2 class="section-title" style="margin-bottom:16px">O contato que trabalha frio</h2>
+          <ul class="hn-list">
+            <li><strong>Banho de prata</strong> nos pinos e nas buchas de contato. De 16A a 200A sobre latão; em 250A sobre cobre eletrolítico.</li>
+            <li><strong>Anel de compressão</strong> nas buchas, que mantém pressão constante entre pino e bucha.</li>
+            <li><strong>Parafusos em aço inox</strong>, com fixação firme e sem oxidação.</li>
+            <li><strong>Prensa-cabo tipo pinça</strong>, que fixa o cabo e mantém a vedação IP67.</li>
+            <li><strong>Contato piloto</strong> nos plugues a partir de 63A.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SELEÇÃO: PLUGUES E ACOPLAMENTOS -->
+  <section class="py-section selection-section">
+    <div class="container">
+      <div class="mining-series-nav" style="margin-bottom:40px">
+        <div class="container" style="padding:0">
+          <div class="mining-series-inner">
+            <span class="mining-series-lbl">Tipo:</span>
+            <a class="mining-series-btn active" onclick="dbTab(this,'plugues')" href="javascript:void(0)">Plugues</a>
+            <a class="mining-series-btn" onclick="dbTab(this,'acoplamentos')" href="javascript:void(0)">Acoplamentos</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="db-panel" id="db-plugues">
+        <div class="sb-topo" style="display:flex;align-items:center;gap:24px;background:var(--gray-bg);border:1px solid var(--gray-border);border-radius:8px;padding:20px 28px;margin-bottom:32px">
+          <div class="sb-topo-fotos" style="display:flex;gap:10px;flex-shrink:0;flex-wrap:wrap">
+            <div style="width:130px;height:130px;background:#fff;border-radius:6px;overflow:hidden;border:1px solid var(--gray-border)">
+              <img src="assets/images/data-block/produto-plugue.jpg" alt="Plugue industrial Data Block IP67" style="width:100%;height:100%;object-fit:contain;padding:8px" loading="lazy">
+            </div>
+          </div>
+          <div>
+            <div style="font-family:'Barlow Condensed',sans-serif;font-size:12px;font-weight:700;color:var(--red);text-transform:uppercase;letter-spacing:.1em;margin-bottom:6px">Plugues · Série DB · IP67</div>
+            <h3 style="font-size:20px;color:var(--navy);margin-bottom:8px;font-family:'Barlow Condensed',sans-serif;font-weight:700">Plugues Industriais Data Block</h3>
+            <p style="font-size:13px;color:var(--text-muted);line-height:1.5;margin:0">Com prensa-cabo tipo pinça, engate firme e vedação IP67 para a alimentação de racks e PDUs. Contatos com banho de prata. A partir de 63A os plugues têm contato piloto. De 16A a 250A, com 3, 4 ou 5 polos.</p>
+          </div>
+        </div>
+
+        <div class="ip-block">
+          <div class="ip-header">
+            <div>
+              <h3>Seleção de Plugues · Série DB · IP67</h3>
+              <p>NBR IEC 60309 / CEE 17 / VDE 0623 · Sufixo DB = Linha Data Block</p>
+            </div>
+            <div class="ip-badge red">Grau de Proteção IP67</div>
+          </div>
+          <div class="ampere-block">
+            <div class="ampere-label">Versão 16A</div>
+            <table class="sel-table">
+              <thead><tr><th>Polos</th><th><span class="v-violet">24V</span></th><th><span class="v-yellow">110/130V</span></th><th><span class="v-blue">200/250V</span></th><th><span class="v-red">380/415V</span></th><th><span class="v-black">480/500V</span></th><th><span class="v-red">440/460V</span></th><th><span class="v-black">600/690V</span></th></tr></thead>
+              <tbody>
+                <tr><td>3 (2P+T)</td><td><a class="sku" href="#">3072DB</a></td><td><a class="sku" href="#">3074DB</a></td><td><a class="sku" href="#">3076DB</a></td><td><a class="sku" href="#">3079DB</a></td><td><a class="sku" href="#">3077DB</a></td><td><a class="sku" href="#">30711DB</a></td><td><a class="sku" href="#">3075DB</a></td></tr>
+                <tr><td>4 (3P+T)</td><td><a class="sku" href="#">4072DB</a></td><td><a class="sku" href="#">4074DB</a></td><td><a class="sku" href="#">4076DB</a></td><td><a class="sku" href="#">4079DB</a></td><td><a class="sku" href="#">4077DB</a></td><td><a class="sku" href="#">40711DB</a></td><td><a class="sku" href="#">4075DB</a></td></tr>
+                <tr><td>5 (3P+N+T)</td><td><a class="sku" href="#">5072DB</a></td><td><a class="sku" href="#">5074DB</a></td><td><a class="sku" href="#">5076DB</a></td><td><a class="sku" href="#">5079DB</a></td><td><a class="sku" href="#">5077DB</a></td><td><a class="sku" href="#">50711DB</a></td><td><a class="sku" href="#">5075DB</a></td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="ampere-block">
+            <div class="ampere-label">Versão 32A</div>
+            <table class="sel-table">
+              <thead><tr><th>Polos</th><th><span class="v-violet">24V</span></th><th><span class="v-yellow">110/130V</span></th><th><span class="v-blue">200/250V</span></th><th><span class="v-red">380/415V</span></th><th><span class="v-black">480/500V</span></th><th><span class="v-red">440/460V</span></th><th><span class="v-black">600/690V</span></th></tr></thead>
+              <tbody>
+                <tr><td>3 (2P+T)</td><td><a class="sku" href="#">3272DB</a></td><td><a class="sku" href="#">3274DB</a></td><td><a class="sku" href="#">3276DB</a></td><td><a class="sku" href="#">3279DB</a></td><td><a class="sku" href="#">3277DB</a></td><td><a class="sku" href="#">32711DB</a></td><td><a class="sku" href="#">3275DB</a></td></tr>
+                <tr><td>4 (3P+T)</td><td><a class="sku" href="#">4272DB</a></td><td><a class="sku" href="#">4274DB</a></td><td><a class="sku" href="#">4276DB</a></td><td><a class="sku" href="#">4279DB</a></td><td><a class="sku" href="#">4277DB</a></td><td><a class="sku" href="#">42711DB</a></td><td><a class="sku" href="#">4275DB</a></td></tr>
+                <tr><td>5 (3P+N+T)</td><td><a class="sku" href="#">5272DB</a></td><td><a class="sku" href="#">5274DB</a></td><td><a class="sku" href="#">5276DB</a></td><td><a class="sku" href="#">5279DB</a></td><td><a class="sku" href="#">5277DB</a></td><td><a class="sku" href="#">52711DB</a></td><td><a class="sku" href="#">5275DB</a></td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="ampere-block">
+            <div class="ampere-label">Versão 63A</div>
+            <table class="sel-table">
+              <thead><tr><th>Polos</th><th><span class="v-violet">24V</span></th><th><span class="v-yellow">110/130V</span></th><th><span class="v-blue">200/250V</span></th><th><span class="v-red">380/415V</span></th><th><span class="v-black">480/500V</span></th><th><span class="v-red">440/460V</span></th><th><span class="v-black">600/690V</span></th></tr></thead>
+              <tbody>
+                <tr><td>3 (2P+T)</td><td><a class="sku" href="#">3572DB</a></td><td><a class="sku" href="#">3574DB</a></td><td><a class="sku" href="#">3576DB</a></td><td><a class="sku" href="#">3579DB</a></td><td><a class="sku" href="#">3577DB</a></td><td><a class="sku" href="#">35711DB</a></td><td><a class="sku" href="#">3575DB</a></td></tr>
+                <tr><td>4 (3P+T)</td><td><a class="sku" href="#">4572DB</a></td><td><a class="sku" href="#">4574DB</a></td><td><a class="sku" href="#">4576DB</a></td><td><a class="sku" href="#">4579DB</a></td><td><a class="sku" href="#">4577DB</a></td><td><a class="sku" href="#">45711DB</a></td><td><a class="sku" href="#">4575DB</a></td></tr>
+                <tr><td>5 (3P+N+T)</td><td><a class="sku" href="#">5572DB</a></td><td><a class="sku" href="#">5574DB</a></td><td><a class="sku" href="#">5576DB</a></td><td><a class="sku" href="#">5579DB</a></td><td><a class="sku" href="#">5577DB</a></td><td><a class="sku" href="#">55711DB</a></td><td><a class="sku" href="#">5575DB</a></td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="ampere-block">
+            <div class="ampere-label">Versão 125A</div>
+            <table class="sel-table">
+              <thead><tr><th>Polos</th><th><span class="v-violet">24V</span></th><th><span class="v-yellow">110/130V</span></th><th><span class="v-blue">200/250V</span></th><th><span class="v-red">380/415V</span></th><th><span class="v-black">480/500V</span></th><th><span class="v-red">440/460V</span></th><th><span class="v-black">600/690V</span></th></tr></thead>
+              <tbody>
+                <tr><td>3 (2P+T)</td><td><a class="sku" href="#">3672DB</a></td><td><a class="sku" href="#">3674DB</a></td><td><a class="sku" href="#">3676DB</a></td><td><a class="sku" href="#">3679DB</a></td><td><a class="sku" href="#">3677DB</a></td><td><a class="sku" href="#">36711DB</a></td><td><a class="sku" href="#">3675DB</a></td></tr>
+                <tr><td>4 (3P+T)</td><td><a class="sku" href="#">4672DB</a></td><td><a class="sku" href="#">4674DB</a></td><td><a class="sku" href="#">4676DB</a></td><td><a class="sku" href="#">4679DB</a></td><td><a class="sku" href="#">4677DB</a></td><td><a class="sku" href="#">46711DB</a></td><td><a class="sku" href="#">4675DB</a></td></tr>
+                <tr><td>5 (3P+N+T)</td><td><a class="sku" href="#">5672DB</a></td><td><a class="sku" href="#">5674DB</a></td><td><a class="sku" href="#">5676DB</a></td><td><a class="sku" href="#">5679DB</a></td><td><a class="sku" href="#">5677DB</a></td><td><a class="sku" href="#">56711DB</a></td><td><a class="sku" href="#">5675DB</a></td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="ampere-block">
+            <div class="ampere-label">Versão 200A</div>
+            <table class="sel-table">
+              <thead><tr><th>Polos</th><th><span class="v-violet">24V</span></th><th><span class="v-yellow">110/130V</span></th><th><span class="v-blue">200/250V</span></th><th><span class="v-red">380/415V</span></th><th><span class="v-black">480/500V</span></th><th><span class="v-red">440/460V</span></th><th><span class="v-black">600/690V</span></th></tr></thead>
+              <tbody>
+                <tr><td>3 (2P+T)</td><td><a class="sku" href="#">3872DB</a></td><td><a class="sku" href="#">3874DB</a></td><td><a class="sku" href="#">3876DB</a></td><td><a class="sku" href="#">3879DB</a></td><td><a class="sku" href="#">3877DB</a></td><td><a class="sku" href="#">38711DB</a></td><td><a class="sku" href="#">3875DB</a></td></tr>
+                <tr><td>4 (3P+T)</td><td><a class="sku" href="#">4872DB</a></td><td><a class="sku" href="#">4874DB</a></td><td><a class="sku" href="#">4876DB</a></td><td><a class="sku" href="#">4879DB</a></td><td><a class="sku" href="#">4877DB</a></td><td><a class="sku" href="#">48711DB</a></td><td><a class="sku" href="#">4875DB</a></td></tr>
+                <tr><td>5 (3P+N+T)</td><td><a class="sku" href="#">5872DB</a></td><td><a class="sku" href="#">5874DB</a></td><td><a class="sku" href="#">5876DB</a></td><td><a class="sku" href="#">5879DB</a></td><td><a class="sku" href="#">5877DB</a></td><td><a class="sku" href="#">58711DB</a></td><td><a class="sku" href="#">5875DB</a></td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="ampere-block">
+            <div class="ampere-label">Versão 250A · cobre eletrolítico com banho de prata</div>
+            <table class="sel-table">
+              <thead><tr><th>Polos</th><th><span class="v-violet">24V</span></th><th><span class="v-yellow">110/130V</span></th><th><span class="v-blue">200/250V</span></th><th><span class="v-red">380/415V</span></th><th><span class="v-black">480/500V</span></th><th><span class="v-red">440/460V</span></th><th><span class="v-black">600/690V</span></th></tr></thead>
+              <tbody>
+                <tr><td>3 (2P+T)</td><td><a class="sku" href="#">3972DB</a></td><td><a class="sku" href="#">3974DB</a></td><td><a class="sku" href="#">3976DB</a></td><td><a class="sku" href="#">3979DB</a></td><td><a class="sku" href="#">3977DB</a></td><td><a class="sku" href="#">39711DB</a></td><td><a class="sku" href="#">3975DB</a></td></tr>
+                <tr><td>4 (3P+T)</td><td><a class="sku" href="#">4972DB</a></td><td><a class="sku" href="#">4974DB</a></td><td><a class="sku" href="#">4976DB</a></td><td><a class="sku" href="#">4979DB</a></td><td><a class="sku" href="#">4977DB</a></td><td><a class="sku" href="#">49711DB</a></td><td><a class="sku" href="#">4975DB</a></td></tr>
+                <tr><td>5 (3P+N+T)</td><td><a class="sku" href="#">5972DB</a></td><td><a class="sku" href="#">5974DB</a></td><td><a class="sku" href="#">5976DB</a></td><td><a class="sku" href="#">5979DB</a></td><td><a class="sku" href="#">5977DB</a></td><td><a class="sku" href="#">59711DB</a></td><td><a class="sku" href="#">5975DB</a></td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+        <p style="font-size:11px;color:var(--text-light);margin-top:8px">* Para outras posições horárias (tensões) não listadas, consulte-nos.</p>
+      </div><!-- /db-plugues -->
+      <div class="db-panel" id="db-acoplamentos" style="display:none">
+        <div class="sb-topo" style="display:flex;align-items:center;gap:24px;background:var(--gray-bg);border:1px solid var(--gray-border);border-radius:8px;padding:20px 28px;margin-bottom:32px">
+          <div class="sb-topo-fotos" style="display:flex;gap:10px;flex-shrink:0;flex-wrap:wrap">
+            <div style="width:130px;height:130px;background:#fff;border-radius:6px;overflow:hidden;border:1px solid var(--gray-border)">
+              <img src="assets/images/data-block/produto-acoplamento.jpg" alt="Acoplamento industrial Data Block IP67" style="width:100%;height:100%;object-fit:contain;padding:8px" loading="lazy">
+            </div>
+          </div>
+          <div>
+            <div style="font-family:'Barlow Condensed',sans-serif;font-size:12px;font-weight:700;color:var(--red);text-transform:uppercase;letter-spacing:.1em;margin-bottom:6px">Acoplamentos · Série DB · IP67</div>
+            <h3 style="font-size:20px;color:var(--navy);margin-bottom:8px;font-family:'Barlow Condensed',sans-serif;font-weight:700">Acoplamentos Data Block</h3>
+            <p style="font-size:13px;color:var(--text-muted);line-height:1.5;margin:0">Extensões e interligações entre circuitos, cabo a cabo, com prensa-cabo tipo pinça e vedação IP67. Buchas com banho de prata e anel de compressão. De 16A a 250A.</p>
+          </div>
+        </div>
+
+        <div class="ip-block">
+          <div class="ip-header">
+            <div>
+              <h3>Seleção de Acoplamentos · Série DB · IP67</h3>
+              <p>NBR IEC 60309 / CEE 17 / VDE 0623 · Sufixo DB = Linha Data Block</p>
+            </div>
+            <div class="ip-badge red">Grau de Proteção IP67</div>
+          </div>
+          <div class="ampere-block">
+            <div class="ampere-label">Versão 16A</div>
+            <table class="sel-table">
+              <thead><tr><th>Polos</th><th><span class="v-violet">24V</span></th><th><span class="v-yellow">110/130V</span></th><th><span class="v-blue">200/250V</span></th><th><span class="v-red">380/415V</span></th><th><span class="v-black">480/500V</span></th><th><span class="v-red">440/460V</span></th><th><span class="v-black">600/690V</span></th></tr></thead>
+              <tbody>
+                <tr><td>3 (2P+T)</td><td><a class="sku" href="#">3052DB</a></td><td><a class="sku" href="#">3054DB</a></td><td><a class="sku" href="#">3056DB</a></td><td><a class="sku" href="#">3059DB</a></td><td><a class="sku" href="#">3057DB</a></td><td><a class="sku" href="#">30511DB</a></td><td><a class="sku" href="#">3055DB</a></td></tr>
+                <tr><td>4 (3P+T)</td><td><a class="sku" href="#">4052DB</a></td><td><a class="sku" href="#">4054DB</a></td><td><a class="sku" href="#">4056DB</a></td><td><a class="sku" href="#">4059DB</a></td><td><a class="sku" href="#">4057DB</a></td><td><a class="sku" href="#">40511DB</a></td><td><a class="sku" href="#">4055DB</a></td></tr>
+                <tr><td>5 (3P+N+T)</td><td><a class="sku" href="#">5052DB</a></td><td><a class="sku" href="#">5054DB</a></td><td><a class="sku" href="#">5056DB</a></td><td><a class="sku" href="#">5059DB</a></td><td><a class="sku" href="#">5057DB</a></td><td><a class="sku" href="#">50511DB</a></td><td><a class="sku" href="#">5055DB</a></td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="ampere-block">
+            <div class="ampere-label">Versão 32A</div>
+            <table class="sel-table">
+              <thead><tr><th>Polos</th><th><span class="v-violet">24V</span></th><th><span class="v-yellow">110/130V</span></th><th><span class="v-blue">200/250V</span></th><th><span class="v-red">380/415V</span></th><th><span class="v-black">480/500V</span></th><th><span class="v-red">440/460V</span></th><th><span class="v-black">600/690V</span></th></tr></thead>
+              <tbody>
+                <tr><td>3 (2P+T)</td><td><a class="sku" href="#">3252DB</a></td><td><a class="sku" href="#">3254DB</a></td><td><a class="sku" href="#">3256DB</a></td><td><a class="sku" href="#">3259DB</a></td><td><a class="sku" href="#">3257DB</a></td><td><a class="sku" href="#">32511DB</a></td><td><a class="sku" href="#">3255DB</a></td></tr>
+                <tr><td>4 (3P+T)</td><td><a class="sku" href="#">4252DB</a></td><td><a class="sku" href="#">4254DB</a></td><td><a class="sku" href="#">4256DB</a></td><td><a class="sku" href="#">4259DB</a></td><td><a class="sku" href="#">4257DB</a></td><td><a class="sku" href="#">42511DB</a></td><td><a class="sku" href="#">4255DB</a></td></tr>
+                <tr><td>5 (3P+N+T)</td><td><a class="sku" href="#">5252DB</a></td><td><a class="sku" href="#">5254DB</a></td><td><a class="sku" href="#">5256DB</a></td><td><a class="sku" href="#">5259DB</a></td><td><a class="sku" href="#">5257DB</a></td><td><a class="sku" href="#">52511DB</a></td><td><a class="sku" href="#">5255DB</a></td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="ampere-block">
+            <div class="ampere-label">Versão 63A</div>
+            <table class="sel-table">
+              <thead><tr><th>Polos</th><th><span class="v-violet">24V</span></th><th><span class="v-yellow">110/130V</span></th><th><span class="v-blue">200/250V</span></th><th><span class="v-red">380/415V</span></th><th><span class="v-black">480/500V</span></th><th><span class="v-red">440/460V</span></th><th><span class="v-black">600/690V</span></th></tr></thead>
+              <tbody>
+                <tr><td>3 (2P+T)</td><td><a class="sku" href="#">3552DB</a></td><td><a class="sku" href="#">3554DB</a></td><td><a class="sku" href="#">3556DB</a></td><td><a class="sku" href="#">3559DB</a></td><td><a class="sku" href="#">3557DB</a></td><td><a class="sku" href="#">35511DB</a></td><td><a class="sku" href="#">3555DB</a></td></tr>
+                <tr><td>4 (3P+T)</td><td><a class="sku" href="#">4552DB</a></td><td><a class="sku" href="#">4554DB</a></td><td><a class="sku" href="#">4556DB</a></td><td><a class="sku" href="#">4559DB</a></td><td><a class="sku" href="#">4557DB</a></td><td><a class="sku" href="#">45511DB</a></td><td><a class="sku" href="#">4555DB</a></td></tr>
+                <tr><td>5 (3P+N+T)</td><td><a class="sku" href="#">5552DB</a></td><td><a class="sku" href="#">5554DB</a></td><td><a class="sku" href="#">5556DB</a></td><td><a class="sku" href="#">5559DB</a></td><td><a class="sku" href="#">5557DB</a></td><td><a class="sku" href="#">55511DB</a></td><td><a class="sku" href="#">5555DB</a></td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="ampere-block">
+            <div class="ampere-label">Versão 125A</div>
+            <table class="sel-table">
+              <thead><tr><th>Polos</th><th><span class="v-violet">24V</span></th><th><span class="v-yellow">110/130V</span></th><th><span class="v-blue">200/250V</span></th><th><span class="v-red">380/415V</span></th><th><span class="v-black">480/500V</span></th><th><span class="v-red">440/460V</span></th><th><span class="v-black">600/690V</span></th></tr></thead>
+              <tbody>
+                <tr><td>3 (2P+T)</td><td><a class="sku" href="#">3652DB</a></td><td><a class="sku" href="#">3654DB</a></td><td><a class="sku" href="#">3656DB</a></td><td><a class="sku" href="#">3659DB</a></td><td><a class="sku" href="#">3657DB</a></td><td><a class="sku" href="#">36511DB</a></td><td><a class="sku" href="#">3655DB</a></td></tr>
+                <tr><td>4 (3P+T)</td><td><a class="sku" href="#">4652DB</a></td><td><a class="sku" href="#">4654DB</a></td><td><a class="sku" href="#">4656DB</a></td><td><a class="sku" href="#">4659DB</a></td><td><a class="sku" href="#">4657DB</a></td><td><a class="sku" href="#">46511DB</a></td><td><a class="sku" href="#">4655DB</a></td></tr>
+                <tr><td>5 (3P+N+T)</td><td><a class="sku" href="#">5652DB</a></td><td><a class="sku" href="#">5654DB</a></td><td><a class="sku" href="#">5656DB</a></td><td><a class="sku" href="#">5659DB</a></td><td><a class="sku" href="#">5657DB</a></td><td><a class="sku" href="#">56511DB</a></td><td><a class="sku" href="#">5655DB</a></td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="ampere-block">
+            <div class="ampere-label">Versão 200A</div>
+            <table class="sel-table">
+              <thead><tr><th>Polos</th><th><span class="v-violet">24V</span></th><th><span class="v-yellow">110/130V</span></th><th><span class="v-blue">200/250V</span></th><th><span class="v-red">380/415V</span></th><th><span class="v-black">480/500V</span></th><th><span class="v-red">440/460V</span></th><th><span class="v-black">600/690V</span></th></tr></thead>
+              <tbody>
+                <tr><td>3 (2P+T)</td><td><a class="sku" href="#">3852DB</a></td><td><a class="sku" href="#">3854DB</a></td><td><a class="sku" href="#">3856DB</a></td><td><a class="sku" href="#">3859DB</a></td><td><a class="sku" href="#">3857DB</a></td><td><a class="sku" href="#">38511DB</a></td><td><a class="sku" href="#">3855DB</a></td></tr>
+                <tr><td>4 (3P+T)</td><td><a class="sku" href="#">4852DB</a></td><td><a class="sku" href="#">4854DB</a></td><td><a class="sku" href="#">4856DB</a></td><td><a class="sku" href="#">4859DB</a></td><td><a class="sku" href="#">4857DB</a></td><td><a class="sku" href="#">48511DB</a></td><td><a class="sku" href="#">4855DB</a></td></tr>
+                <tr><td>5 (3P+N+T)</td><td><a class="sku" href="#">5852DB</a></td><td><a class="sku" href="#">5854DB</a></td><td><a class="sku" href="#">5856DB</a></td><td><a class="sku" href="#">5859DB</a></td><td><a class="sku" href="#">5857DB</a></td><td><a class="sku" href="#">58511DB</a></td><td><a class="sku" href="#">5855DB</a></td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="ampere-block">
+            <div class="ampere-label">Versão 250A · cobre eletrolítico com banho de prata</div>
+            <table class="sel-table">
+              <thead><tr><th>Polos</th><th><span class="v-violet">24V</span></th><th><span class="v-yellow">110/130V</span></th><th><span class="v-blue">200/250V</span></th><th><span class="v-red">380/415V</span></th><th><span class="v-black">480/500V</span></th><th><span class="v-red">440/460V</span></th><th><span class="v-black">600/690V</span></th></tr></thead>
+              <tbody>
+                <tr><td>3 (2P+T)</td><td><a class="sku" href="#">3952DB</a></td><td><a class="sku" href="#">3954DB</a></td><td><a class="sku" href="#">3956DB</a></td><td><a class="sku" href="#">3959DB</a></td><td><a class="sku" href="#">3957DB</a></td><td><a class="sku" href="#">39511DB</a></td><td><a class="sku" href="#">3955DB</a></td></tr>
+                <tr><td>4 (3P+T)</td><td><a class="sku" href="#">4952DB</a></td><td><a class="sku" href="#">4954DB</a></td><td><a class="sku" href="#">4956DB</a></td><td><a class="sku" href="#">4959DB</a></td><td><a class="sku" href="#">4957DB</a></td><td><a class="sku" href="#">49511DB</a></td><td><a class="sku" href="#">4955DB</a></td></tr>
+                <tr><td>5 (3P+N+T)</td><td><a class="sku" href="#">5952DB</a></td><td><a class="sku" href="#">5954DB</a></td><td><a class="sku" href="#">5956DB</a></td><td><a class="sku" href="#">5959DB</a></td><td><a class="sku" href="#">5957DB</a></td><td><a class="sku" href="#">59511DB</a></td><td><a class="sku" href="#">5955DB</a></td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+        <p style="font-size:11px;color:var(--text-light);margin-top:8px">* Para outras posições horárias (tensões) não listadas, consulte-nos.</p>
+      </div><!-- /db-acoplamentos -->
+    </div>
+  </section>
+
+  <!-- ── CONTEÚDO RICO: INDICADO PARA ── -->
+  <section class="py-section" style="background:var(--gray-bg)">
+    <div class="container">
+      <div class="lr-head">
+        <div class="section-label">Aplicações</div>
+        <h2 class="section-title" style="margin-bottom:8px">Indicado para</h2>
+        <div style="width:56px;height:3px;background:var(--red);margin:0 auto"></div>
+        <p>Instalações que trabalham em carga contínua e não podem parar para trocar uma conexão que aqueceu.</p>
+      </div>
+      <div class="lr-profiles">
+        <div class="lr-profile">
+          <img src="assets/images/icons/electrical_services.svg" class="icon icon-red" alt="">
+          <h3>Data centers Tier III e IV</h3>
+          <p>Alimentação de racks, PDUs e busways em salas que não podem desligar.</p>
+        </div>
+        <div class="lr-profile">
+          <img src="assets/images/icons/sensors.svg" class="icon icon-red" alt="">
+          <h3>Salas de IA e GPU</h3>
+          <p>Circuitos de alta densidade de carga, trabalhando perto da corrente nominal o tempo todo.</p>
+        </div>
+        <div class="lr-profile">
+          <img src="assets/images/icons/storefront.svg" class="icon icon-red" alt="">
+          <h3>Colocation e Edge</h3>
+          <p>Data centers modulares e salas de clientes que trocam e remanejam circuitos com frequência.</p>
+        </div>
+        <div class="lr-profile">
+          <img src="assets/images/icons/power.svg" class="icon icon-red" alt="">
+          <h3>Geradores e UPS</h3>
+          <p>Interligação de geradores, nobreaks e bancos de baterias nas salas elétricas.</p>
+        </div>
+        <div class="lr-profile">
+          <img src="assets/images/icons/engineering.svg" class="icon icon-red" alt="">
+          <h3>Engenharia e instaladoras</h3>
+          <p>Tabelas de seleção por corrente, polos e tensão, com Kit Técnico para o projeto.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ESPECIFICAÇÕES -->
+  <section class="py-section">
+    <div class="container">
+      <div style="display:flex;align-items:center;gap:16px;margin-bottom:40px">
+        <div style="width:4px;height:32px;background:var(--red);border-radius:2px"></div>
+        <div class="section-title" style="margin-bottom:0">Especificações Técnicas</div>
+      </div>
+      <div class="dims-cards" style="grid-template-columns:repeat(3,1fr)">
+        <div class="dims-card"><h4>Dados Elétricos</h4>
+          <table class="dims-table">
+            <tr><th>Correntes nominais</th><td>16A · 32A · 63A · 125A · 200A · 250A</td></tr>
+            <tr><th>Tensão nominal</th><td>Até 690V</td></tr>
+            <tr><th>Polos</th><td>2P+T · 3P+T · 3P+N+T</td></tr>
+            <tr><th>Regime de operação</th><td>Contínuo 24h × 7</td></tr>
+          </table>
+        </div>
+        <div class="dims-card"><h4>Contatos e Material</h4>
+          <table class="dims-table">
+            <tr><th>Contatos 16A a 200A</th><td>Latão com banho de prata</td></tr>
+            <tr><th>Contatos 250A</th><td>Cobre eletrolítico com banho de prata</td></tr>
+            <tr><th>Buchas</th><td>Com anel de compressão</td></tr>
+            <tr><th>Parafusos</th><td>Aço inox</td></tr>
+          </table>
+        </div>
+        <div class="dims-card"><h4>Proteção e Normas</h4>
+          <table class="dims-table">
+            <tr><th>Grau de proteção</th><td>IP67</td></tr>
+            <tr><th>Normas</th><td>NBR IEC 60309 · CEE 17 · VDE 0623</td></tr>
+            <tr><th>Contato piloto</th><td>Plugues a partir de 63A</td></tr>
+            <tr><th>Fixação do cabo</th><td>Prensa-cabo tipo pinça</td></tr>
+          </table>
+        </div>
+      </div>
+      <p style="font-size:13px;color:var(--text-muted);margin-top:20px">Dimensões: de 16A a 200A são as mesmas dos plugues e acoplamentos da <a href="javascript:void(0)" onclick="goTo('storm-block')" style="color:var(--red);font-weight:600">Linha Storm Block</a>. Para 250A, solicite o desenho pelo Kit Técnico.</p>
+    </div>
+  </section>
+
+  <!-- GRAU DE PROTEÇÃO IP67: 1º dígito 6, 2º dígito 7 -->
+  <section style="background:var(--gray-bg);padding:80px 0;">
+    <div class="container">
+
+      <div style="display:flex;align-items:center;gap:16px;margin-bottom:12px;">
+        <div style="width:4px;height:32px;background:var(--red);border-radius:2px;flex-shrink:0"></div>
+        <div>
+          <div class="section-label" style="margin-bottom:2px">Norma NBR IEC 60529</div>
+          <div class="section-title" style="margin-bottom:0">Grau de Proteção IP67</div>
+        </div>
+      </div>
+      <p style="font-size:13px;color:var(--text-muted);max-width:680px;margin-bottom:48px;padding-left:20px">O grau de proteção IP define a resistência do produto contra sólidos e líquidos. Os dígitos destacados em vermelho indicam o nível adotado na Linha Data Block: totalmente protegida contra poeira e contra imersão temporária.</p>
+
+      <!-- 1º Algarismo — destaque no 6 -->
+      <div style="background:var(--white);border-radius:8px;border:1px solid var(--gray-border);overflow:hidden;margin-bottom:24px;box-shadow:0 2px 12px rgba(0,0,0,.04)">
+        <div style="background:var(--navy);padding:14px 28px;display:flex;align-items:baseline;gap:12px;">
+          <span style="font-family:'Barlow Condensed',sans-serif;font-weight:900;font-size:18px;color:var(--white);text-transform:uppercase;letter-spacing:.04em">1º Algarismo</span>
+          <span style="font-size:13px;color:rgba(255,255,255,.60);font-style:italic">Proteção contra penetração de corpos sólidos</span>
+        </div>
+        <div style="display:grid;grid-template-columns:repeat(7,1fr);border-bottom:2px solid var(--gray-border);">
+          <div style="padding:10px 0;text-align:center;font-family:'Barlow Condensed',sans-serif;font-weight:800;font-size:22px;color:var(--text-muted);border-right:1px solid var(--gray-border)">0</div>
+          <div style="padding:10px 0;text-align:center;font-family:'Barlow Condensed',sans-serif;font-weight:800;font-size:22px;color:var(--text-muted);border-right:1px solid var(--gray-border)">1</div>
+          <div style="padding:10px 0;text-align:center;font-family:'Barlow Condensed',sans-serif;font-weight:800;font-size:22px;color:var(--text-muted);border-right:1px solid var(--gray-border)">2</div>
+          <div style="padding:10px 0;text-align:center;font-family:'Barlow Condensed',sans-serif;font-weight:800;font-size:22px;color:var(--text-muted);border-right:1px solid var(--gray-border)">3</div>
+          <div style="padding:10px 0;text-align:center;font-family:'Barlow Condensed',sans-serif;font-weight:800;font-size:22px;color:var(--text-muted);border-right:1px solid var(--gray-border)">4</div>
+          <div style="padding:10px 0;text-align:center;font-family:'Barlow Condensed',sans-serif;font-weight:800;font-size:22px;color:var(--text-muted);border-right:1px solid var(--gray-border)">5</div>
+          <div style="padding:10px 0;text-align:center;font-family:'Barlow Condensed',sans-serif;font-weight:800;font-size:22px;color:var(--red);background:#fff5f4">6</div>
+        </div>
+        <div style="display:grid;grid-template-columns:repeat(7,1fr);border-bottom:1px solid var(--gray-border);">
+          <div style="padding:20px 12px;display:flex;align-items:center;justify-content:center;border-right:1px solid var(--gray-border);min-height:100px"><svg width="52" height="52" viewBox="0 0 52 52"><circle cx="26" cy="26" r="20" fill="none" stroke="#ccc" stroke-width="1.5" stroke-dasharray="4,3"/><line x1="10" y1="10" x2="42" y2="42" stroke="#ccc" stroke-width="1.5"/></svg></div>
+          <div style="padding:20px 12px;display:flex;align-items:center;justify-content:center;border-right:1px solid var(--gray-border);min-height:100px"><svg width="60" height="56" viewBox="0 0 60 56"><circle cx="30" cy="34" r="18" fill="none" stroke="#888" stroke-width="1.5" stroke-dasharray="4,3"/><circle cx="30" cy="34" r="10" fill="none" stroke="#888" stroke-width="1.5"/><circle cx="30" cy="12" r="7" fill="#ddd" stroke="#888" stroke-width="1.2"/><text x="30" y="16" text-anchor="middle" font-size="7" fill="#555" font-family="Barlow,sans-serif">≥50mm</text></svg></div>
+          <div style="padding:20px 12px;display:flex;align-items:center;justify-content:center;border-right:1px solid var(--gray-border);min-height:100px"><svg width="60" height="56" viewBox="0 0 60 56"><circle cx="30" cy="34" r="18" fill="none" stroke="#888" stroke-width="1.5" stroke-dasharray="4,3"/><circle cx="30" cy="34" r="10" fill="none" stroke="#888" stroke-width="1.5"/><circle cx="30" cy="11" r="5" fill="#ddd" stroke="#888" stroke-width="1.2"/><line x1="30" y1="16" x2="34" y2="28" stroke="#888" stroke-width="1.2"/><circle cx="34" cy="30" r="2" fill="#888"/></svg></div>
+          <div style="padding:20px 12px;display:flex;align-items:center;justify-content:center;border-right:1px solid var(--gray-border);min-height:100px"><svg width="60" height="56" viewBox="0 0 60 56"><circle cx="30" cy="34" r="18" fill="none" stroke="#888" stroke-width="1.5" stroke-dasharray="4,3"/><circle cx="30" cy="34" r="10" fill="none" stroke="#888" stroke-width="1.5"/><line x1="15" y1="20" x2="36" y2="34" stroke="#888" stroke-width="1.5"/></svg></div>
+          <div style="padding:20px 12px;display:flex;align-items:center;justify-content:center;border-right:1px solid var(--gray-border);min-height:100px"><svg width="60" height="56" viewBox="0 0 60 56"><circle cx="30" cy="34" r="19" fill="none" stroke="#888" stroke-width="1.5" stroke-dasharray="4,3"/><circle cx="30" cy="34" r="11" fill="none" stroke="#888" stroke-width="1.5"/><line x1="16" y1="24" x2="34" y2="34" stroke="#888" stroke-width="1.8"/></svg></div>
+          <div style="padding:20px 12px;display:flex;align-items:center;justify-content:center;border-right:1px solid var(--gray-border);min-height:100px"><svg width="60" height="56" viewBox="0 0 60 56"><circle cx="30" cy="34" r="19" fill="none" stroke="#888" stroke-width="1.5"/><circle cx="30" cy="34" r="11" fill="none" stroke="#888" stroke-width="1.5"/><circle cx="14" cy="20" r="1.5" fill="#aaa"/><circle cx="10" cy="28" r="1.5" fill="#aaa"/><circle cx="12" cy="36" r="1.5" fill="#aaa"/><circle cx="46" cy="20" r="1.5" fill="#aaa"/><circle cx="50" cy="28" r="1.5" fill="#aaa"/><circle cx="48" cy="36" r="1.5" fill="#aaa"/></svg></div>
+          <div style="padding:20px 12px;display:flex;align-items:center;justify-content:center;min-height:100px;background:#fff5f4"><svg width="60" height="56" viewBox="0 0 60 56"><circle cx="30" cy="34" r="19" fill="none" stroke="#c23020" stroke-width="2"/><circle cx="30" cy="34" r="11" fill="none" stroke="#c23020" stroke-width="2"/><circle cx="12" cy="22" r="1.2" fill="#c23020"/><circle cx="8" cy="30" r="1.2" fill="#c23020"/><circle cx="10" cy="38" r="1.2" fill="#c23020"/><circle cx="14" cy="46" r="1.2" fill="#c23020"/><circle cx="48" cy="22" r="1.2" fill="#c23020"/><circle cx="52" cy="30" r="1.2" fill="#c23020"/><circle cx="50" cy="38" r="1.2" fill="#c23020"/><circle cx="46" cy="46" r="1.2" fill="#c23020"/><circle cx="22" cy="14" r="1.2" fill="#c23020"/><circle cx="30" cy="12" r="1.2" fill="#c23020"/><circle cx="38" cy="14" r="1.2" fill="#c23020"/><circle cx="17" cy="17" r="1.2" fill="#c23020"/><circle cx="43" cy="17" r="1.2" fill="#c23020"/></svg></div>
+        </div>
+        <div style="display:grid;grid-template-columns:repeat(7,1fr);">
+          <div style="padding:12px 14px;font-size:12px;color:var(--text-muted);text-align:center;line-height:1.4;border-right:1px solid var(--gray-border)">Sem Proteção</div>
+          <div style="padding:12px 14px;font-size:12px;color:var(--text-muted);text-align:center;line-height:1.4;border-right:1px solid var(--gray-border)">Corpos sólidos superiores a 50mm</div>
+          <div style="padding:12px 14px;font-size:12px;color:var(--text-muted);text-align:center;line-height:1.4;border-right:1px solid var(--gray-border)">Corpos sólidos superiores a 12mm</div>
+          <div style="padding:12px 14px;font-size:12px;color:var(--text-muted);text-align:center;line-height:1.4;border-right:1px solid var(--gray-border)">Corpos sólidos superiores a 2,5mm</div>
+          <div style="padding:12px 14px;font-size:12px;color:var(--text-muted);text-align:center;line-height:1.4;border-right:1px solid var(--gray-border)">Corpos sólidos superiores a 1,0mm</div>
+          <div style="padding:12px 14px;font-size:12px;color:var(--text-muted);text-align:center;line-height:1.4;border-right:1px solid var(--gray-border)">Poeira e Areia (sem depósito prejudicial)</div>
+          <div style="padding:12px 14px;font-size:12px;font-weight:700;color:var(--red);text-align:center;line-height:1.4;background:#fff5f4">Totalmente protegido contra poeira</div>
+        </div>
+      </div>
+
+      <!-- 2º Algarismo — destaque no 7 -->
+      <div style="background:var(--white);border-radius:8px;border:1px solid var(--gray-border);overflow:hidden;margin-bottom:24px;box-shadow:0 2px 12px rgba(0,0,0,.04)">
+        <div style="background:var(--navy);padding:14px 28px;display:flex;align-items:baseline;gap:12px;">
+          <span style="font-family:'Barlow Condensed',sans-serif;font-weight:900;font-size:18px;color:var(--white);text-transform:uppercase;letter-spacing:.04em">2º Algarismo</span>
+          <span style="font-size:13px;color:rgba(255,255,255,.60);font-style:italic">Proteção contra penetração de líquidos</span>
+        </div>
+        <div style="display:grid;grid-template-columns:repeat(9,1fr);border-bottom:2px solid var(--gray-border);">
+          <div style="padding:10px 0;text-align:center;font-family:'Barlow Condensed',sans-serif;font-weight:800;font-size:20px;color:var(--text-muted);border-right:1px solid var(--gray-border)">0</div>
+          <div style="padding:10px 0;text-align:center;font-family:'Barlow Condensed',sans-serif;font-weight:800;font-size:20px;color:var(--text-muted);border-right:1px solid var(--gray-border)">1</div>
+          <div style="padding:10px 0;text-align:center;font-family:'Barlow Condensed',sans-serif;font-weight:800;font-size:20px;color:var(--text-muted);border-right:1px solid var(--gray-border)">2</div>
+          <div style="padding:10px 0;text-align:center;font-family:'Barlow Condensed',sans-serif;font-weight:800;font-size:20px;color:var(--text-muted);border-right:1px solid var(--gray-border)">3</div>
+          <div style="padding:10px 0;text-align:center;font-family:'Barlow Condensed',sans-serif;font-weight:800;font-size:20px;color:var(--text-muted);border-right:1px solid var(--gray-border)">4</div>
+          <div style="padding:10px 0;text-align:center;font-family:'Barlow Condensed',sans-serif;font-weight:800;font-size:20px;color:var(--text-muted);border-right:1px solid var(--gray-border)">5</div>
+          <div style="padding:10px 0;text-align:center;font-family:'Barlow Condensed',sans-serif;font-weight:800;font-size:20px;color:var(--text-muted);border-right:1px solid var(--gray-border)">6</div>
+          <div style="padding:10px 0;text-align:center;font-family:'Barlow Condensed',sans-serif;font-weight:800;font-size:20px;color:var(--red);border-right:1px solid var(--gray-border);background:#fff5f4">7</div>
+          <div style="padding:10px 0;text-align:center;font-family:'Barlow Condensed',sans-serif;font-weight:800;font-size:20px;color:var(--text-muted)">8</div>
+        </div>
+        <div style="display:grid;grid-template-columns:repeat(9,1fr);border-bottom:1px solid var(--gray-border);">
+          <div style="padding:16px 8px;display:flex;align-items:center;justify-content:center;border-right:1px solid var(--gray-border);min-height:90px"><svg width="44" height="44" viewBox="0 0 44 44"><ellipse cx="22" cy="28" rx="16" ry="12" fill="none" stroke="#ccc" stroke-width="1.5" stroke-dasharray="4,3"/><line x1="8" y1="8" x2="36" y2="40" stroke="#ccc" stroke-width="1.5"/></svg></div>
+          <div style="padding:16px 8px;display:flex;align-items:center;justify-content:center;border-right:1px solid var(--gray-border);min-height:90px"><svg width="44" height="50" viewBox="0 0 44 50"><ellipse cx="22" cy="36" rx="14" ry="10" fill="none" stroke="#888" stroke-width="1.5" stroke-dasharray="3,2"/><line x1="14" y1="4" x2="14" y2="20" stroke="#5599cc" stroke-width="1.5"/><line x1="20" y1="2" x2="20" y2="18" stroke="#5599cc" stroke-width="1.5"/><line x1="26" y1="4" x2="26" y2="20" stroke="#5599cc" stroke-width="1.5"/><line x1="32" y1="2" x2="32" y2="18" stroke="#5599cc" stroke-width="1.5"/></svg></div>
+          <div style="padding:16px 8px;display:flex;align-items:center;justify-content:center;border-right:1px solid var(--gray-border);min-height:90px"><svg width="44" height="50" viewBox="0 0 44 50"><ellipse cx="22" cy="36" rx="14" ry="10" fill="none" stroke="#888" stroke-width="1.5" stroke-dasharray="3,2"/><line x1="10" y1="4" x2="15" y2="22" stroke="#5599cc" stroke-width="1.5"/><line x1="17" y1="2" x2="21" y2="20" stroke="#5599cc" stroke-width="1.5"/><line x1="24" y1="3" x2="27" y2="21" stroke="#5599cc" stroke-width="1.5"/><line x1="31" y1="5" x2="33" y2="23" stroke="#5599cc" stroke-width="1.5"/></svg></div>
+          <div style="padding:16px 8px;display:flex;align-items:center;justify-content:center;border-right:1px solid var(--gray-border);min-height:90px"><svg width="44" height="50" viewBox="0 0 44 50"><ellipse cx="22" cy="36" rx="14" ry="10" fill="none" stroke="#888" stroke-width="1.5" stroke-dasharray="3,2"/><line x1="4" y1="8" x2="14" y2="24" stroke="#5599cc" stroke-width="1.3"/><line x1="10" y1="4" x2="18" y2="21" stroke="#5599cc" stroke-width="1.3"/><line x1="18" y1="3" x2="23" y2="21" stroke="#5599cc" stroke-width="1.3"/><line x1="26" y1="4" x2="28" y2="23" stroke="#5599cc" stroke-width="1.3"/></svg></div>
+          <div style="padding:16px 8px;display:flex;align-items:center;justify-content:center;border-right:1px solid var(--gray-border);min-height:90px"><svg width="50" height="50" viewBox="0 0 50 50"><ellipse cx="25" cy="25" rx="14" ry="14" fill="none" stroke="#888" stroke-width="1.5"/><line x1="25" y1="2" x2="25" y2="9" stroke="#888" stroke-width="1.5"/><line x1="25" y1="41" x2="25" y2="48" stroke="#888" stroke-width="1.5"/><line x1="2" y1="25" x2="9" y2="25" stroke="#888" stroke-width="1.5"/><line x1="41" y1="25" x2="48" y2="25" stroke="#888" stroke-width="1.5"/></svg></div>
+          <div style="padding:16px 8px;display:flex;align-items:center;justify-content:center;border-right:1px solid var(--gray-border);min-height:90px"><svg width="50" height="44" viewBox="0 0 50 44"><ellipse cx="30" cy="22" rx="12" ry="12" fill="none" stroke="#888" stroke-width="1.5" stroke-dasharray="3,2"/><line x1="4" y1="22" x2="16" y2="22" stroke="#5599cc" stroke-width="2"/><polygon points="16,18 16,26 22,22" fill="#5599cc"/></svg></div>
+          <div style="padding:16px 8px;display:flex;align-items:center;justify-content:center;border-right:1px solid var(--gray-border);min-height:90px"><svg width="50" height="44" viewBox="0 0 50 44"><ellipse cx="30" cy="22" rx="12" ry="12" fill="none" stroke="#888" stroke-width="1.5" stroke-dasharray="3,2"/><line x1="2" y1="22" x2="16" y2="22" stroke="#5599cc" stroke-width="3"/><polygon points="16,17 16,27 23,22" fill="#5599cc"/></svg></div>
+          <div style="padding:16px 8px;display:flex;align-items:center;justify-content:center;border-right:1px solid var(--gray-border);min-height:90px;background:#fff5f4"><svg width="44" height="50" viewBox="0 0 44 50"><rect x="4" y="4" width="36" height="42" rx="1" fill="none" stroke="#c23020" stroke-width="1.5"/><rect x="4" y="24" width="36" height="22" rx="1" fill="#ffd9d7" opacity="0.6"/><ellipse cx="22" cy="36" rx="9" ry="7" fill="none" stroke="#c23020" stroke-width="1.5" stroke-dasharray="3,2"/><line x1="38" y1="4" x2="38" y2="24" stroke="#c23020" stroke-width="1"/><line x1="34" y1="4" x2="42" y2="4" stroke="#c23020" stroke-width="1"/><line x1="34" y1="24" x2="42" y2="24" stroke="#c23020" stroke-width="1"/><text x="43" y="15" font-size="7" fill="#c23020" font-weight="700" font-family="Barlow,sans-serif">1m</text></svg></div>
+          <div style="padding:16px 8px;display:flex;align-items:center;justify-content:center;min-height:90px"><svg width="44" height="50" viewBox="0 0 44 50"><rect x="2" y="4" width="40" height="42" rx="1" fill="none" stroke="#888" stroke-width="1.5"/><rect x="2" y="14" width="40" height="32" rx="1" fill="#c8dff0" opacity="0.6"/><line x1="4" y1="20" x2="40" y2="20" stroke="#5599cc" stroke-width="0.8" opacity="0.6"/><line x1="4" y1="28" x2="40" y2="28" stroke="#5599cc" stroke-width="0.8" opacity="0.6"/><ellipse cx="22" cy="38" rx="9" ry="5" fill="none" stroke="#5599cc" stroke-width="1.5" stroke-dasharray="3,2"/></svg></div>
+        </div>
+        <div style="display:grid;grid-template-columns:repeat(9,1fr);">
+          <div style="padding:10px 8px;font-size:11px;color:var(--text-muted);text-align:center;line-height:1.4;border-right:1px solid var(--gray-border)">Sem Proteção</div>
+          <div style="padding:10px 8px;font-size:11px;color:var(--text-muted);text-align:center;line-height:1.4;border-right:1px solid var(--gray-border)">Quedas de gotas de água</div>
+          <div style="padding:10px 8px;font-size:11px;color:var(--text-muted);text-align:center;line-height:1.4;border-right:1px solid var(--gray-border)">Quedas de água até 15°</div>
+          <div style="padding:10px 8px;font-size:11px;color:var(--text-muted);text-align:center;line-height:1.4;border-right:1px solid var(--gray-border)">Chuva até 60°</div>
+          <div style="padding:10px 8px;font-size:11px;color:var(--text-muted);text-align:center;line-height:1.4;border-right:1px solid var(--gray-border)">Proteção de qualquer direção</div>
+          <div style="padding:10px 8px;font-size:11px;color:var(--text-muted);text-align:center;line-height:1.4;border-right:1px solid var(--gray-border)">Jato de qualquer direção</div>
+          <div style="padding:10px 8px;font-size:11px;color:var(--text-muted);text-align:center;line-height:1.4;border-right:1px solid var(--gray-border)">Proteção de alta pressão</div>
+          <div style="padding:10px 8px;font-size:11px;font-weight:700;color:var(--red);text-align:center;line-height:1.4;border-right:1px solid var(--gray-border);background:#fff5f4">Imersão temporária</div>
+          <div style="padding:10px 8px;font-size:11px;color:var(--text-muted);text-align:center;line-height:1.4">Imersão prolongada sob pressão</div>
+        </div>
+      </div>
+
+      <p style="font-size:11px;color:var(--text-light);margin-top:16px;padding-left:4px">* Dígitos em vermelho indicam o grau de proteção adotado na Linha Data Block. Norma de referência: NBR IEC 60529.</p>
+
+    </div>
+  </section>
+
+
+  <!-- ── CONTEÚDO RICO: GARANTIA STRAHL ── -->
+  <section class="hn-ur" style="padding:80px 0">
+    <div class="container">
+      <div class="lr-warranty">
+        <div>
+          <div class="lr-warranty-seal"><strong>40</strong><span>anos<br>indústria nacional</span></div>
+          <div class="section-label" style="color:var(--red)">Garantia STRAHL</div>
+          <h2>Indústria Nacional <span>40 Anos</span></h2>
+          <ul class="hn-list">
+            <li>A Linha Data Block projetada e fabricada no Brasil, em planta de 20.000 m² em São Paulo (SP)</li>
+            <li>Processos certificados conforme a NBR ISO 9001, com laboratório de ensaios</li>
+            <li>Estoque local e reposição sem depender de importação</li>
+            <li>Suporte da engenharia STRAHL para especificação e projetos especiais</li>
+            <li>Rede de representantes em todo o Brasil e e-commerce próprio</li>
+          </ul>
+        </div>
+        <div class="hn-oem-img"><img src="assets/images/home/fachada_strahl.jpg" alt="Fábrica STRAHL em São Paulo" loading="lazy" style="height:340px"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── CONTEÚDO RICO: QUAL ESCOLHER ── -->
+  <section class="py-section" style="background:var(--gray-bg)">
+    <div class="container">
+      <div class="lr-head">
+        <div class="section-label">Compare as linhas</div>
+        <h2 class="section-title" style="margin-bottom:8px">Qual linha de tomadas e plugues escolher?</h2>
+        <div style="width:56px;height:3px;background:var(--red);margin:0 auto"></div>
+        <p>A STRAHL tem cinco linhas de tomadas e plugues. Veja qual combina com a corrente e o ambiente da sua aplicação.</p>
+      </div>
+      <div style="overflow-x:auto;-webkit-overflow-scrolling:touch">
+        <table class="cat-spec-table lr-compare">
+          <thead><tr><th>Linha</th><th>Correntes</th><th>Proteção</th><th>Indicada para</th><th></th></tr></thead>
+          <tbody>
+              <tr><td><strong>Cekton</strong></td><td>16A a 200A</td><td>IP44 e IP67</td><td>Uso industrial geral, máquinas, obras e extensões</td><td><a onclick="goTo('storm-block')">Ver linha →</a></td></tr>
+              <tr><td><strong>Storm Block</strong></td><td>16A a 200A</td><td>IP67 em toda a linha</td><td>Áreas com água, umidade e contaminantes: portos, usinas, saneamento</td><td><a onclick="goTo('storm-block')">Ver linha →</a></td></tr>
+              <tr class="lr-current"><td><strong>Data Block</strong></td><td>16A a 250A</td><td>IP67 · contatos com banho de prata</td><td>Data centers, salas de IA, PDUs, geradores e UPS em operação contínua</td><td><strong>Você está aqui</strong></td></tr>
+              <tr><td><strong>Mining Block</strong></td><td>16A a 630A</td><td>IP67 · bloqueio mecânico</td><td>Mineração e indústria pesada, com proteção contra manobra em carga (NR10)</td><td><a onclick="goTo('mining-termoplastica')">Ver linha →</a></td></tr>
+              <tr><td><strong>Schuko</strong></td><td>16A · 250V</td><td>IP44</td><td>Equipamentos com plugue padrão alemão (DIN 49440/41)</td><td><a onclick="goTo('schuko')">Ver linha →</a></td></tr>
+          
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── CONTEÚDO RICO: PERGUNTAS FREQUENTES DA LINHA ── -->
+  <section class="py-section" style="background:var(--white)">
+    <div class="container">
+      <div class="lr-head">
+        <div class="section-label">Dúvidas técnicas</div>
+        <h2 class="section-title" style="margin-bottom:8px">Perguntas sobre a Linha Data Block</h2>
+        <div style="width:56px;height:3px;background:var(--red);margin:0 auto"></div>
+      </div>
+      <div class="hn-faq" style="margin-top:0">
+      <details>
+        <summary>Quais produtos fazem parte da Linha Data Block?</summary>
+        <p>Plugues e acoplamentos industriais de 16A, 32A, 63A, 125A, 200A e 250A, com 3, 4 ou 5 polos e tensões de 24V a 690V. Todos têm grau de proteção IP67 e os códigos terminam em DB.</p>
+      </details>
+      <details>
+        <summary>Qual a diferença entre a Data Block e a Storm Block?</summary>
+        <p>De 16A a 200A as duas linhas têm a mesma construção: carcaça, vedação IP67, anel de compressão nas buchas, parafusos inox e prensa-cabo tipo pinça. Na Storm Block os contatos de latão recebem banho de níquel. Na Data Block recebem banho de prata, que conduz melhor e aquece menos em operação contínua.</p>
+      </details>
+      <details>
+        <summary>Como é o contato na versão de 250A?</summary>
+        <p>A versão de 250A segue a construção da Mining Block Carcaça de Alumínio, com contatos em cobre eletrolítico. Na Data Block esses contatos recebem banho de prata.</p>
+      </details>
+      <details>
+        <summary>Por que usar contatos com banho de prata em data centers?</summary>
+        <p>A prata tem a maior condutividade elétrica entre os metais. Com menos resistência no contato, a conexão gera menos calor, o que importa em circuitos que trabalham perto da carga nominal 24 horas por dia.</p>
+      </details>
+      <details>
+        <summary>Como os códigos da Data Block são formados?</summary>
+        <p>Seguem a regra da Storm Block, com DB no lugar de W. O primeiro dígito é o número de polos, o segundo a corrente (0 = 16A, 2 = 32A, 5 = 63A, 6 = 125A, 8 = 200A, 9 = 250A), o terceiro o tipo (7 = plugue, 5 = acoplamento) e o final a tensão. Exemplo: 4279DB é o plugue 32A 3P+T para 380/415V.</p>
+      </details>
+      <details>
+        <summary>Como recebo desenhos e arquivos DWG para o meu projeto?</summary>
+        <p>Clique em “Solicitar Kit Técnico”, preencha seus dados e envie pelo WhatsApp. Nossa equipe envia datasheet, desenhos e DWG do modelo escolhido.</p>
+      </details>
+      </div>
+    </div>
+  </section>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Quais produtos fazem parte da Linha Data Block?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Plugues e acoplamentos industriais de 16A, 32A, 63A, 125A, 200A e 250A, com 3, 4 ou 5 polos e tensões de 24V a 690V. Todos têm grau de proteção IP67 e os códigos terminam em DB."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Qual a diferença entre a Data Block e a Storm Block?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "De 16A a 200A as duas linhas têm a mesma construção: carcaça, vedação IP67, anel de compressão nas buchas, parafusos inox e prensa-cabo tipo pinça. Na Storm Block os contatos de latão recebem banho de níquel. Na Data Block recebem banho de prata, que conduz melhor e aquece menos em operação contínua."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Como é o contato na versão de 250A?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A versão de 250A segue a construção da Mining Block Carcaça de Alumínio, com contatos em cobre eletrolítico. Na Data Block esses contatos recebem banho de prata."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Por que usar contatos com banho de prata em data centers?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A prata tem a maior condutividade elétrica entre os metais. Com menos resistência no contato, a conexão gera menos calor, o que importa em circuitos que trabalham perto da carga nominal 24 horas por dia."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Como os códigos da Data Block são formados?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Seguem a regra da Storm Block, com DB no lugar de W. O primeiro dígito é o número de polos, o segundo a corrente (0 = 16A, 2 = 32A, 5 = 63A, 6 = 125A, 8 = 200A, 9 = 250A), o terceiro o tipo (7 = plugue, 5 = acoplamento) e o final a tensão. Exemplo: 4279DB é o plugue 32A 3P+T para 380/415V."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Como recebo desenhos e arquivos DWG para o meu projeto?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Clique em “Solicitar Kit Técnico”, preencha seus dados e envie pelo WhatsApp. Nossa equipe envia datasheet, desenhos e DWG do modelo escolhido."
+      }
+    }
+  ]
+}
+  </script>
+
+  <!-- ── CONTEÚDO RICO: LINHAS RELACIONADAS ── -->
+  <section class="py-section" style="background:var(--gray-bg)">
+    <div class="container">
+      <div class="lr-head">
+        <div class="section-label">Veja também</div>
+        <h2 class="section-title" style="margin-bottom:8px">Linhas relacionadas</h2>
+        <div style="width:56px;height:3px;background:var(--red);margin:0 auto"></div>
+      </div>
+      <div class="lr-related">
+        <div class="lr-rel" onclick="goTo('storm-block')">
+          <img src="assets/images/Storm%20Block/4575W.jpg" alt="Linha Storm Block" loading="lazy">
+          <div class="lr-rel-body"><span>Linha IP67</span><h3>Storm Block</h3></div>
+        </div>
+        <div class="lr-rel" onclick="goTo('mining-aluminio')">
+          <img src="assets/images/Mining%20Block%20-%20Carcaca%20Aluminio/BMz4806.jpg" alt="Mining Block Carcaça de Alumínio" loading="lazy">
+          <div class="lr-rel-body"><span>Mining Block</span><h3>Carcaça de Alumínio 125A a 300A</h3></div>
+        </div>
+        <div class="lr-rel" onclick="goTo('mining-altacorrente')">
+          <img src="assets/images/mining/alta_corrente_frente.jpg" alt="Mining Block Alta Corrente" loading="lazy">
+          <div class="lr-rel-body"><span>Mining Block</span><h3>Alta Corrente 400A e 630A</h3></div>
+        </div>
+        <div class="lr-rel" onclick="goTo('cekton')">
+          <img src="assets/images/cekton/produto_3076ck_principal.jpg" alt="Linha Cekton" loading="lazy">
+          <div class="lr-rel-body"><span>Série profissional</span><h3>Linha Cekton</h3></div>
+        </div>
+      </div>
+      <div style="text-align:center;margin-top:32px">
+        <button class="btn-primary" onclick="abrirKitTecnico('Linha Data Block')">SOLICITAR KIT TÉCNICO <img src="assets/images/icons/arrow_forward.svg" class="icon icon-white" style="width:18px;height:18px"></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <img src="assets/images/logo_strahl.png" alt="STRAHL" class="footer-logo logo-white">
+          <p class="footer-desc">Referência em Materiais Elétricos desde 1986. Qualidade e inovação para o mercado industrial.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Atendimento</h4>
+          <ul>
+            <li><a href="tel:+551128183838"><img src="assets/images/icons/call.svg" class="icon icon-navy" style="width:24px;height:24px"> 11 2818-3838</a></li>
+            <li><a href="tel:+551150262000"><img src="assets/images/icons/call.svg" class="icon icon-navy" style="width:24px;height:24px"> 11 5026-2000</a></li>
+            <li><img src="assets/images/icons/mail.svg" class="icon icon-navy" style="width:24px;height:24px"> vendas@strahl.com</li>
+            <li><a href="https://api.whatsapp.com/send/?phone=551150393999&text&type=phone_number&app_absent=0" target="_blank" rel="noopener"><img src="assets/images/icons/whatsapp.svg" class="icon icon-navy" style="width:24px;height:24px"> WhatsApp (Vendas)</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Links</h4>
+          <ul>
+            <li><a href="https://www.strahl.com/" target="_blank" rel="noopener"><img src="assets/images/icons/language.svg" class="icon icon-navy" style="width:24px;height:24px"> strahl.com</a></li>
+            <li><a href="https://loja.strahl.com/" target="_blank" rel="noopener"><img src="assets/images/icons/storefront.svg" class="icon icon-navy" style="width:24px;height:24px"> lojastrahl.com</a></li>
+            <li>Suporte Técnico</li>
+            <li>Política de Privacidade</li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Localização</h4>
+          <ul>
+            <li><img src="assets/images/icons/location_on.svg" class="icon icon-navy" style="width:24px;height:24px"> <a href="https://www.google.com/maps/search/?api=1&amp;query=Av.+Cel.+Sezefredo+Fagundes,+4600,+S%C3%A3o+Paulo,+SP,+02306-004" target="_blank" rel="noopener">Av. Cel. Sezefredo Fagundes, 4600<br>São Paulo/SP · CEP 02306-004</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">© 2026 Materiais Elétricos STRAHL. Todos os direitos reservados.</div>
+  </footer>
+
+</div><!-- /page-data-block -->
 
 
 <!-- ══════════════ PAGE: DATASHEET ══════════════ -->
@@ -10192,7 +10968,7 @@
         <div class="section-label">Compare as linhas</div>
         <h2 class="section-title" style="margin-bottom:8px">Qual linha de tomadas e plugues escolher?</h2>
         <div style="width:56px;height:3px;background:var(--red);margin:0 auto"></div>
-        <p>A STRAHL tem quatro linhas de tomadas e plugues. Veja qual combina com a corrente e o ambiente da sua aplicação.</p>
+        <p>A STRAHL tem cinco linhas de tomadas e plugues. Veja qual combina com a corrente e o ambiente da sua aplicação.</p>
       </div>
       <div style="overflow-x:auto;-webkit-overflow-scrolling:touch">
         <table class="cat-spec-table lr-compare">
@@ -10200,6 +10976,7 @@
           <tbody>
               <tr><td><strong>Cekton</strong></td><td>16A a 200A</td><td>IP44 e IP67</td><td>Uso industrial geral, máquinas, obras e extensões</td><td><a onclick="goTo('cekton')">Ver linha →</a></td></tr>
               <tr><td><strong>Storm Block</strong></td><td>16A a 200A</td><td>IP67 em toda a linha</td><td>Áreas com água, umidade e contaminantes: portos, usinas, saneamento</td><td><a onclick="goTo('storm-block')">Ver linha →</a></td></tr>
+              <tr><td><strong>Data Block</strong></td><td>16A a 250A</td><td>IP67 · contatos com banho de prata</td><td>Data centers, salas de IA, PDUs, geradores e UPS em operação contínua</td><td><a onclick="goTo('data-block')">Ver linha →</a></td></tr>
               <tr><td><strong>Mining Block</strong></td><td>16A a 630A</td><td>IP67 · bloqueio mecânico</td><td>Mineração e indústria pesada, com proteção contra manobra em carga (NR10)</td><td><a onclick="goTo('mining-termoplastica')">Ver linha →</a></td></tr>
               <tr class="lr-current"><td><strong>Schuko</strong></td><td>16A · 250V</td><td>IP44</td><td>Equipamentos com plugue padrão alemão (DIN 49440/41)</td><td><strong>Você está aqui</strong></td></tr>
           </tbody>
@@ -27155,7 +27932,7 @@
         <div style="width:56px;height:3px;background:var(--red);margin:0 auto"></div>
         <p>Conheça as linhas que a STRAHL fabrica para a indústria, as concessionárias de energia, o saneamento e a construção civil.</p>
       </div>
-      <div class="ab-lines">
+      <div class="ab-lines ab-lines-4">
         <div class="ab-line" onclick="goTo('cekton')">
           <img src="assets/images/cekton/produto_3076ck_principal.jpg" alt="Linha Cekton STRAHL" loading="lazy">
           <div class="ab-line-body">
@@ -27165,21 +27942,39 @@
             <a class="ab-more" href="javascript:void(0)">Conheça a linha →</a>
           </div>
         </div>
-        <div class="ab-line" onclick="goTo('mining-termoplastica')">
-          <img src="assets/images/ultrarresistente/Grupo-Ultrarresistente.jpg" alt="Linha Mining Block STRAHL" loading="lazy">
-          <div class="ab-line-body">
-            <span>Tomadas com bloqueio</span>
-            <h3>Linha Mining Block</h3>
-            <p>Tomadas com bloqueio mecânico e proteção elétrica de 16A a 630A, para mineração, siderurgia e indústria pesada.</p>
-            <a class="ab-more" href="javascript:void(0)">Conheça a linha →</a>
-          </div>
-        </div>
         <div class="ab-line" onclick="goTo('storm-block')">
           <img src="assets/images/Storm%20Block/banner-produto.jpg" alt="Linha Storm Block STRAHL" loading="lazy">
           <div class="ab-line-body">
             <span>Linha IP67</span>
             <h3>Linha Storm Block</h3>
             <p>Plugues, tomadas e acoplamentos IP67 em toda a linha, de 16A a 200A, para áreas com água, poeira e umidade.</p>
+            <a class="ab-more" href="javascript:void(0)">Conheça a linha →</a>
+          </div>
+        </div>
+        <div class="ab-line" onclick="goTo('data-block')">
+          <img src="assets/images/data-block/Data-Block-Plugue-e-Acoplamento-Azul.jpg" alt="Linha Data Block STRAHL" loading="lazy">
+          <div class="ab-line-body">
+            <span>Data centers</span>
+            <h3>Linha Data Block</h3>
+            <p>Plugues e acoplamentos IP67 de 16A a 250A, com contatos em banho de prata, para data centers e operação contínua.</p>
+            <a class="ab-more" href="javascript:void(0)">Conheça a linha →</a>
+          </div>
+        </div>
+        <div class="ab-line" onclick="goTo('mining-termoplastica')">
+          <img src="assets/images/ultrarresistente/Grupo-Ultrarresistente.jpg" alt="Linha Mining Block STRAHL" loading="lazy">
+          <div class="ab-line-body">
+            <span>Tomadas com bloqueio</span>
+            <h3>Linha Mining Block</h3>
+            <p>Tomadas com bloqueio mecânico e proteção elétrica de 16A a 300A, para mineração, siderurgia e indústria pesada.</p>
+            <a class="ab-more" href="javascript:void(0)">Conheça a linha →</a>
+          </div>
+        </div>
+        <div class="ab-line" onclick="goTo('mining-altacorrente')">
+          <img src="assets/images/mining/alta_corrente_frente.jpg" alt="Mining Block Alta Corrente STRAHL" loading="lazy">
+          <div class="ab-line-body">
+            <span>Mining Block®</span>
+            <h3>Alta Corrente</h3>
+            <p>Plugues, tomadas e acoplamentos de 400A e 630A, até 1000V, com carcaça em alumínio e contatos piloto.</p>
             <a class="ab-more" href="javascript:void(0)">Conheça a linha →</a>
           </div>
         </div>
@@ -27281,7 +28076,7 @@
           <img src="assets/images/icons/factory.svg" class="icon icon-red" alt="">
           <h3>Indústria</h3>
           <p>Tomadas e plugues industriais para máquinas, manutenção e fabricantes de equipamentos.</p>
-          <div class="ab-chips"><a href="javascript:void(0)" onclick="goTo('cekton')">Linha Cekton</a><a href="javascript:void(0)" onclick="goTo('mining-termoplastica')">Mining Block Bloqueio Mecânico</a><a href="javascript:void(0)" onclick="goTo('mining-ultrarresistente')">Mining Block Ultrarresistente</a><a href="javascript:void(0)" onclick="goTo('mining-aluminio')">Mining Block Carcaça de Alumínio</a><a href="javascript:void(0)" onclick="goTo('mining-altacorrente')">Mining Block Alta Corrente</a><a href="javascript:void(0)" onclick="goTo('storm-block')">Storm Block</a><a href="javascript:void(0)" onclick="goTo('schuko')">Linha Schuko</a><a href="javascript:void(0)" onclick="goTo('unidades-combinadas')">Unidades Combinadas</a></div>
+          <div class="ab-chips"><a href="javascript:void(0)" onclick="goTo('cekton')">Linha Cekton</a><a href="javascript:void(0)" onclick="goTo('mining-termoplastica')">Mining Block Bloqueio Mecânico</a><a href="javascript:void(0)" onclick="goTo('mining-ultrarresistente')">Mining Block Ultrarresistente</a><a href="javascript:void(0)" onclick="goTo('mining-aluminio')">Mining Block Carcaça de Alumínio</a><a href="javascript:void(0)" onclick="goTo('mining-altacorrente')">Mining Block Alta Corrente</a><a href="javascript:void(0)" onclick="goTo('storm-block')">Storm Block</a><a href="javascript:void(0)" onclick="goTo('data-block')">Data Block</a><a href="javascript:void(0)" onclick="goTo('schuko')">Linha Schuko</a><a href="javascript:void(0)" onclick="goTo('unidades-combinadas')">Unidades Combinadas</a></div>
         </div>
         <div class="ab-market">
           <img src="assets/images/icons/electric_bolt.svg" class="icon icon-red" alt="">
@@ -27619,6 +28414,7 @@
         <a href="javascript:void(0)" onclick="goTo('cekton')">Linha Cekton</a>
         <a href="javascript:void(0)" onclick="goTo('mining-termoplastica')">Mining Block</a>
         <a href="javascript:void(0)" onclick="goTo('storm-block')">Storm Block</a>
+        <a href="javascript:void(0)" onclick="goTo('data-block')">Data Block</a>
         <a href="javascript:void(0)" onclick="goTo('schuko')">Schuko</a>
         <a href="javascript:void(0)" onclick="goTo('unidades-combinadas')">Unidades Combinadas</a>
         <a href="javascript:void(0)" onclick="goTo('cmas')">CMAs</a>
@@ -30053,6 +30849,6 @@
   </div>
 </div>
 
-<script src="assets/js/main.js?v=20261107b" defer></script>
+<script src="assets/js/main.js?v=20261130a" defer></script>
 </body>
 </html>

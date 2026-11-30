@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="pt-BR" data-ext="" data-busca="6a78d030">
+<html lang="pt-BR" data-ext="" data-busca="52cc4cf3">
 <head>
 <meta charset="utf-8">
 <base href="/strahl-site-1/">
@@ -17,7 +17,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;600;700;800;900&family=Barlow:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/main.css?v=20261107f">
+<link rel="stylesheet" href="assets/css/main.css?v=20261130e">
 <!-- Schema.org: dados estruturados para buscas e AI Overviews -->
 <script type="application/ld+json">
 {
@@ -54,6 +54,7 @@
         <div class="dropdown-panel">
           <a class="active-sub" href="linhas/tomadas-e-plugues-industriais">Linha Cekton</a>
           <a href="linhas/storm-block">Linha Storm Block</a>
+          <a href="linhas/data-block">Linha Data Block · Data Centers</a>
           <div class="dropdown-sub-wrap">
             <a class="dropdown-sub-trigger" href="javascript:void(0)">Linha Mining Block <img src="assets/images/icons/chevron_right.svg" class="icon icon-navy" style="width:24px;height:24px"></a>
             <div class="dropdown-sub-panel">
@@ -152,6 +153,7 @@
       <div class="mobile-nav-group-bd">
         <a class="mobile-nav-link" href="linhas/tomadas-e-plugues-industriais">Linha Cekton <img src="assets/images/icons/chevron_right.svg" class="icon icon-navy" style="width:20px;height:20px"></a>
         <a class="mobile-nav-link" href="linhas/storm-block">Linha Storm Block <img src="assets/images/icons/chevron_right.svg" class="icon icon-navy" style="width:20px;height:20px"></a>
+        <a class="mobile-nav-link" href="linhas/data-block">Linha Data Block · Data Centers <img src="assets/images/icons/chevron_right.svg" class="icon icon-navy" style="width:20px;height:20px"></a>
 
         <!-- Sub-grupo: Mining Block -->
         <div class="mobile-nav-group" id="mnav-mining">
@@ -1521,7 +1523,7 @@
         <div class="section-label">Compare as linhas</div>
         <h2 class="section-title" style="margin-bottom:8px">Qual linha de tomadas e plugues escolher?</h2>
         <div style="width:56px;height:3px;background:var(--red);margin:0 auto"></div>
-        <p>A STRAHL tem quatro linhas de tomadas e plugues. Veja qual combina com a corrente e o ambiente da sua aplicação.</p>
+        <p>A STRAHL tem cinco linhas de tomadas e plugues. Veja qual combina com a corrente e o ambiente da sua aplicação.</p>
       </div>
       <div style="overflow-x:auto;-webkit-overflow-scrolling:touch">
         <table class="cat-spec-table lr-compare">
@@ -1529,6 +1531,7 @@
           <tbody>
               <tr><td><strong>Cekton</strong></td><td>16A a 200A</td><td>IP44 e IP67</td><td>Uso industrial geral, máquinas, obras e extensões</td><td><a onclick="goTo('cekton')">Ver linha →</a></td></tr>
               <tr class="lr-current"><td><strong>Storm Block</strong></td><td>16A a 200A</td><td>IP67 em toda a linha</td><td>Áreas com água, umidade e contaminantes: portos, usinas, saneamento</td><td><strong>Você está aqui</strong></td></tr>
+              <tr><td><strong>Data Block</strong></td><td>16A a 250A</td><td>IP67 · contatos com banho de prata</td><td>Data centers, salas de IA, PDUs, geradores e UPS em operação contínua</td><td><a onclick="goTo('data-block')">Ver linha →</a></td></tr>
               <tr><td><strong>Mining Block</strong></td><td>16A a 630A</td><td>IP67 · bloqueio mecânico</td><td>Mineração e indústria pesada, com proteção contra manobra em carga (NR10)</td><td><a onclick="goTo('mining-termoplastica')">Ver linha →</a></td></tr>
               <tr><td><strong>Schuko</strong></td><td>16A · 250V</td><td>IP44</td><td>Equipamentos com plugue padrão alemão (DIN 49440/41)</td><td><a onclick="goTo('schuko')">Ver linha →</a></td></tr>
           </tbody>
@@ -1724,7 +1727,9 @@
 </div><!-- /page-storm-block -->
 
 
-<!-- ══════════════ PAGE: DATASHEET ══════════════ -->
+<!-- ══════════════ PAGE: DATA BLOCK ══════════════
+     Fonte: catálogo Linha_DATA_BLOCK-web.pdf (assets/images/data-block/, não publicado).
+     No site: só plugues e acoplamentos de 16A a 250A. Gerado por build_datablock.py. -->
 
 </main>
 
@@ -1768,6 +1773,6 @@
   </div>
 </div>
 
-<script src="assets/js/main.js?v=20261107b" defer></script>
+<script src="assets/js/main.js?v=20261130a" defer></script>
 </body>
 </html>

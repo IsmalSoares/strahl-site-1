@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="pt-BR" data-ext="" data-busca="6a78d030">
+<html lang="pt-BR" data-ext="" data-busca="52cc4cf3">
 <head>
 <meta charset="utf-8">
 <base href="/strahl-site-1/">
@@ -17,7 +17,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;600;700;800;900&family=Barlow:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/main.css?v=20261107f">
+<link rel="stylesheet" href="assets/css/main.css?v=20261130e">
 <!-- Schema.org: dados estruturados para buscas e AI Overviews -->
 <script type="application/ld+json">
 {
@@ -54,6 +54,7 @@
         <div class="dropdown-panel">
           <a class="active-sub" href="linhas/tomadas-e-plugues-industriais">Linha Cekton</a>
           <a href="linhas/storm-block">Linha Storm Block</a>
+          <a href="linhas/data-block">Linha Data Block · Data Centers</a>
           <div class="dropdown-sub-wrap">
             <a class="dropdown-sub-trigger" href="javascript:void(0)">Linha Mining Block <img src="assets/images/icons/chevron_right.svg" class="icon icon-navy" style="width:24px;height:24px"></a>
             <div class="dropdown-sub-panel">
@@ -152,6 +153,7 @@
       <div class="mobile-nav-group-bd">
         <a class="mobile-nav-link" href="linhas/tomadas-e-plugues-industriais">Linha Cekton <img src="assets/images/icons/chevron_right.svg" class="icon icon-navy" style="width:20px;height:20px"></a>
         <a class="mobile-nav-link" href="linhas/storm-block">Linha Storm Block <img src="assets/images/icons/chevron_right.svg" class="icon icon-navy" style="width:20px;height:20px"></a>
+        <a class="mobile-nav-link" href="linhas/data-block">Linha Data Block · Data Centers <img src="assets/images/icons/chevron_right.svg" class="icon icon-navy" style="width:20px;height:20px"></a>
 
         <!-- Sub-grupo: Mining Block -->
         <div class="mobile-nav-group" id="mnav-mining">
@@ -357,7 +359,7 @@
         <div style="width:56px;height:3px;background:var(--red);margin:0 auto"></div>
         <p>Conheça as linhas que a STRAHL fabrica para a indústria, as concessionárias de energia, o saneamento e a construção civil.</p>
       </div>
-      <div class="ab-lines">
+      <div class="ab-lines ab-lines-4">
         <div class="ab-line" onclick="goTo('cekton')">
           <img src="assets/images/cekton/produto_3076ck_principal.jpg" alt="Linha Cekton STRAHL" loading="lazy">
           <div class="ab-line-body">
@@ -367,21 +369,39 @@
             <a class="ab-more" href="javascript:void(0)">Conheça a linha →</a>
           </div>
         </div>
-        <div class="ab-line" onclick="goTo('mining-termoplastica')">
-          <img src="assets/images/ultrarresistente/Grupo-Ultrarresistente.jpg" alt="Linha Mining Block STRAHL" loading="lazy">
-          <div class="ab-line-body">
-            <span>Tomadas com bloqueio</span>
-            <h3>Linha Mining Block</h3>
-            <p>Tomadas com bloqueio mecânico e proteção elétrica de 16A a 630A, para mineração, siderurgia e indústria pesada.</p>
-            <a class="ab-more" href="javascript:void(0)">Conheça a linha →</a>
-          </div>
-        </div>
         <div class="ab-line" onclick="goTo('storm-block')">
           <img src="assets/images/Storm%20Block/banner-produto.jpg" alt="Linha Storm Block STRAHL" loading="lazy">
           <div class="ab-line-body">
             <span>Linha IP67</span>
             <h3>Linha Storm Block</h3>
             <p>Plugues, tomadas e acoplamentos IP67 em toda a linha, de 16A a 200A, para áreas com água, poeira e umidade.</p>
+            <a class="ab-more" href="javascript:void(0)">Conheça a linha →</a>
+          </div>
+        </div>
+        <div class="ab-line" onclick="goTo('data-block')">
+          <img src="assets/images/data-block/Data-Block-Plugue-e-Acoplamento-Azul.jpg" alt="Linha Data Block STRAHL" loading="lazy">
+          <div class="ab-line-body">
+            <span>Data centers</span>
+            <h3>Linha Data Block</h3>
+            <p>Plugues e acoplamentos IP67 de 16A a 250A, com contatos em banho de prata, para data centers e operação contínua.</p>
+            <a class="ab-more" href="javascript:void(0)">Conheça a linha →</a>
+          </div>
+        </div>
+        <div class="ab-line" onclick="goTo('mining-termoplastica')">
+          <img src="assets/images/ultrarresistente/Grupo-Ultrarresistente.jpg" alt="Linha Mining Block STRAHL" loading="lazy">
+          <div class="ab-line-body">
+            <span>Tomadas com bloqueio</span>
+            <h3>Linha Mining Block</h3>
+            <p>Tomadas com bloqueio mecânico e proteção elétrica de 16A a 300A, para mineração, siderurgia e indústria pesada.</p>
+            <a class="ab-more" href="javascript:void(0)">Conheça a linha →</a>
+          </div>
+        </div>
+        <div class="ab-line" onclick="goTo('mining-altacorrente')">
+          <img src="assets/images/mining/alta_corrente_frente.jpg" alt="Mining Block Alta Corrente STRAHL" loading="lazy">
+          <div class="ab-line-body">
+            <span>Mining Block®</span>
+            <h3>Alta Corrente</h3>
+            <p>Plugues, tomadas e acoplamentos de 400A e 630A, até 1000V, com carcaça em alumínio e contatos piloto.</p>
             <a class="ab-more" href="javascript:void(0)">Conheça a linha →</a>
           </div>
         </div>
@@ -483,7 +503,7 @@
           <img src="assets/images/icons/factory.svg" class="icon icon-red" alt="">
           <h3>Indústria</h3>
           <p>Tomadas e plugues industriais para máquinas, manutenção e fabricantes de equipamentos.</p>
-          <div class="ab-chips"><a href="linhas/tomadas-e-plugues-industriais">Linha Cekton</a><a href="linhas/tomadas-e-plugues-mining-block">Mining Block Bloqueio Mecânico</a><a href="linhas/tomadas-e-plugues-mining-block/ultrarresistente">Mining Block Ultrarresistente</a><a href="linhas/tomadas-e-plugues-mining-block/carcaca-de-aluminio">Mining Block Carcaça de Alumínio</a><a href="linhas/tomadas-e-plugues-mining-block/alta-corrente">Mining Block Alta Corrente</a><a href="linhas/storm-block">Storm Block</a><a href="linhas/schuko">Linha Schuko</a><a href="linhas/unidades-combinadas">Unidades Combinadas</a></div>
+          <div class="ab-chips"><a href="linhas/tomadas-e-plugues-industriais">Linha Cekton</a><a href="linhas/tomadas-e-plugues-mining-block">Mining Block Bloqueio Mecânico</a><a href="linhas/tomadas-e-plugues-mining-block/ultrarresistente">Mining Block Ultrarresistente</a><a href="linhas/tomadas-e-plugues-mining-block/carcaca-de-aluminio">Mining Block Carcaça de Alumínio</a><a href="linhas/tomadas-e-plugues-mining-block/alta-corrente">Mining Block Alta Corrente</a><a href="linhas/storm-block">Storm Block</a><a href="linhas/data-block">Data Block</a><a href="linhas/schuko">Linha Schuko</a><a href="linhas/unidades-combinadas">Unidades Combinadas</a></div>
         </div>
         <div class="ab-market">
           <img src="assets/images/icons/electric_bolt.svg" class="icon icon-red" alt="">
@@ -717,6 +737,6 @@
   </div>
 </div>
 
-<script src="assets/js/main.js?v=20261107b" defer></script>
+<script src="assets/js/main.js?v=20261130a" defer></script>
 </body>
 </html>

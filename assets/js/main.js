@@ -56,6 +56,7 @@
     'home': '',
     'cekton': 'linhas/tomadas-e-plugues-industriais',
     'storm-block': 'linhas/storm-block',
+    'data-block': 'linhas/data-block',
     'schuko': 'linhas/schuko',
     'mining-termoplastica': 'linhas/tomadas-e-plugues-mining-block',
     'mining-ultrarresistente': 'linhas/tomadas-e-plugues-mining-block/ultrarresistente',
@@ -118,6 +119,7 @@
       'datasheet-4079': 'nav-plugues',
       'datasheet-5276': 'nav-plugues',
       'storm-block': 'nav-plugues',
+      'data-block': 'nav-plugues',
       'mining-termoplastica': 'nav-plugues',
       'mining-ultrarresistente': 'nav-plugues',
       'mining-aluminio': 'nav-plugues',
@@ -207,6 +209,15 @@
     var panel = document.getElementById('sb-' + type);
     if (panel) panel.style.display = '';
     document.querySelectorAll('#page-storm-block .mining-series-btn').forEach(function(b) { b.classList.remove('active'); });
+    if (btn) btn.classList.add('active');
+  }
+
+  // ─── Data Block: tab de tipo de produto ───
+  function dbTab(btn, type) {
+    document.querySelectorAll('#page-data-block .db-panel').forEach(function(p) { p.style.display = 'none'; });
+    var panel = document.getElementById('db-' + type);
+    if (panel) panel.style.display = '';
+    document.querySelectorAll('#page-data-block .mining-series-btn').forEach(function(b) { b.classList.remove('active'); });
     if (btn) btn.classList.add('active');
   }
 
