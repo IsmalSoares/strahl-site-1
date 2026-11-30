@@ -2637,3 +2637,7 @@
     .ab-lines-4 .ab-line-body h3 { font-size: 17px; }
     .ab-lines-4 .ab-line-body p { font-size: 12px; }
   }
+  /* Botão Solicitar Kit Técnico com a capa do catálogo */
+  .kit-capa { display: inline-flex; align-items: center; gap: 12px; padding-top: 4px; padding-bottom: 4px; padding-left: 6px; }
+  .kit-capa-ico { height: 40px; width: auto; flex-shrink: 0; border-radius: 2px; box-shadow: 0 2px 6px rgba(0,0,0,.35); background: var(--white); }
+  .btn-secondary.kit-capa { padding-top: 3px; padding-bottom: 3px; padding-left: 5px; }
