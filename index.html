@@ -17,7 +17,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;600;700;800;900&family=Barlow:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/main.css?v=20261202a">
+<link rel="stylesheet" href="assets/css/main.css?v=20261202b">
 <!-- Schema.org: dados estruturados para buscas e AI Overviews -->
 <script type="application/ld+json">
 {
@@ -53,7 +53,7 @@
         </span>
         <div class="dropdown-panel">
           <a class="active-sub" href="linhas/tomadas-e-plugues-industriais">Linha Cekton</a>
-          <a href="linhas/storm-block">Linha Storm Block</a>
+          <a href="linhas/storm-block">Linha Storm Block IP67</a>
           <a href="linhas/data-block">Linha Data Block · Data Centers</a>
           <div class="dropdown-sub-wrap">
             <a class="dropdown-sub-trigger" href="javascript:void(0)">Linha Mining Block <img src="assets/images/icons/chevron_right.svg" class="icon icon-navy" style="width:24px;height:24px"></a>
@@ -152,7 +152,7 @@
       </div>
       <div class="mobile-nav-group-bd">
         <a class="mobile-nav-link" href="linhas/tomadas-e-plugues-industriais">Linha Cekton <img src="assets/images/icons/chevron_right.svg" class="icon icon-navy" style="width:20px;height:20px"></a>
-        <a class="mobile-nav-link" href="linhas/storm-block">Linha Storm Block <img src="assets/images/icons/chevron_right.svg" class="icon icon-navy" style="width:20px;height:20px"></a>
+        <a class="mobile-nav-link" href="linhas/storm-block">Linha Storm Block IP67 <img src="assets/images/icons/chevron_right.svg" class="icon icon-navy" style="width:20px;height:20px"></a>
         <a class="mobile-nav-link" href="linhas/data-block">Linha Data Block · Data Centers <img src="assets/images/icons/chevron_right.svg" class="icon icon-navy" style="width:20px;height:20px"></a>
 
         <!-- Sub-grupo: Mining Block -->
@@ -356,9 +356,9 @@
       </div>
       <div class="hn-apps">
         <div class="hn-app">
-          <img src="assets/images/segmentos/mineracao.jpg" alt="Mineração e siderurgia" loading="lazy">
+          <img src="assets/images/segmentos/mineracao.jpg" alt="Metalurgia, mineração e siderurgia" loading="lazy">
           <div class="hn-app-body">
-            <h3>Mineração e siderurgia</h3>
+            <h3>Metalurgia, mineração e siderurgia</h3>
             <p>Impacto, poeira e alta corrente. Bloqueio mecânico e carcaças ultrarresistentes ou em alumínio.</p>
             <div class="hn-app-links"><a onclick="goTo('mining-ultrarresistente')">Ultrarresistente</a><a onclick="goTo('mining-aluminio')">Alumínio 125A a 300A</a><a onclick="goTo('mining-altacorrente')">400A e 630A</a></div>
           </div>
@@ -368,7 +368,7 @@
           <div class="hn-app-body">
             <h3>Química, petroquímica, óleo e gás</h3>
             <p>Agentes químicos, solventes e combustíveis exigem polímeros de alta performance.</p>
-            <div class="hn-app-links"><a onclick="goTo('mining-ultrarresistente')">Ultrarresistente</a><a onclick="goTo('mining-termoplastica')">Bloqueio Mecânico</a></div>
+            <div class="hn-app-links"><a onclick="goTo('mining-ultrarresistente')">Ultrarresistente</a><a onclick="goTo('mining-aluminio')">Alumínio 125A a 300A</a><a onclick="goTo('mining-termoplastica')">Mining Block</a></div>
           </div>
         </div>
         <div class="hn-app">
@@ -376,14 +376,18 @@
           <div class="hn-app-body">
             <h3>Portos e áreas externas</h3>
             <p>Chuva, maresia e lavagem. Tomadas e plugues IP67 com parafusos em aço inox.</p>
-            <div class="hn-app-links"><a onclick="goTo('storm-block')">Storm Block IP67</a><a onclick="goTo('mining-termoplastica')">Mining Block</a></div>
+            <div class="hn-app-links"><a onclick="goTo('storm-block')">Storm Block IP67</a><a onclick="goTo('mining-termoplastica')">Mining Block</a><a onclick="irParaAba('storm-block','containers')">Tomadas e Plugues para Containers</a></div>
           </div>
         </div>
         <div class="hn-app">
-          <img src="assets/images/segmentos/Usinas.jpg" alt="Usinas e sucroalcooleiro" loading="lazy">
+          <img src="assets/images/segmentos/Usinas.jpg" alt="Usinas e agronegócio" loading="lazy">
           <div class="hn-app-body">
-            <h3>Usinas e sucroalcooleiro</h3>
+            <h3>Usinas e agronegócio</h3>
             <p>Operação contínua, poeira e umidade, com segurança na manobra.</p>
+            <ul class="hn-app-lista">
+              <li><strong>Usinas:</strong> hidrelétricas, termelétricas, eólicas, solares e nucleares.</li>
+              <li><strong>Agronegócio:</strong> insumos e tecnologia, produção agropecuária, agroindústria e processamento.</li>
+            </ul>
             <div class="hn-app-links"><a onclick="goTo('mining-termoplastica')">Mining Block</a><a onclick="goTo('mining-altacorrente')">Alta Corrente</a></div>
           </div>
         </div>
@@ -408,7 +412,7 @@
           <div class="hn-app-body">
             <h3>Edifícios e construção civil</h3>
             <p>Entrada de energia, medição agrupada, QGBT e quadros de distribuição.</p>
-            <div class="hn-app-links"><a onclick="goTo('cmas')">CMAs</a><a onclick="goTo('qgbt-qdc')">QGBT e QDC</a><a onclick="goTo('qd')">Quadros</a></div>
+            <div class="hn-app-links"><a onclick="goTo('cmas')">CMAs</a><a onclick="goTo('qgbt-qdc')">QGBT e QDC</a><a onclick="goTo('qd')">Quadros</a><a onclick="goTo('predial-residencial')">Predial e Residencial</a></div>
           </div>
         </div>
         <div class="hn-app">
@@ -416,7 +420,7 @@
           <div class="hn-app-body">
             <h3>Saneamento e água</h3>
             <p>Caixas para hidrômetro e individualização de medição homologadas.</p>
-            <div class="hn-app-links"><a onclick="goTo('hidrometro')">Hidrômetro</a><a onclick="goTo('individualizacao-agua')">Individualização</a></div>
+            <div class="hn-app-links"><a onclick="goTo('hidrometro')">Caixas para Hidrômetros</a><a onclick="goTo('individualizacao-agua')">Individualização de Medição</a></div>
           </div>
         </div>
       </div>
@@ -912,6 +916,6 @@
   </div>
 </div>
 
-<script src="assets/js/main.js?v=20261202a" defer></script>
+<script src="assets/js/main.js?v=20261202b" defer></script>
 </body>
 </html>

@@ -221,6 +221,28 @@
     if (btn) btn.classList.add('active');
   }
 
+  // ─── Abrir uma página já numa aba (ex.: Storm Block › Containers) ───
+  // Link: onclick="irParaAba('storm-block','containers')". No site publicado vira ?aba=containers.
+  function abrirAba(aba) {
+    var t = document.querySelector('.page.active [id$="tab-' + aba + '"]');
+    if (!t) return;
+    t.click();
+    setTimeout(function() {
+      var topo = t.getBoundingClientRect().top + window.pageYOffset - 110; // espaço do menu fixo
+      window.scrollTo({ top: Math.max(0, topo), behavior: 'smooth' });
+    }, 80);
+  }
+  function irParaAba(page, aba) {
+    if (document.getElementById('page-' + page)) { goTo(page); abrirAba(aba); return; }
+    var base = document.querySelector('base');
+    var ext = document.documentElement.getAttribute('data-ext') || '';
+    location.href = (base ? base.getAttribute('href') : '/') + ROTAS[page] + ext + '?aba=' + encodeURIComponent(aba);
+  }
+  document.addEventListener('DOMContentLoaded', function() {
+    var m = location.search.match(/[?&]aba=([^&]+)/);
+    if (m) abrirAba(decodeURIComponent(m[1]));
+  });
+
 // ─── Cat thumb zoom — overlay filho direto do body, sempre acima de tudo ───
 (function() {
   var GAP = 12, MARGIN = 8, SIZE = 220;
