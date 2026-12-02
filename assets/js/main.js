@@ -476,7 +476,7 @@ function dsSetImgCustom(imgId, thumb, src) {
         ini = e.x.lastIndexOf(' ', ini) + 1;
         trecho = (ini > 0 ? '…' : '') + e.x.substr(ini, 170).replace(/\s\S*$/, '') + '…';
       }
-      // palavra inteira encontrada, para o navegador destacar na página (#:~:text=)
+      // palavra inteira encontrada, que a página de destino destaca (?busca=, ver buscaIrAoTexto)
       var alvo = i >= 0 ? e.x.slice(i).match(/^\S*/)[0] : '';
       var antes = i > 0 ? e.x.slice(0, i).match(/\S*$/)[0] : '';
       itens.push({ e: e, pontos: pontos, trecho: trecho, alvo: (antes + alvo).replace(/[.,;:)(]+$/, '') });
@@ -497,7 +497,7 @@ function dsSetImgCustom(imgId, thumb, src) {
         '">Fale com a STRAHL</a> e ajudamos a encontrar o produto.</div>';
     } else {
       res.innerHTML = r.itens.map(function(it) {
-        var href = it.e.u + (it.alvo ? '#:~:text=' + encodeURIComponent(it.alvo) : '');
+        var href = it.e.u + (it.alvo ? '?busca=' + encodeURIComponent(it.alvo) : '');
         return '<a class="busca-item" href="' + escHtml(href) + '" data-page="' + it.e.p + '" onclick="return buscaAbrir(event, this)">' +
           '<span class="busca-tipo">' + escHtml(it.e.k) + '</span>' +
           '<span class="busca-nome">' + buscaMarca(it.e.n, r.palavras) + '</span>' +
@@ -517,6 +517,40 @@ function dsSetImgCustom(imgId, thumb, src) {
     }
     return true;
   }
+
+  // Na página aberta pela pesquisa (?busca=palavra): mostra a palavra, abrindo a aba ou a pergunta em que
+  // ela está, e destaca. Feito aqui porque o iPhone (Safari) não segue o #:~:text= de forma confiável.
+  function buscaIrAoTexto() {
+    var alvo = new URLSearchParams(location.search).get('busca');
+    if (!alvo) return;
+    var procura = semAcento(alvo), pagina = document.querySelector('.page.active') || document.body, achados = [];
+    var walker = document.createTreeWalker(pagina, NodeFilter.SHOW_TEXT, null);
+    for (var n = walker.nextNode(); n; n = walker.nextNode()) {
+      var pai = n.parentNode;
+      if (!pai || /^(SCRIPT|STYLE|NOSCRIPT)$/.test(pai.nodeName) || pai.closest('.breadcrumb')) continue;
+      if (semAcento(n.nodeValue).indexOf(procura) >= 0) achados.push(n);
+    }
+    // prefere o conteúdo da página ao rodapé
+    var no = achados.filter(function(t) { return !t.parentNode.closest('footer'); })[0] || achados[0];
+    if (!no) return;
+    for (var el = no.parentNode; el && el !== pagina; el = el.parentNode) {
+      if (el.nodeName === 'DETAILS') el.open = true;
+      if (el.id && getComputedStyle(el).display === 'none') {
+        var aba = pagina.querySelector('[onclick*="\'' + el.id.replace(/^[a-z]+-/, '') + '\'"]:not([onclick^="goTo"])');
+        if (aba) aba.click();
+        if (getComputedStyle(el).display === 'none') el.style.display = '';
+      }
+    }
+    var i = semAcento(no.nodeValue).indexOf(procura), marca = document.createElement('mark');
+    marca.className = 'busca-alvo';
+    var r = document.createRange();
+    r.setStart(no, i); r.setEnd(no, i + alvo.length);
+    r.surroundContents(marca);
+    var rolar = function() { marca.scrollIntoView({ block: 'center' }); };
+    setTimeout(rolar, 50);
+    window.addEventListener('load', rolar);
+  }
+  document.addEventListener('DOMContentLoaded', buscaIrAoTexto);
 
   function buscaFechar() {
     document.querySelectorAll('.busca-res').forEach(function(r) { r.hidden = true; });
