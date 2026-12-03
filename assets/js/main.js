@@ -55,7 +55,7 @@
   var ROTAS = {
     'home': '',
     'cekton': 'linhas/tomadas-e-plugues-industriais',
-    'storm-block': 'linhas/storm-block',
+    'storm-block': 'linhas/storm-block-ip67',
     'data-block': 'linhas/data-block',
     'schuko': 'linhas/schuko',
     'mining-termoplastica': 'linhas/tomadas-e-plugues-mining-block',

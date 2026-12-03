@@ -19,7 +19,7 @@ BASE = {'teste': '/strahl-site-1/', 'local': '/', 'producao': '/'}[MODO]
 EXT = '.html' if MODO == 'local' else ''
 
 ROTAS = {
-    'home': '', 'cekton': 'linhas/tomadas-e-plugues-industriais', 'storm-block': 'linhas/storm-block', 'data-block': 'linhas/data-block', 'schuko': 'linhas/schuko',
+    'home': '', 'cekton': 'linhas/tomadas-e-plugues-industriais', 'storm-block': 'linhas/storm-block-ip67', 'data-block': 'linhas/data-block', 'schuko': 'linhas/schuko',
     'mining-termoplastica': 'linhas/tomadas-e-plugues-mining-block',
     'mining-ultrarresistente': 'linhas/tomadas-e-plugues-mining-block/ultrarresistente',
     'mining-aluminio': 'linhas/tomadas-e-plugues-mining-block/carcaca-de-aluminio',
@@ -37,7 +37,7 @@ ROTAS = {
     'datasheet-bem4406': 'produtos/bem-4406', 'datasheet-bm4206': 'produtos/bm-4206',
 }
 # URLs antigas sem página nova: levam para outra página (no servidor final, preferir redirecionamento 301)
-REDIRECIONA = {'linhas/strahl-mobi-plug-e-mobi-box': ''}
+REDIRECIONA = {'linhas/strahl-mobi-plug-e-mobi-box': '', 'linhas/storm-block': 'linhas/storm-block-ip67'}
 
 # Títulos e descrições escritos à mão; as demais páginas usam o h1 e o primeiro parágrafo do resumo
 SEO = {
@@ -183,7 +183,7 @@ for antiga, nova in REDIRECIONA.items():
 <meta name="robots" content="noindex">
 <meta http-equiv="refresh" content="0; url={alvo}">
 </head><body><p>Esta página mudou. <a href="{alvo}">Ir para o site da STRAHL</a>.</p>
-<script>location.replace("{alvo}");</script></body></html>
+<script>location.replace("{alvo}" + location.search + location.hash);</script></body></html>
 ''')
 
 linhas_sm = ''.join(f'  <url><loc>{DOMINIO + r}</loc></url>\n' for r in gerados)
@@ -192,4 +192,4 @@ open(os.path.join(ROOT, 'sitemap.xml'), 'w', encoding='utf-8').write(
 robots = ('User-agent: *\nAllow: /\n\nSitemap: https://www.strahl.com/sitemap.xml\n' if MODO == 'producao'
           else 'User-agent: *\nDisallow: /\n')
 open(os.path.join(ROOT, 'robots.txt'), 'w', encoding='utf-8').write(robots)
-print(f'{MODO}: {len(gerados)} páginas, índice de busca {len(js_indice)//1024} KB, {len(REDIRECIONA)} redirecionamento, sitemap com {len(gerados)} URLs')
+print(f'{MODO}: {len(gerados)} páginas, índice de busca {len(js_indice)//1024} KB, {len(REDIRECIONA)} redirecionamento(s), sitemap com {len(gerados)} URLs')
