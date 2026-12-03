@@ -88,6 +88,9 @@ def url(pid):
 
 
 fonte = open(os.path.join(ROOT, 'index-fonte.html'), encoding='utf-8').read()
+# Conteúdo guardado mas fora do ar: tudo entre <!--OCULTO--> e <!--/OCULTO--> no index-fonte.html
+# não vai para o site (ex.: homologação COPASA). Para voltar a mostrar, apagar só os dois marcadores.
+fonte = re.sub(r'<!--OCULTO-->.*?<!--/OCULTO-->\n?', '', fonte, flags=re.S)
 i_main = fonte.index('<main id="main-content">')
 cabeca = fonte[:i_main]
 rodape = fonte[fonte.index('<!-- ══════════════ KIT TÉCNICO'):]
