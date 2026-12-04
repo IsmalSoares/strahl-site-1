@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-ext="" data-busca="5158547d">
+<head>
+<meta charset="utf-8">
+<base href="/strahl-site-1/">
+<!-- AMBIENTE DE TESTE: bloqueia Google e outros buscadores. REMOVER esta linha ao publicar na URL final. -->
+<meta name="robots" content="noindex, nofollow">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Blog STRAHL | Tomadas Industriais, Caixas de Medição e Instalações Elétricas</title>
+<meta name="description" content="Guias técnicos, normas e novidades sobre tomadas e plugues industriais, caixas de medição de energia e água e quadros de distribuição. Blog da STRAHL.">
+<meta property="og:title" content="Blog STRAHL | Tomadas Industriais, Caixas de Medição e Instalações Elétricas">
+<meta property="og:description" content="Guias técnicos, normas e novidades sobre tomadas e plugues industriais, caixas de medição de energia e água e quadros de distribuição. Blog da STRAHL.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.strahl.com/blog/">
+<link rel="canonical" href="https://www.strahl.com/blog/">
+<!-- Preconnect para fontes (elimina round-trips) -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;600;700;800;900&family=Barlow:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/main.css?v=20261204a">
+<!-- Schema.org: dados estruturados para buscas e AI Overviews -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "STRAHL",
+  "description": "A Strahl fabrica caixas para instalações elétricas, quadros de distribuição e tomadas e plugues industriais para indústrias, concessionárias de energia e saneamento, e o mercado de construção civil no Brasil.",
+  "foundingDate": "1986",
+  "address": { "@type": "PostalAddress", "streetAddress": "Av. Cel. Sezefredo Fagundes, 4600", "addressLocality": "São Paulo", "addressRegion": "SP", "postalCode": "02306-004", "addressCountry": "BR" },
+  "url": "https://www.strahl.com/",
+  "sameAs": ["https://loja.strahl.com/"],
+  "hasCredential": { "@type": "EducationalOccupationalCredential", "credentialCategory": "Certification", "name": "NBR ISO 9001" },
+  "contactPoint": [
+    { "@type": "ContactPoint", "telephone": "+55-11-2818-3838", "contactType": "vendas", "availableLanguage": "Portuguese" },
+    { "@type": "ContactPoint", "telephone": "+55-11-5026-2000", "contactType": "vendas", "availableLanguage": "Portuguese" },
+    { "@type": "ContactPoint", "telephone": "+55-11-5039-3999", "contactType": "vendas", "contactOption": "WhatsApp", "availableLanguage": "Portuguese" }
+  ]
+}
+</script>
+<link rel="alternate" type="application/rss+xml" title="Blog STRAHL" href="https://www.strahl.com/blog/feed.xml">
+</head>
+<body>
+<!-- Skip link: permite usuários de teclado/leitor de tela pular a navegação -->
+<a href="#main-content" class="skip-link">Ir para o conteúdo principal</a>
+
+<!-- ══════════════ SHARED HEADER ══════════════ -->
+<header>
+  <div class="nav-inner">
+    <div class="brand" onclick="goTo('home')"><img src="assets/images/logo_strahl.png" alt="STRAHL" class="brand-logo"></div>
+    <nav>
+      <div class="nav-dropdown">
+        <span class="nav-link active" id="nav-plugues" onclick="toggleDropdown(event)">
+          Tomadas e Plugues <img src="assets/images/icons/expand_more.svg" class="icon icon-navy" style="width:18px;height:18px;vertical-align:middle">
+        </span>
+        <div class="dropdown-panel">
+          <a class="active-sub" href="linhas/tomadas-e-plugues-industriais">Linha Cekton</a>
+          <a href="linhas/storm-block-ip67">Linha Storm Block IP67</a>
+          <a href="linhas/data-block">Linha Data Block · Data Centers</a>
+          <div class="dropdown-sub-wrap">
+            <a class="dropdown-sub-trigger" href="javascript:void(0)">Linha Mining Block <img src="assets/images/icons/chevron_right.svg" class="icon icon-navy" style="width:24px;height:24px"></a>
+            <div class="dropdown-sub-panel">
+              <a class="active-sub" href="linhas/tomadas-e-plugues-mining-block">16A, 32A e 63A — Bloqueio Mecânico</a>
+              <a href="linhas/tomadas-e-plugues-mining-block/ultrarresistente">16A, 32A e 63A — Ultrarresistente</a>
+              <a href="linhas/tomadas-e-plugues-mining-block/carcaca-de-aluminio">125A a 300A — Carcaça Alumínio</a>
+              <a href="linhas/tomadas-e-plugues-mining-block/alta-corrente">400A e 630A Alta Corrente</a>
+            </div>
+          </div>
+          <a href="linhas/schuko">Linha Schuko</a>
+        </div>
+      </div>
+      <span class="nav-link" id="nav-uc" onclick="goTo('unidades-combinadas')">Unidades Combinadas</span>
+      <div class="nav-dropdown">
+        <span class="nav-link" id="nav-cma" onclick="toggleDropdown(event)">
+          Caixas e Centros de Medição <img src="assets/images/icons/expand_more.svg" class="icon icon-navy" style="width:18px;height:18px;vertical-align:middle">
+        </span>
+        <div class="dropdown-panel">
+          <a href="linhas/centros-de-medicao-agrupada">CMAs (Caixas de Entrada de Energia)</a>
+          <a href="linhas/caixas-modulares">Caixas Modulares para Centros de Medição</a>
+          <a href="linhas/qgbt-e-qdc">QGBT e QDC</a>
+          <a href="linhas/caixas-metalicas-e-barramentos-blindados">Caixas Metálicas e Barramentos Blindados</a>
+          <a href="linhas/caixas-de-medicao-individuais">Caixas de Medição Individuais</a>
+          <a href="linhas/caixas-de-passagem-e-distribuicao">Caixas de Passagem e Distribuição</a>
+          <a href="linhas/acessorios">Acessórios</a>
+        </div>
+      </div>
+      <div class="nav-dropdown">
+        <span class="nav-link" id="nav-agua" onclick="toggleDropdown(event)">
+          Caixas de Medição de Água <img src="assets/images/icons/expand_more.svg" class="icon icon-navy" style="width:18px;height:18px;vertical-align:middle">
+        </span>
+        <div class="dropdown-panel">
+          <a href="linhas/caixas-para-hidrometro">Caixas para Hidrômetro</a>
+          <a href="linhas/individualizacao-de-medicao-de-agua">Caixas para Individualização de Medição</a>
+        </div>
+      </div>
+      <span class="nav-link" id="nav-qd" onclick="goTo('qd')">Quadros de Distribuição</span>
+      <span class="nav-link" id="nav-sobre" onclick="goTo('sobre')">Sobre Nós</span>
+      <a class="nav-link active" id="nav-blog" href="blog/">Blog</a>
+      <span class="nav-link" id="nav-contato" onclick="goTo('contato')">Contato</span>
+    </nav>
+    <div class="nav-right">
+      <a class="nav-conecta" href="https://www.youtube.com/channel/UCHYPxPhgI7sziLgHKyfzRAw" target="_blank" rel="noopener" title="Canal STRAHL Conecta no YouTube">
+        <img src="assets/images/conecta-youtube.png" alt="Assista nossos vídeos no YouTube: STRAHL Conecta">
+      </a>
+      <a class="nav-phone" href="tel:+551128183838">
+        <img src="assets/images/icons/call.svg" class="icon icon-navy" style="width:24px;height:24px">
+        11 2818-3838
+      </a>
+      <a class="nav-phone" href="tel:+551150262000">11 5026-2000</a>
+      <a class="nav-phone" href="https://api.whatsapp.com/send/?phone=551150393999&text&type=phone_number&app_absent=0" target="_blank" rel="noopener" title="WhatsApp" aria-label="WhatsApp">
+        <img src="assets/images/icons/whatsapp.svg" class="icon icon-navy" style="width:24px;height:24px">
+      </a>
+      <a class="nav-phone" href="https://loja.strahl.com/" target="_blank" rel="noopener" title="Loja STRAHL" aria-label="Loja STRAHL">
+        <img src="assets/images/icons/shopping_cart.svg" class="icon icon-navy" style="width:22px;height:22px">
+      </a>
+    </div>
+    <button class="nav-hamburger" id="nav-toggle" onclick="toggleMobileNav()" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobile-nav">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+  <!-- ── BARRA: ENCONTRE POR SEGMENTO ── -->
+  <div class="seg-bar">
+    <div class="seg-inner">
+      <span class="seg-label">Encontre por:</span>
+      <a class="seg-item" data-page="segmento-industrial" href="segmentos/linha-industrial"><img src="assets/images/icons/factory.svg" class="icon icon-red" alt="">Linha Industrial</a>
+      <a class="seg-item" data-page="construcao-civil" href="segmentos/construcao-civil"><img src="assets/images/icons/engineering.svg" class="icon icon-red" alt="">Construção Civil</a>
+      <a class="seg-item" data-page="distribuidores" href="segmentos/distribuidores"><img src="assets/images/icons/layers.svg" class="icon icon-red" alt="">Distribuidores</a>
+      <a class="seg-item" data-page="revendedores" href="segmentos/revendedores"><img src="assets/images/icons/storefront.svg" class="icon icon-red" alt="">Revendedores</a>
+      <a class="seg-item" data-page="predial-residencial" href="linhas/predial-e-residencial"><img src="assets/images/icons/home.svg" class="icon icon-red" alt="">Predial e Residencial</a>
+      <form class="busca" role="search" onsubmit="return buscaEnviar(event)">
+        <img src="assets/images/icons/search.svg" class="icon icon-navy" alt="">
+        <input type="search" placeholder="Pesquisar produto, linha ou código" aria-label="Pesquisar no site" autocomplete="off" data-res="busca-res" onfocus="buscaCarregar()" oninput="buscar(this)" onkeydown="buscaTecla(event)">
+      </form>
+    </div>
+    <div class="busca-res" id="busca-res" hidden></div>
+  </div>
+</header>
+
+<!-- ── MENU MOBILE ── -->
+<div class="mobile-nav" id="mobile-nav" style="display:none">
+  <div class="mobile-nav-links">
+    <div class="busca-mobile">
+      <form class="busca" role="search" onsubmit="return buscaEnviar(event)">
+        <img src="assets/images/icons/search.svg" class="icon icon-navy" alt="">
+        <input type="search" placeholder="Pesquisar produto, linha ou código" aria-label="Pesquisar no site" autocomplete="off" data-res="busca-res-m" onfocus="buscaCarregar()" oninput="buscar(this)" onkeydown="buscaTecla(event)">
+      </form>
+      <div class="busca-res" id="busca-res-m" hidden></div>
+    </div>
+
+    <!-- ── GRUPO: PRODUTOS ── -->
+    <div class="mobile-nav-group" id="mnav-produtos">
+      <div class="mobile-nav-group-hd" onclick="toggleMobileGroup('mnav-produtos')">
+        Tomadas e Plugues
+        <img src="assets/images/icons/chevron_right.svg" class="icon icon-navy group-chevron" style="width:22px;height:22px">
+      </div>
+      <div class="mobile-nav-group-bd">
+        <a class="mobile-nav-link" href="linhas/tomadas-e-plugues-industriais">Linha Cekton <img src="assets/images/icons/chevron_right.svg" class="icon icon-navy" style="width:20px;height:20px"></a>
+        <a class="mobile-nav-link" href="linhas/storm-block-ip67">Linha Storm Block IP67 <img src="assets/images/icons/chevron_right.svg" class="icon icon-navy" style="width:20px;height:20px"></a>
+        <a class="mobile-nav-link" href="linhas/data-block">Linha Data Block · Data Centers <img src="assets/images/icons/chevron_right.svg" class="icon icon-navy" style="width:20px;height:20px"></a>
+
+        <!-- Sub-grupo: Mining Block -->
+        <div class="mobile-nav-group" id="mnav-mining">
+          <div class="mobile-nav-group-hd mobile-nav-subhd" onclick="toggleMobileGroup('mnav-mining')">
+            Linha Mining Block
+            <img src="assets/images/icons/chevron_right.svg" class="icon icon-navy group-chevron" style="width:18px;height:18px">
+          </div>
+          <div class="mobile-nav-group-bd">
+            <a class="mobile-nav-link" href="linhas/tomadas-e-plugues-mining-block" style="padding-left:36px;font-size:15px">16A, 32A e 63A — Bloqueio Mecânico <img src="assets/images/icons/chevron_right.svg" class="icon icon-navy" style="width:18px;height:18px"></a>
+            <a class="mobile-nav-link" href="linhas/tomadas-e-plugues-mining-block/ultrarresistente" style="padding-left:36px;font-size:15px">16A, 32A e 63A — Ultrarresistente <img src="assets/images/icons/chevron_right.svg" class="icon icon-navy" style="width:18px;height:18px"></a>
+            <a class="mobile-nav-link" href="linhas/tomadas-e-plugues-mining-block/carcaca-de-aluminio" style="padding-left:36px;font-size:15px">125A a 300A — Carcaça Alumínio <img src="assets/images/icons/chevron_right.svg" class="icon icon-navy" style="width:18px;height:18px"></a>
+            <a class="mobile-nav-link" href="linhas/tomadas-e-plugues-mining-block/alta-corrente" style="padding-left:36px;font-size:15px">400A e 630A Alta Corrente <img src="assets/images/icons/chevron_right.svg" class="icon icon-navy" style="width:18px;height:18px"></a>
+          </div>
+        </div>
+        <a class="mobile-nav-link" href="linhas/schuko">Linha Schuko <img src="assets/images/icons/chevron_right.svg" class="icon icon-navy" style="width:20px;height:20px"></a>
+      </div>
+    </div>
+
+    <!-- ── LINK DIRETO: UNIDADES COMBINADAS ── -->
+    <a class="mobile-nav-link" href="linhas/unidades-combinadas">
+      Unidades Combinadas
+      <img src="assets/images/icons/chevron_right.svg" class="icon icon-navy" style="width:20px;height:20px">
+    </a>
+
+    <!-- ── GRUPO: CAIXAS E CENTROS DE MEDIÇÃO ── -->
+    <div class="mobile-nav-group" id="mnav-cma">
+      <div class="mobile-nav-group-hd" onclick="toggleMobileGroup('mnav-cma')">
+        Caixas e Centros de Medição
+        <img src="assets/images/icons/chevron_right.svg" class="icon icon-navy group-chevron" style="width:22px;height:22px">
+      </div>
+      <div class="mobile-nav-group-bd">
+        <a class="mobile-nav-link" href="linhas/centros-de-medicao-agrupada">CMAs (Caixas de Entrada de Energia) <img src="assets/images/icons/chevron_right.svg" class="icon icon-navy" style="width:20px;height:20px"></a>
+        <a class="mobile-nav-link" href="linhas/caixas-modulares">Caixas Modulares para Centros de Medição <img src="assets/images/icons/chevron_right.svg" class="icon icon-navy" style="width:20px;height:20px"></a>
+        <a class="mobile-nav-link" href="linhas/qgbt-e-qdc">QGBT e QDC <img src="assets/images/icons/chevron_right.svg" class="icon icon-navy" style="width:20px;height:20px"></a>
+        <a class="mobile-nav-link" href="linhas/caixas-metalicas-e-barramentos-blindados">Caixas Metálicas e Barramentos Blindados <img src="assets/images/icons/chevron_right.svg" class="icon icon-navy" style="width:20px;height:20px"></a>
+        <a class="mobile-nav-link" href="linhas/caixas-de-medicao-individuais">Caixas de Medição Individuais <img src="assets/images/icons/chevron_right.svg" class="icon icon-navy" style="width:20px;height:20px"></a>
+        <a class="mobile-nav-link" href="linhas/caixas-de-passagem-e-distribuicao">Caixas de Passagem e Distribuição <img src="assets/images/icons/chevron_right.svg" class="icon icon-navy" style="width:20px;height:20px"></a>
+        <a class="mobile-nav-link" href="linhas/acessorios">Acessórios <img src="assets/images/icons/chevron_right.svg" class="icon icon-navy" style="width:20px;height:20px"></a>
+      </div>
+    </div>
+
+    <!-- ── GRUPO: CAIXAS DE MEDIÇÃO DE ÁGUA ── -->
+    <div class="mobile-nav-group" id="mnav-agua">
+      <div class="mobile-nav-group-hd" onclick="toggleMobileGroup('mnav-agua')">
+        Caixas de Medição de Água
+        <img src="assets/images/icons/chevron_right.svg" class="icon icon-navy group-chevron" style="width:22px;height:22px">
+      </div>
+      <div class="mobile-nav-group-bd">
+        <a class="mobile-nav-link" href="linhas/caixas-para-hidrometro">Caixas para Hidrômetro <img src="assets/images/icons/chevron_right.svg" class="icon icon-navy" style="width:20px;height:20px"></a>
+        <a class="mobile-nav-link" href="linhas/individualizacao-de-medicao-de-agua">Caixas para Individualização de Medição <img src="assets/images/icons/chevron_right.svg" class="icon icon-navy" style="width:20px;height:20px"></a>
+      </div>
+    </div>
+
+    <!-- ── LINK DIRETO: QUADROS DE DISTRIBUIÇÃO ── -->
+    <a class="mobile-nav-link" href="linhas/quadros-de-distribuicao">
+      Quadros de Distribuição
+      <img src="assets/images/icons/chevron_right.svg" class="icon icon-navy" style="width:20px;height:20px">
+    </a>
+
+    <!-- ── GRUPO: EMPRESA ── -->
+    <!-- ── GRUPO: ENCONTRE POR SEGMENTO ── -->
+    <div class="mobile-nav-group" id="mnav-segmento">
+      <div class="mobile-nav-group-hd" onclick="toggleMobileGroup('mnav-segmento')">
+        Encontre por segmento
+        <img src="assets/images/icons/chevron_right.svg" class="icon icon-navy group-chevron" style="width:22px;height:22px">
+      </div>
+      <div class="mobile-nav-group-bd">
+        <a class="mobile-nav-link" href="segmentos/linha-industrial"><span class="seg-mob"><img src="assets/images/icons/factory.svg" class="icon icon-red" style="width:20px;height:20px" alt="">Linha Industrial</span> <img src="assets/images/icons/chevron_right.svg" class="icon icon-navy" style="width:20px;height:20px"></a>
+        <a class="mobile-nav-link" href="segmentos/construcao-civil"><span class="seg-mob"><img src="assets/images/icons/engineering.svg" class="icon icon-red" style="width:20px;height:20px" alt="">Construção Civil</span> <img src="assets/images/icons/chevron_right.svg" class="icon icon-navy" style="width:20px;height:20px"></a>
+        <a class="mobile-nav-link" href="segmentos/distribuidores"><span class="seg-mob"><img src="assets/images/icons/layers.svg" class="icon icon-red" style="width:20px;height:20px" alt="">Distribuidores</span> <img src="assets/images/icons/chevron_right.svg" class="icon icon-navy" style="width:20px;height:20px"></a>
+        <a class="mobile-nav-link" href="segmentos/revendedores"><span class="seg-mob"><img src="assets/images/icons/storefront.svg" class="icon icon-red" style="width:20px;height:20px" alt="">Revendedores</span> <img src="assets/images/icons/chevron_right.svg" class="icon icon-navy" style="width:20px;height:20px"></a>
+        <a class="mobile-nav-link" href="linhas/predial-e-residencial"><span class="seg-mob"><img src="assets/images/icons/home.svg" class="icon icon-red" style="width:20px;height:20px" alt="">Predial e Residencial</span> <img src="assets/images/icons/chevron_right.svg" class="icon icon-navy" style="width:20px;height:20px"></a>
+      </div>
+    </div>
+
+    <div class="mobile-nav-group" id="mnav-empresa">
+      <div class="mobile-nav-group-hd" onclick="toggleMobileGroup('mnav-empresa')">
+        Empresa
+        <img src="assets/images/icons/chevron_right.svg" class="icon icon-navy group-chevron" style="width:22px;height:22px">
+      </div>
+      <div class="mobile-nav-group-bd">
+        <a class="mobile-nav-link" href="">Home <img src="assets/images/icons/chevron_right.svg" class="icon icon-navy" style="width:20px;height:20px"></a>
+        <a class="mobile-nav-link" href="strahl">Sobre Nós <img src="assets/images/icons/chevron_right.svg" class="icon icon-navy" style="width:20px;height:20px"></a>
+        <a class="mobile-nav-link" href="blog/">Blog <img src="assets/images/icons/chevron_right.svg" class="icon icon-navy" style="width:20px;height:20px"></a>
+        <a class="mobile-nav-link" href="contato">Contato <img src="assets/images/icons/chevron_right.svg" class="icon icon-navy" style="width:20px;height:20px"></a>
+        <a class="mobile-nav-link" href="representantes">Representantes <img src="assets/images/icons/chevron_right.svg" class="icon icon-navy" style="width:20px;height:20px"></a>
+      </div>
+    </div>
+
+  </div>
+  <div class="mobile-nav-footer">
+    <a class="nav-conecta" href="https://www.youtube.com/channel/UCHYPxPhgI7sziLgHKyfzRAw" target="_blank" rel="noopener" title="Canal STRAHL Conecta no YouTube">
+      <img src="assets/images/conecta-youtube.png" alt="Assista nossos vídeos no YouTube: STRAHL Conecta">
+    </a>
+    <a class="nav-phone" href="tel:+551128183838">
+      <img src="assets/images/icons/call.svg" class="icon icon-navy" style="width:24px;height:24px">
+      11 2818-3838
+    </a>
+    <a class="nav-phone" href="tel:+551150262000">
+      <img src="assets/images/icons/call.svg" class="icon icon-navy" style="width:24px;height:24px">
+      11 5026-2000
+    </a>
+    <a class="nav-phone" href="https://api.whatsapp.com/send/?phone=551150393999&text&type=phone_number&app_absent=0" target="_blank" rel="noopener">
+      <img src="assets/images/icons/whatsapp.svg" class="icon icon-navy" style="width:24px;height:24px">
+      WhatsApp
+    </a>
+    <a class="nav-phone" href="https://loja.strahl.com/" target="_blank" rel="noopener">
+      <img src="assets/images/icons/shopping_cart.svg" class="icon icon-navy" style="width:24px;height:24px">
+      Loja online
+    </a>
+  </div>
+</div>
+
+<main id="main-content">
+<div class="page active blog-page" id="page-blog">
+  <div class="breadcrumb"><div class="breadcrumb-inner"><span onclick="goTo('home')">Home</span><span class="sep">/</span><span class="current">Blog</span></div></div>
+  <section class="blog-hero">
+    <div class="container">
+      <div class="section-label" style="color:#fff;opacity:.75">Blog STRAHL</div>
+      <h1>Conteúdo técnico sobre <span>instalações elétricas</span></h1>
+      <p>Guias de produtos, normas, instalação e notícias da STRAHL, fabricante brasileiro de materiais elétricos desde 1986.</p>
+    </div>
+  </section>
+  <section class="py-section" style="background:var(--gray-bg)">
+    <div class="container">
+      <div class="blog-filtros" role="group" aria-label="Filtrar por categoria"><button class="blog-filtro active" data-cat="" onclick="blogFiltro(this)">Todos</button><button class="blog-filtro" data-cat="Produtos" onclick="blogFiltro(this)">Produtos</button><button class="blog-filtro" data-cat="Lançamentos" onclick="blogFiltro(this)">Lançamentos</button><button class="blog-filtro" data-cat="Institucional" onclick="blogFiltro(this)">Institucional</button><button class="blog-filtro" data-cat="Transparência" onclick="blogFiltro(this)">Transparência</button></div>
+      <div class="blog-grid"><a class="blog-card blog-card--destaque" href="blog/linha-cekton-strahlconecta" data-cat="Produtos"><span class="blog-card-img"><img src="assets/images/blog/linha-cekton-strahlconecta/capa.jpg" alt="Linha Cekton® Strahl: Guia Completo de Tomadas e Plugues Industriais" loading="lazy"></span><span class="blog-card-body"><span class="blog-cat">Produtos</span><strong>Linha Cekton® Strahl: Guia Completo de Tomadas e Plugues Industriais</strong><span class="blog-card-resumo">Conheça a Linha Cekton® Strahl: tomadas e plugues industriais de 16A a 200A. Produção 100% brasileira, atende às normas NBR IEC 60309, CEE 17 e VDE 0623…</span><span class="blog-meta">7 de agosto de 2026 · 3 min de leitura</span></span></a><a class="blog-card" href="blog/relatorio-de-transp-salarial-2-semestre-2026" data-cat="Transparência"><span class="blog-card-img"><img src="assets/images/blog/relatorio-de-transp-salarial-2-semestre-2026/capa.jpg" alt="Relatório de Transparência Salarial da Strahl, que contém dados relativos ao período de julho de 2025 a junho de 2026." loading="lazy"></span><span class="blog-card-body"><span class="blog-cat">Transparência</span><strong>Relatório de Transparência Salarial e de Critérios Remuneratórios 2º semestre de 2026</strong><span class="blog-card-resumo">A Strahl, alinhada com a Lei de Igualdade Salarial (Lei nº 14.611/2023) anuncia a publicação do Relatório de Transparência Salarial e de Critérios…</span><span class="blog-meta">23 de setembro de 2026 · 1 min de leitura</span></span></a><a class="blog-card" href="blog/tomada-de-sobrepor-industrial-cekton-ip44" data-cat="Produtos"><span class="blog-card-img"><img src="assets/images/blog/tomada-de-sobrepor-industrial-cekton-ip44/capa.jpg" alt="Tomada de sobrepor CEKTON IP44 Strahl" loading="lazy"></span><span class="blog-card-body"><span class="blog-cat">Produtos</span><strong>Tomada de Sobrepor Industrial CEKTON IP44: o que é, como funciona e como instalar</strong><span class="blog-card-resumo">A Tomada de Sobrepor Industrial CEKTON IP44 é um conector elétrico fabricado pela Strahl para instalações que exigem resistência mecânica, segurança e…</span><span class="blog-meta">8 de julho de 2026 · 8 min de leitura</span></span></a><a class="blog-card" href="blog/plugue-industrial-cekton-ip44" data-cat="Produtos"><span class="blog-card-img"><img src="assets/images/blog/plugue-industrial-cekton-ip44/capa.jpg" alt="Plugue Industrial CEKTON IP44" loading="lazy"></span><span class="blog-card-body"><span class="blog-cat">Produtos</span><strong>Plugue Industrial CEKTON IP44: o que é, como funciona e como instalar</strong><span class="blog-card-resumo">O Plugue Industrial CEKTON IP44 é um conector elétrico fabricado pela Strahl para instalações que exigem segurança, resistência mecânica e conformidade…</span><span class="blog-meta">25 de junho de 2026 · 7 min de leitura</span></span></a><a class="blog-card" href="blog/caixa-uma-caesb" data-cat="Produtos"><span class="blog-card-img"><img src="assets/images/blog/caixa-uma-caesb/capa.jpg" alt="CX-UMA/CAESB" loading="lazy"></span><span class="blog-card-body"><span class="blog-cat">Produtos</span><strong>Caixa UMA CAESB: o que é, medidas e como instalar</strong><span class="blog-card-resumo">A Caixa UMA CAESB (Unidade de Medição de Água) é o compartimento obrigatório instalado no muro ou parede frontal do imóvel para abrigar o hidrômetro da…</span><span class="blog-meta">17 de junho de 2026 · 7 min de leitura</span></span></a><a class="blog-card" href="blog/relatorio-de-transparencia-salarial-2026" data-cat="Institucional"><span class="blog-card-img"><img src="assets/images/blog/relatorio-de-transparencia-salarial-2026/capa.jpg" alt="Relatório de Transparência Salarial" loading="lazy"></span><span class="blog-card-body"><span class="blog-cat">Institucional</span><strong>Relatório de Transparência Salarial e de Critérios Remuneratórios.</strong><span class="blog-card-resumo">A Strahl, alinhada com a Lei de Igualdade Salarial (Lei nº 14.611/2023) anuncia a publicação do Relatório de Transparência Salarial e de Critérios…</span><span class="blog-meta">25 de março de 2026 · 1 min de leitura</span></span></a><a class="blog-card" href="blog/mining-block-strahl" data-cat="Produtos"><span class="blog-card-img"><img src="assets/images/blog/mining-block-strahl/capa.jpg" alt="Linha Mining Block® STRAHL Alta Corrente 400A e 630A" loading="lazy"></span><span class="blog-card-body"><span class="blog-cat">Produtos</span><strong>Engenharia de Performance Industrial: O Sistema Mining Block® STRAHL</strong><span class="blog-card-resumo">No complexo cenário das infraestruturas críticas e indústrias de base, a confiabilidade das conexões elétricas é o divisor entre a continuidade operacional e…</span><span class="blog-meta">24 de março de 2026 · 7 min de leitura</span></span></a><a class="blog-card" href="blog/caixa-de-passagem-multiuso-strahl" data-cat="Produtos"><span class="blog-card-img"><img src="assets/images/blog/caixa-de-passagem-multiuso-strahl/capa.jpg" alt="Caixa de Passagem Multiuso STRAHL" loading="lazy"></span><span class="blog-card-body"><span class="blog-cat">Produtos</span><strong>Caixa de Passagem Multiuso STRAHL 315x230x130mm | IP54</strong><span class="blog-card-resumo">Caixa de passagem multiuso STRAHL com grau de proteção IP54. Ideal para organização de cabos e comandos elétricos em áreas externas ou internas. Fabricada em…</span><span class="blog-meta">16 de fevereiro de 2026 · 4 min de leitura</span></span></a><a class="blog-card" href="blog/quadro-de-distribuicao-de-embutir-qd18-pb-strahl" data-cat="Produtos"><span class="blog-card-img"><img src="assets/images/blog/quadro-de-distribuicao-de-embutir-qd18-pb-strahl/capa.jpg" alt="Quadro de Distribuição de embutir QD18-PB STRAHL" loading="lazy"></span><span class="blog-card-body"><span class="blog-cat">Produtos</span><strong>Quadro de Distribuição de embutir QD18-PB STRAHL para 18 Disjuntores DIN | IP40</strong><span class="blog-card-resumo">Quadro de Distribuição (Quadro de Luz) STRAHL QD18-PB com capacidade para até 18 disjuntores DIN. Modelo de embutir, trilho DIN removível e design…</span><span class="blog-meta">23 de janeiro de 2026 · 4 min de leitura</span></span></a><a class="blog-card" href="blog/caixa-uma-sabesp" data-cat="Produtos"><span class="blog-card-img"><img src="assets/images/blog/caixa-uma-sabesp/capa.jpg" alt="Caixa UMA Padrão SABESP STRAHL | para 01 ou 02 Hidrômetros" loading="lazy"></span><span class="blog-card-body"><span class="blog-cat">Produtos</span><strong>Caixa UMA Sabesp: o que é, medidas e como instalar</strong><span class="blog-card-resumo">A Caixa UMA Sabesp (Unidade de Medição de Água), é o item obrigatório instalado no muro frontal do imóvel para abrigar o hidrômetro da concessionária. O…</span><span class="blog-meta">16 de janeiro de 2026 · 7 min de leitura</span></span></a><a class="blog-card" href="blog/plugue-modelo-alemao-schuko-strahl" data-cat="Produtos"><span class="blog-card-img"><img src="assets/images/blog/plugue-modelo-alemao-schuko-strahl/capa.jpg" alt="Plugue Modelo Alemão Schuko STRAHL - 133/BC" loading="lazy"></span><span class="blog-card-body"><span class="blog-cat">Produtos</span><strong>Plugue Modelo Alemão Schuko STRAHL – 133/BC</strong><span class="blog-card-resumo">Plugue Alemão Schuko STRAHL • 16A • 250V • Padrão DIN 49440/41 • IP44 Plugue Macho Modelo Alemao Schuko STRAHL 16A 250V. Uso industrial. Ideal para fornos…</span><span class="blog-meta">9 de janeiro de 2026 · 4 min de leitura</span></span></a><a class="blog-card" href="blog/unidade-combinada-strahl-6-tomadas-20a" data-cat="Produtos"><span class="blog-card-img"><img src="assets/images/blog/unidade-combinada-strahl-6-tomadas-20a/capa.jpg" alt="Unidade Combinada STRAHL | 6 Tomadas 20A Padrão Brasileiro | Disjuntor Bipolar 32A | IP43" loading="lazy"></span><span class="blog-card-body"><span class="blog-cat">Produtos</span><strong>Unidade Combinada STRAHL | 6 Tomadas 20A Padrão Brasileiro | Disjuntor Bipolar 32A | IP43</strong><span class="blog-card-resumo">Unidade Combinada STRAHL pronta para uso. Inclui 6 tomadas 20A (NBR 14136) e disjuntor bipolar 32A. Tensão: 220V/240V. Proteção IP43, ideal para canteiros de…</span><span class="blog-meta">19 de dezembro de 2025 · 4 min de leitura</span></span></a><a class="blog-card" href="blog/plugue-industrial-negativo-cekton-32a-ip44-380" data-cat="Produtos"><span class="blog-card-img"><img src="assets/images/blog/plugue-industrial-negativo-cekton-32a-ip44-380/capa.jpg" alt="Plugue Industrial Negativo CEKTON 32A" loading="lazy"></span><span class="blog-card-body"><span class="blog-cat">Produtos</span><strong>Plugue Industrial Negativo CEKTON 32A • IP44 • 380/415V • NBR-IEC60309</strong><span class="blog-card-resumo">Plugue Negativo CEKTON 32A • IP44. Buchas em Latão Niquelado. Atende NBR-IEC60309 • Tensão: 380/415V. Alta resistência e segurança para instalações elétricas…</span><span class="blog-meta">12 de dezembro de 2025 · 4 min de leitura</span></span></a><a class="blog-card" href="blog/caixa-de-medicao-para-poste-com-lente-strahl-uc3099i" data-cat="Produtos"><span class="blog-card-img"><img src="assets/images/blog/caixa-de-medicao-para-poste-com-lente-strahl-uc3099i/capa.jpg" alt="Caixa de Medição para Poste com Lente | STRAHL UC3099/I" loading="lazy"></span><span class="blog-card-body"><span class="blog-cat">Produtos</span><strong>Caixa de Medição para Poste com Lente | STRAHL UC3099/I</strong><span class="blog-card-resumo">Caixa de Medição para Poste com lente STRAHL UC3099/I. Polifásica (aceita ligações Monofásicas, Bifásicas e Trifásicas), Lente para Leitura, Grau de Proteção…</span><span class="blog-meta">3 de dezembro de 2025 · 4 min de leitura</span></span></a><a class="blog-card" href="blog/quadro-de-distribuicao-q12-pb-strahl-quadro-de-distribuicao-qd12-pb-strahl" data-cat="Produtos"><span class="blog-card-img"><img src="assets/images/blog/quadro-de-distribuicao-q12-pb-strahl-quadro-de-distribuicao-qd12-pb-strahl/capa.jpg" alt="Quadro de Distribuição QD12-PB STRAHL" loading="lazy"></span><span class="blog-card-body"><span class="blog-cat">Produtos</span><strong>Quadro de Distribuição QD12-PB STRAHL para até 12 Disjuntores DIN  • IP40</strong><span class="blog-card-resumo">O Quadro de Distribuição STRAHL QD12-PB é a solução ideal para proteger e organizar a instalação elétrica da sua edificação. Conhecido popularmente como…</span><span class="blog-meta">19 de novembro de 2025 · 4 min de leitura</span></span></a><a class="blog-card" href="blog/caixa-uma-corsan-strahl" data-cat="Produtos"><span class="blog-card-img"><img src="assets/images/blog/caixa-uma-corsan-strahl/capa.jpg" alt="CX-UMA/CORSAN" loading="lazy"></span><span class="blog-card-body"><span class="blog-cat">Produtos</span><strong>Caixa UMA CORSAN: o que é, medidas e como instalar</strong><span class="blog-card-resumo">A busca pela caixa de medição de água ideal, que combine segurança, durabilidade e conformidade, termina aqui. A Caixa UMA CORSAN (Unidade de Medição de…</span><span class="blog-meta">10 de novembro de 2025 · 6 min de leitura</span></span></a><a class="blog-card" href="blog/plugue-industrial-cekton-4076ck" data-cat="Produtos"><span class="blog-card-img"><img src="assets/images/blog/plugue-industrial-cekton-4076ck/capa.jpg" alt="Plugue 4076zCK" loading="lazy"></span><span class="blog-card-body"><span class="blog-cat">Produtos</span><strong>Plugue Industrial CEKTON® 16A • IP44 • 380/415V</strong><span class="blog-card-resumo">O Plugue Industrial CEKTON ® 4076/CK da STRAHL, oferece a máxima segurança e proteção para suas instalações elétricas. Desenvolvido em conformidade com os…</span><span class="blog-meta">31 de outubro de 2025 · 3 min de leitura</span></span></a><a class="blog-card" href="blog/transparencia-salarial-na-strahl" data-cat="Transparência"><span class="blog-card-img"><img src="assets/images/blog/transparencia-salarial-na-strahl/capa.jpg" alt="Transparência Salarial na Strahl" loading="lazy"></span><span class="blog-card-body"><span class="blog-cat">Transparência</span><strong>Compromisso com a Transparência Salarial na Strahl</strong><span class="blog-card-resumo">Na Strahl, a igualdade e a transparência são valores inegociáveis. Por isso, estamos totalmente alinhados com a Lei de Igualdade Salarial (Lei nº…</span><span class="blog-meta">30 de setembro de 2025 · 2 min de leitura</span></span></a><a class="blog-card" href="blog/tomadas-e-plugues-industriais-cekton" data-cat="Lançamentos"><span class="blog-card-img"><img src="assets/images/blog/tomadas-e-plugues-industriais-cekton/capa.jpg" alt="Tomadas e Plugues Industriais Cekton" loading="lazy"></span><span class="blog-card-body"><span class="blog-cat">Lançamentos</span><strong>Nova Linha de Tomadas e Plugues Industriais Cekton® Strahl: Revolucionando o Mercado de Tomadas e Plugues Industriais!</strong><span class="blog-card-resumo">Apresentamos a nova Linha de Tomadas e Plugues Industriais Cekton® Strahl, uma inovação que promete redefinir padrões na indústria de tomadas e plugues…</span><span class="blog-meta">28 de março de 2025 · 4 min de leitura</span></span></a><a class="blog-card" href="blog/strahl-industria-de-materiais-eletricos" data-cat="Institucional"><span class="blog-card-img"><img src="assets/images/blog/strahl-industria-de-materiais-eletricos/capa.jpg" alt="STRAHL" loading="lazy"></span><span class="blog-card-body"><span class="blog-cat">Institucional</span><strong>Conheça a STRAHL. Mais de 35 anos ajudando a Construir o Brasil.</strong><span class="blog-card-resumo">Para conhecer mais sobre a empresa, convidamos você a conferir a STRAHL por dentro, assistindo nosso filme Institucional.</span><span class="blog-meta">23 de março de 2023 · 4 min de leitura</span></span></a><a class="blog-card" href="blog/strahl-conquista-o-rotulo-ecologico-abnt" data-cat="Institucional"><span class="blog-card-img"><img src="assets/images/blog/strahl-conquista-o-rotulo-ecologico-abnt/foto-1.jpg" alt="STRAHL Conquista o Rótulo Ecológico ABNT-PE-425" loading="lazy"></span><span class="blog-card-body"><span class="blog-cat">Institucional</span><strong>STRAHL Conquista o Rótulo Ecológico ABNT-PE-425</strong><span class="blog-card-resumo">A STRAHL mais uma vez sai na frente, provando que pensa no futuro, e está preocupada em cuidar e deixar um mundo melhor para as gerações que virão. São mais…</span><span class="blog-meta">22 de setembro de 2022 · 4 min de leitura</span></span></a><a class="blog-card" href="blog/iso-90012015-atualizada-garante-processos-certificados-na-strahl" data-cat="Institucional"><span class="blog-card-img"><img src="assets/images/blog/iso-90012015-atualizada-garante-processos-certificados-na-strahl/capa.jpg" alt="ISO 9001-2015" loading="lazy"></span><span class="blog-card-body"><span class="blog-cat">Institucional</span><strong>ISO 9001:2015 Atualizada Garante Processos Certificados na STRAHL</strong><span class="blog-card-resumo">É com muito orgulho que comunicamos a nossos clientes, representantes e parceiros de negócios que a STRAHL acaba de atualizar sua certificação para a versão…</span><span class="blog-meta">16 de julho de 2021 · 4 min de leitura</span></span></a><a class="blog-card" href="blog/comunicado-strahl" data-cat="Institucional"><span class="blog-card-img"><img src="assets/images/blog/comunicado-strahl/foto-1.jpg" alt="Comunicado STRAHL" loading="lazy"></span><span class="blog-card-body"><span class="blog-cat">Institucional</span><strong>Comunicado STRAHL</strong><span class="blog-card-resumo">A STRAHL completará 35 anos em 2021. Consolidou-se ao longo dos anos como uma indústria brasileira comprometida e responsável. Atenta as mudanças do mercado…</span><span class="blog-meta">13 de outubro de 2020 · 2 min de leitura</span></span></a><a class="blog-card" href="blog/tomadas-a-prova-dagua-evitam-prejuizos-na-rede-eletrica-e-nos-equipamentos" data-cat="Produtos"><span class="blog-card-img"><img src="assets/images/blog/tomadas-a-prova-dagua-evitam-prejuizos-na-rede-eletrica-e-nos-equipamentos/capa.jpg" alt="Tomadas à prova d’água evitam prejuízos na rede elétrica e nos equipamentos" loading="lazy"></span><span class="blog-card-body"><span class="blog-cat">Produtos</span><strong>Tomadas à prova d’água evitam prejuízos na rede elétrica e nos equipamentos</strong><span class="blog-card-resumo">Contar com uma linha de plugues e tomadas resistentes à água em sua empresa ou estabelecimento comercial pode ser uma estratégia para evitar muitos prejuízos.</span><span class="blog-meta">12 de maio de 2020 · 3 min de leitura</span></span></a><a class="blog-card" href="blog/construindo-ou-reformando-veja-os-cuidados-para-garantir-a-seguranca-do-circuito-eletrico" data-cat="Produtos"><span class="blog-card-img"><img src="assets/images/blog/construindo-ou-reformando-veja-os-cuidados-para-garantir-a-seguranca-do-circuito-eletrico/capa.jpg" alt="Quadros de distribuição STRAHL" loading="lazy"></span><span class="blog-card-body"><span class="blog-cat">Produtos</span><strong>Construindo ou reformando? Veja os cuidados para garantir a segurança do circuito elétrico.</strong><span class="blog-card-resumo">Quem não se lembra dos antigos Quadros de Distribuição de energia elétrica, que iam juntando ferrugem e apresentavam riscos de curtos e incêndios? Como…</span><span class="blog-meta">4 de maio de 2020 · 3 min de leitura</span></span></a><a class="blog-card" href="blog/plugues-e-tomadas-industriais-seguranca-em-primeiro-lugar" data-cat="Produtos"><span class="blog-card-img"><img src="assets/images/blog/plugues-e-tomadas-industriais-seguranca-em-primeiro-lugar/capa.jpg" alt="Tomadas Industriais" loading="lazy"></span><span class="blog-card-body"><span class="blog-cat">Produtos</span><strong>Plugues e tomadas industriais STRAHL. Segurança em primeiro lugar.</strong><span class="blog-card-resumo">Uma série de itens compõem uma instalação elétrica industrial. E cada item é importante para garantir a alimentação de energia para os maquinários.</span><span class="blog-meta">4 de dezembro de 2019 · 3 min de leitura</span></span></a></div>
+    </div>
+  </section>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Blog", "name": "Blog STRAHL", "url": "https://www.strahl.com/blog/", "publisher": {"@type": "Organization", "name": "STRAHL", "url": "https://www.strahl.com/"}, "blogPost": [{"@type": "BlogPosting", "headline": "Relatório de Transparência Salarial e de Critérios Remuneratórios 2º semestre de 2026", "url": "https://www.strahl.com/blog/relatorio-de-transp-salarial-2-semestre-2026", "datePublished": "2026-09-23"}, {"@type": "BlogPosting", "headline": "Linha Cekton® Strahl: Guia Completo de Tomadas e Plugues Industriais", "url": "https://www.strahl.com/blog/linha-cekton-strahlconecta", "datePublished": "2026-08-07"}, {"@type": "BlogPosting", "headline": "Tomada de Sobrepor Industrial CEKTON IP44: o que é, como funciona e como instalar", "url": "https://www.strahl.com/blog/tomada-de-sobrepor-industrial-cekton-ip44", "datePublished": "2026-07-08"}, {"@type": "BlogPosting", "headline": "Plugue Industrial CEKTON IP44: o que é, como funciona e como instalar", "url": "https://www.strahl.com/blog/plugue-industrial-cekton-ip44", "datePublished": "2026-06-25"}, {"@type": "BlogPosting", "headline": "Caixa UMA CAESB: o que é, medidas e como instalar", "url": "https://www.strahl.com/blog/caixa-uma-caesb", "datePublished": "2026-06-17"}, {"@type": "BlogPosting", "headline": "Relatório de Transparência Salarial e de Critérios Remuneratórios.", "url": "https://www.strahl.com/blog/relatorio-de-transparencia-salarial-2026", "datePublished": "2026-03-25"}, {"@type": "BlogPosting", "headline": "Engenharia de Performance Industrial: O Sistema Mining Block® STRAHL", "url": "https://www.strahl.com/blog/mining-block-strahl", "datePublished": "2026-03-24"}, {"@type": "BlogPosting", "headline": "Caixa de Passagem Multiuso STRAHL 315x230x130mm | IP54", "url": "https://www.strahl.com/blog/caixa-de-passagem-multiuso-strahl", "datePublished": "2026-02-16"}, {"@type": "BlogPosting", "headline": "Quadro de Distribuição de embutir QD18-PB STRAHL para 18 Disjuntores DIN | IP40", "url": "https://www.strahl.com/blog/quadro-de-distribuicao-de-embutir-qd18-pb-strahl", "datePublished": "2026-01-23"}, {"@type": "BlogPosting", "headline": "Caixa UMA Sabesp: o que é, medidas e como instalar", "url": "https://www.strahl.com/blog/caixa-uma-sabesp", "datePublished": "2026-01-16"}, {"@type": "BlogPosting", "headline": "Plugue Modelo Alemão Schuko STRAHL – 133/BC", "url": "https://www.strahl.com/blog/plugue-modelo-alemao-schuko-strahl", "datePublished": "2026-01-09"}, {"@type": "BlogPosting", "headline": "Unidade Combinada STRAHL | 6 Tomadas 20A Padrão Brasileiro | Disjuntor Bipolar 32A | IP43", "url": "https://www.strahl.com/blog/unidade-combinada-strahl-6-tomadas-20a", "datePublished": "2025-12-19"}, {"@type": "BlogPosting", "headline": "Plugue Industrial Negativo CEKTON 32A • IP44 • 380/415V • NBR-IEC60309", "url": "https://www.strahl.com/blog/plugue-industrial-negativo-cekton-32a-ip44-380", "datePublished": "2025-12-12"}, {"@type": "BlogPosting", "headline": "Caixa de Medição para Poste com Lente | STRAHL UC3099/I", "url": "https://www.strahl.com/blog/caixa-de-medicao-para-poste-com-lente-strahl-uc3099i", "datePublished": "2025-12-03"}, {"@type": "BlogPosting", "headline": "Quadro de Distribuição QD12-PB STRAHL para até 12 Disjuntores DIN  • IP40", "url": "https://www.strahl.com/blog/quadro-de-distribuicao-q12-pb-strahl-quadro-de-distribuicao-qd12-pb-strahl", "datePublished": "2025-11-19"}, {"@type": "BlogPosting", "headline": "Caixa UMA CORSAN: o que é, medidas e como instalar", "url": "https://www.strahl.com/blog/caixa-uma-corsan-strahl", "datePublished": "2025-11-10"}, {"@type": "BlogPosting", "headline": "Plugue Industrial CEKTON® 16A • IP44 • 380/415V", "url": "https://www.strahl.com/blog/plugue-industrial-cekton-4076ck", "datePublished": "2025-10-31"}, {"@type": "BlogPosting", "headline": "Compromisso com a Transparência Salarial na Strahl", "url": "https://www.strahl.com/blog/transparencia-salarial-na-strahl", "datePublished": "2025-09-30"}, {"@type": "BlogPosting", "headline": "Nova Linha de Tomadas e Plugues Industriais Cekton® Strahl: Revolucionando o Mercado de Tomadas e Plugues Industriais!", "url": "https://www.strahl.com/blog/tomadas-e-plugues-industriais-cekton", "datePublished": "2025-03-28"}, {"@type": "BlogPosting", "headline": "Conheça a STRAHL. Mais de 35 anos ajudando a Construir o Brasil.", "url": "https://www.strahl.com/blog/strahl-industria-de-materiais-eletricos", "datePublished": "2023-03-23"}]}</script>
+</div>
+</main>
+
+<!-- ══════════════ KIT TÉCNICO — formulário (envia o pedido pelo WhatsApp de vendas) ══════════════
+     Abrir com: onclick="abrirKitTecnico('Nome do produto')". Lógica em assets/js/main.js.
+-->
+<div class="kit-overlay" id="kit-overlay" onclick="if(event.target===this)fecharKitTecnico()">
+  <div class="kit-modal" role="dialog" aria-modal="true" aria-labelledby="kit-titulo">
+    <div class="kit-modal-head">
+      <button type="button" class="kit-close" onclick="fecharKitTecnico()" aria-label="Fechar">×</button>
+      <div class="kit-eyebrow">Para projetos e especificação</div>
+      <h3 id="kit-titulo">Solicitar <span>Kit Técnico</span></h3>
+      <p>O site traz códigos, especificações e diferenciais de cada linha. Para o seu projeto, nossa equipe técnica envia o material complementar, inclusive arquivos que ainda não estão publicados. Preencha seus dados.</p>
+      <div class="kit-items"><span>Datasheet</span><span>Desenhos técnicos</span><span>Arquivos DWG</span><span>Catálogo técnico</span><span>Suporte da engenharia</span></div>
+    </div>
+    <form class="kit-form" onsubmit="enviarKitTecnico(event)">
+      <div class="kit-full"><label for="kit-produto">Produto ou linha</label><input id="kit-produto" type="text" placeholder="Ex.: Mining Block Ultrarresistente 32A"></div>
+      <div><label for="kit-nome">Nome *</label><input id="kit-nome" type="text" required autocomplete="name"></div>
+      <div><label for="kit-empresa">Empresa *</label><input id="kit-empresa" type="text" required autocomplete="organization"></div>
+      <div><label for="kit-email">E-mail *</label><input id="kit-email" type="email" required autocomplete="email"></div>
+      <div><label for="kit-telefone">WhatsApp *</label><input id="kit-telefone" type="tel" required autocomplete="tel" placeholder="(11) 90000-0000"></div>
+      <div class="kit-full"><label for="kit-perfil">Perfil *</label>
+        <select id="kit-perfil" required>
+          <option value="">Selecione</option>
+          <option>Engenharia / Projetista / Especificador</option>
+          <option>Indústria (manutenção e operação)</option>
+          <option>Indústria (fabricante de máquinas e equipamentos, OEM)</option>
+          <option>Construtora / Incorporadora</option>
+          <option>Instalador / Eletricista</option>
+          <option>Revenda / Distribuidor</option>
+          <option>Concessionária / Saneamento</option>
+          <option>Outro</option>
+        </select>
+      </div>
+      <div class="kit-full"><label for="kit-projeto">Projeto, concessionária ou região</label><input id="kit-projeto" type="text" placeholder="Ex.: entrada de energia Enel SP, condomínio 40 unidades"></div>
+      <div class="kit-full"><label for="kit-mensagem">Mensagem</label><textarea id="kit-mensagem" placeholder="Conte o que precisa (opcional)"></textarea></div>
+      <label class="kit-consent kit-full"><input type="checkbox" required> <span>Autorizo a STRAHL a usar estes dados para contato comercial e envio do material técnico, conforme a LGPD.</span></label>
+      <div class="kit-full"><button type="submit" class="btn-primary">Enviar pelo WhatsApp <img src="assets/images/icons/arrow_forward.svg" class="icon icon-white" style="width:18px;height:18px"></button></div>
+      <p class="kit-note kit-full">O pedido abre no WhatsApp com seus dados preenchidos. Basta tocar em enviar.</p>
+    </form>
+  </div>
+</div>
+
+<script src="assets/js/main.js?v=20261204a" defer></script>
+</body>
+</html>

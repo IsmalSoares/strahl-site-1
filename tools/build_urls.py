@@ -10,6 +10,8 @@ As URLs mantêm as já indexadas do site anterior (www.strahl.com/linhas/...). A
 igual à de assets/js/main.js.
 """
 import hashlib, html, json, os, re, shutil, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import blog
 
 MODO = sys.argv[1] if len(sys.argv) > 1 else 'local'
 assert MODO in ('teste', 'local', 'producao'), 'modo: teste | local | producao'
@@ -105,11 +107,11 @@ faltando = set(ROTAS) - set(blocos)
 assert not faltando, f'páginas sem bloco na fonte: {faltando}'
 
 
-def ajusta_cabeca(pid, titulo, desc):
+def ajusta_cabeca(pid, titulo, desc, rota=None):
     h = cabeca
     if MODO == 'producao':
         h = re.sub(r'<!-- AMBIENTE DE TESTE[^\n]*\n<meta name="robots" content="noindex, nofollow">\n', '', h)
-    canon = DOMINIO + ROTAS[pid]
+    canon = DOMINIO + (ROTAS[pid] if rota is None else rota)
     h = re.sub(r'<title>.*?</title>', f'<title>{html.escape(titulo)}</title>', h, count=1, flags=re.S)
     h = re.sub(r'<meta name="description" content="[^"]*">', f'<meta name="description" content="{html.escape(desc)}">', h, count=1)
     h = re.sub(r'<meta property="og:title" content="[^"]*">', f'<meta property="og:title" content="{html.escape(titulo)}">', h, count=1)
@@ -151,6 +153,9 @@ for pid in ROTAS:
     nome = SEO[pid][0].split(' | ')[0] if pid in SEO else (texto(h1.group(1)) if h1 else pid)
     indice.append({'p': pid, 'u': url(pid), 'n': nome, 'k': TIPO.get(ROTAS[pid].split('/')[0], 'STRAHL'),
                    'x': texto_busca(blocos[pid])})
+POSTS = blog.carregar(ROOT)
+for p in POSTS:
+    indice.append({'p': '', 'u': p['rota'] + EXT, 'n': p['titulo'], 'k': 'Blog', 'x': p['texto'][:4000]})
 js_indice = 'window.BUSCA_INDICE=' + json.dumps(indice, ensure_ascii=False, separators=(',', ':')) + ';\n'
 open(os.path.join(ROOT, 'assets/js/busca-indice.js'), 'w', encoding='utf-8').write(js_indice)
 BUSCA_V = hashlib.md5(js_indice.encode()).hexdigest()[:8]
@@ -189,10 +194,13 @@ for antiga, nova in REDIRECIONA.items():
 <script>location.replace("{alvo}" + location.search + location.hash);</script></body></html>
 ''')
 
+gerados += blog.gerar({'ROOT': ROOT, 'DOMINIO': DOMINIO, 'EXT': EXT, 'ROTAS': ROTAS, 'rodape': rodape,
+                       'ajusta_cabeca': ajusta_cabeca, 'links_reais': links_reais}, POSTS)
+
 linhas_sm = ''.join(f'  <url><loc>{DOMINIO + r}</loc></url>\n' for r in gerados)
 open(os.path.join(ROOT, 'sitemap.xml'), 'w', encoding='utf-8').write(
     f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{linhas_sm}</urlset>\n')
 robots = ('User-agent: *\nAllow: /\n\nSitemap: https://www.strahl.com/sitemap.xml\n' if MODO == 'producao'
           else 'User-agent: *\nDisallow: /\n')
 open(os.path.join(ROOT, 'robots.txt'), 'w', encoding='utf-8').write(robots)
-print(f'{MODO}: {len(gerados)} páginas, índice de busca {len(js_indice)//1024} KB, {len(REDIRECIONA)} redirecionamento(s), sitemap com {len(gerados)} URLs')
+print(f'{MODO}: {len(gerados)} páginas ({len(POSTS)} posts no blog), índice de busca {len(js_indice)//1024} KB, {len(REDIRECIONA)} redirecionamento(s), sitemap com {len(gerados)} URLs')

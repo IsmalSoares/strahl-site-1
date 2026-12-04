@@ -52,6 +52,11 @@ strahl-site/
 - As URLs mantêm as já indexadas do strahl.com (`/linhas/...`). A tabela `ROTAS` fica em `tools/build_urls.py`
   e em `assets/js/main.js` (as duas precisam ser iguais).
 - Não editar os HTML gerados: rodar o build de novo depois de mudar `index-fonte.html`.
+- Blog (`www.strahl.com/blog/`): cada post é um arquivo `blog-fonte/posts/SLUG.html` (cabeçalho com titulo,
+  descricao, data, categoria, capa, linhas; depois o texto em HTML simples). Imagens em `assets/images/blog/SLUG/`.
+  O build (`tools/blog.py`) gera `blog/index.html`, um arquivo por post, `blog/feed.xml`, entra no sitemap e na
+  pesquisa. Os 26 posts vieram do WordPress antigo (blog.strahl.com); a lista de redirecionamentos 301 para o
+  servidor antigo fica em `tools/blog-redirecionamentos-301.txt`.
 - Conteúdo guardado fora do ar: o que estiver entre `<!--OCULTO-->` e `<!--/OCULTO-->` no `index-fonte.html` não vai
   para o site. Hoje: homologação COPASA (textos, SKU CX-UMA/COPASA e foto; contador da Home de 5+ para 4+).
   Para voltar a mostrar, apagar só os marcadores (e o contador volta para 5+).

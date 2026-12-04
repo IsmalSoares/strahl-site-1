@@ -639,3 +639,22 @@ function dsSetImgCustom(imgId, thumb, src) {
     document.body.appendChild(ov);
     ov.querySelector('.foto-overlay-fechar').focus();
   }
+
+
+  // ─── Blog: filtro por categoria na página inicial (blog/?categoria=Produtos abre já filtrado) ───
+  function blogFiltro(btn) {
+    var cat = btn.getAttribute('data-cat');
+    document.querySelectorAll('.blog-filtro').forEach(function(b) { b.classList.toggle('active', b === btn); });
+    document.querySelectorAll('#page-blog .blog-card').forEach(function(c) {
+      c.style.display = (!cat || c.getAttribute('data-cat') === cat) ? '' : 'none';
+    });
+    var grid = document.querySelector('#page-blog .blog-grid');
+    if (grid) grid.classList.toggle('blog-grid--filtrado', !!cat);
+  }
+  document.addEventListener('DOMContentLoaded', function() {
+    if (document.querySelector('.blog-page')) { var nb = document.getElementById('nav-blog'); if (nb) nb.classList.add('active'); }
+    var cat = new URLSearchParams(location.search).get('categoria');
+    if (!cat) return;
+    var btn = Array.prototype.find.call(document.querySelectorAll('.blog-filtro'), function(b) { return b.getAttribute('data-cat') === cat; });
+    if (btn) blogFiltro(btn);
+  });
