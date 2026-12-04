@@ -1,18 +1,14 @@
+# Sistema
 .DS_Store
-assets/.DS_Store
 .claude/
 
-# PDFs de referência interna — não disponibilizar publicamente
-assets/datasheets/*.pdf
+# Site gerado pelo build (tools/build_urls.py): é o que vai para a hospedagem, não fica no GitHub
+/site/
 
-# Material de trabalho local (não publicar)
-backups/
+# Material de trabalho local: catálogos, planilhas, zips, backups (fica só no computador)
+/_material-local/
+
+# Catálogos e PDFs de referência: entregues só pelo Kit Técnico, nunca publicados
+*.pdf
 *.zip
-/*.pdf
-/files/
-/datasheets/
-assets/Qds/
-assets/images/CMAs/
-assets/images/mining/_extraidos/
-# Catálogos e PDFs de referência: entregues só pelo Kit Técnico
-assets/images/**/*.pdf
+*.xlsx

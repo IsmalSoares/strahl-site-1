@@ -29,16 +29,16 @@ MESES = ['janeiro', 'fevereiro', 'março', 'abril', 'maio', 'junho', 'julho', 'a
 # cartões das linhas citadas no post: página -> (selo, nome, foto)
 LINHAS = {
     'cekton': ('Tomadas e plugues', 'Linha Cekton', 'assets/images/cekton/produto_3076ck_principal.jpg'),
-    'storm-block': ('Linha IP67', 'Storm Block', 'assets/images/Storm%20Block/banner-produto.jpg'),
+    'storm-block': ('Linha IP67', 'Storm Block', 'assets/images/storm-block/banner-produto.jpg'),
     'data-block': ('Data centers', 'Data Block', 'assets/images/data-block/Data-Block-Plugue-e-Acoplamento-Azul.jpg'),
     'mining-termoplastica': ('Bloqueio mecânico', 'Mining Block', 'assets/images/mining/BM-4206.jpg'),
-    'schuko': ('Padrão alemão', 'Linha Schuko', 'assets/images/Schuko/133zBC.jpg'),
+    'schuko': ('Padrão alemão', 'Linha Schuko', 'assets/images/schuko/133zBC.jpg'),
     'unidades-combinadas': ('Tomada e proteção', 'Unidades Combinadas', 'assets/images/unidadescombinadas/2910-Fechada.jpg'),
-    'qd': ('Distribuição', 'Quadros de Distribuição', 'assets/images/QDs/Abertura-de-linha-QDs.jpg'),
-    'hidrometro': ('Medição de água', 'Caixas para Hidrômetro', 'assets/images/Caixas-de-Medicao-de-Agua/01-Caixas-para-Hidrometro/Caixas-para-Hidrometro-abertura.jpg'),
-    'caixas-passagem': ('Instalação', 'Caixas de Passagem', 'assets/images/Caixas-e-Centros-de-Medicao/06-Caixas-de-Passagem-e-Distribuicao/Caixas-de-Passagem-abertura.jpg'),
-    'caixas-individuais': ('Medição de energia', 'Caixas de Medição Individuais', 'assets/images/Caixas-e-Centros-de-Medicao/05-Caixas-de-Medicao-Individuais/Caixas-Individuais-abertura.jpg'),
-    'cmas': ('Medição de energia', 'CMAs', 'assets/images/Caixas-e-Centros-de-Medicao/01-CMAs/CMA-abertura.jpg'),
+    'qd': ('Distribuição', 'Quadros de Distribuição', 'assets/images/qds/Abertura-de-linha-QDs.jpg'),
+    'hidrometro': ('Medição de água', 'Caixas para Hidrômetro', 'assets/images/caixas-de-medicao-de-agua/01-caixas-para-hidrometro/Caixas-para-Hidrometro-abertura.jpg'),
+    'caixas-passagem': ('Instalação', 'Caixas de Passagem', 'assets/images/caixas-e-centros-de-medicao/06-caixas-de-passagem-e-distribuicao/Caixas-de-Passagem-abertura.jpg'),
+    'caixas-individuais': ('Medição de energia', 'Caixas de Medição Individuais', 'assets/images/caixas-e-centros-de-medicao/05-caixas-de-medicao-individuais/Caixas-Individuais-abertura.jpg'),
+    'cmas': ('Medição de energia', 'CMAs', 'assets/images/caixas-e-centros-de-medicao/01-cmas/CMA-abertura.jpg'),
 }
 
 
@@ -118,7 +118,7 @@ def _pagina(ctx, cabeca, bloco):
 
 
 def _grava(ctx, rota_arquivo, conteudo):
-    destino = os.path.join(ctx['ROOT'], rota_arquivo)
+    destino = os.path.join(ctx['OUT'], rota_arquivo)
     os.makedirs(os.path.dirname(destino), exist_ok=True)
     open(destino, 'w', encoding='utf-8').write(conteudo)
 
@@ -126,7 +126,7 @@ def _grava(ctx, rota_arquivo, conteudo):
 def gerar(ctx, posts):
     D, EXT = ctx['DOMINIO'], ctx['EXT']
     # limpa posts antigos gerados (post apagado da fonte some do site)
-    pasta = os.path.join(ctx['ROOT'], 'blog')
+    pasta = os.path.join(ctx['OUT'], 'blog')
     if os.path.isdir(pasta):
         for f in glob.glob(os.path.join(pasta, '*.html')):
             os.remove(f)

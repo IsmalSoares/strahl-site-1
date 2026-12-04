@@ -1,17 +1,20 @@
-"""Gera o site publicado: um arquivo HTML por página, com URL própria, título, descrição e canonical.
+"""Gera o site na pasta site/: um arquivo HTML por página, com URL própria, título, descrição e canonical.
 
-Fonte única: index-fonte.html (todas as páginas juntas; é nele que se edita o conteúdo).
-Uso (na pasta do site):
-    python3 tools/build_urls.py teste      -> GitHub Pages de teste (https://ismalsoares.github.io/strahl-site-1/), com noindex
-    python3 tools/build_urls.py local      -> teste no computador (python3 -m http.server), links terminam em .html
-    python3 tools/build_urls.py producao   -> www.strahl.com, sem noindex, com sitemap.xml e robots.txt
+Fontes: index-fonte.html (páginas), blog-fonte/posts/ (blog), assets/ (CSS, JS, fotos).
+A pasta site/ é o resultado: é ela que vai para a hospedagem. Não editar nada dentro de site/.
 
+Uso (na pasta do projeto):
+    python3 tools/build_urls.py local      -> teste no computador (servidor na pasta site/), links terminam em .html
+    python3 tools/build_urls.py teste      -> piloto no GitHub Pages (https://ismalsoares.github.io/strahl-site-1/), com noindex
+    python3 tools/build_urls.py producao   -> www.strahl.com (Hostinger): sem noindex, com .htaccess, sitemap.xml e robots.txt
+
+No fim o build confere todos os links e imagens; se algo estiver quebrado, ele para com ERRO e lista o que corrigir.
 As URLs mantêm as já indexadas do site anterior (www.strahl.com/linhas/...). A tabela fica em ROTAS,
 igual à de assets/js/main.js.
 """
 import hashlib, html, json, os, re, shutil, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import blog
+import blog, saida
 
 MODO = sys.argv[1] if len(sys.argv) > 1 else 'local'
 assert MODO in ('teste', 'local', 'producao'), 'modo: teste | local | producao'
@@ -19,6 +22,9 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DOMINIO = 'https://www.strahl.com/'
 BASE = {'teste': '/strahl-site-1/', 'local': '/', 'producao': '/'}[MODO]
 EXT = '.html' if MODO == 'local' else ''
+OUT = os.path.join(ROOT, 'site')   # pasta publicada (vai para a hospedagem); não fica no GitHub
+saida.limpar(OUT)
+saida.copiar_assets(ROOT, OUT)
 
 ROTAS = {
     'home': '', 'cekton': 'linhas/tomadas-e-plugues-industriais', 'storm-block': 'linhas/storm-block-ip67', 'data-block': 'linhas/data-block', 'schuko': 'linhas/schuko',
@@ -157,7 +163,7 @@ POSTS = blog.carregar(ROOT)
 for p in POSTS:
     indice.append({'p': '', 'u': p['rota'] + EXT, 'n': p['titulo'], 'k': 'Blog', 'x': p['texto'][:4000]})
 js_indice = 'window.BUSCA_INDICE=' + json.dumps(indice, ensure_ascii=False, separators=(',', ':')) + ';\n'
-open(os.path.join(ROOT, 'assets/js/busca-indice.js'), 'w', encoding='utf-8').write(js_indice)
+open(os.path.join(OUT, 'assets/js/busca-indice.js'), 'w', encoding='utf-8').write(js_indice)
 BUSCA_V = hashlib.md5(js_indice.encode()).hexdigest()[:8]
 
 gerados = []
@@ -175,14 +181,14 @@ for pid in ROTAS:
         desc = texto(resumo.group(1)) if resumo else texto((hero.group(1) or hero.group(2)) if hero else nome)
     pagina = ajusta_cabeca(pid, titulo, corta(desc)) + '<main id="main-content">\n' + bloco + '\n</main>\n\n' + rodape
     pagina = links_reais(pagina)
-    destino = os.path.join(ROOT, (ROTAS[pid] or 'index') + '.html')
+    destino = os.path.join(OUT, (ROTAS[pid] or 'index') + '.html')
     os.makedirs(os.path.dirname(destino), exist_ok=True)
     open(destino, 'w', encoding='utf-8').write(pagina)
     gerados.append(ROTAS[pid])
 
 for antiga, nova in REDIRECIONA.items():
     alvo = BASE + (nova + EXT if nova else '')
-    d = os.path.join(ROOT, antiga + '.html')
+    d = os.path.join(OUT, antiga + '.html')
     os.makedirs(os.path.dirname(d), exist_ok=True)
     open(d, 'w', encoding='utf-8').write(f'''<!DOCTYPE html>
 <html lang="pt-BR"><head><meta charset="utf-8">
@@ -194,13 +200,44 @@ for antiga, nova in REDIRECIONA.items():
 <script>location.replace("{alvo}" + location.search + location.hash);</script></body></html>
 ''')
 
-gerados += blog.gerar({'ROOT': ROOT, 'DOMINIO': DOMINIO, 'EXT': EXT, 'ROTAS': ROTAS, 'rodape': rodape,
+gerados += blog.gerar({'ROOT': ROOT, 'OUT': OUT, 'DOMINIO': DOMINIO, 'EXT': EXT, 'ROTAS': ROTAS, 'rodape': rodape,
                        'ajusta_cabeca': ajusta_cabeca, 'links_reais': links_reais}, POSTS)
 
 linhas_sm = ''.join(f'  <url><loc>{DOMINIO + r}</loc></url>\n' for r in gerados)
-open(os.path.join(ROOT, 'sitemap.xml'), 'w', encoding='utf-8').write(
+open(os.path.join(OUT, 'sitemap.xml'), 'w', encoding='utf-8').write(
     f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{linhas_sm}</urlset>\n')
 robots = ('User-agent: *\nAllow: /\n\nSitemap: https://www.strahl.com/sitemap.xml\n' if MODO == 'producao'
           else 'User-agent: *\nDisallow: /\n')
-open(os.path.join(ROOT, 'robots.txt'), 'w', encoding='utf-8').write(robots)
-print(f'{MODO}: {len(gerados)} páginas ({len(POSTS)} posts no blog), índice de busca {len(js_indice)//1024} KB, {len(REDIRECIONA)} redirecionamento(s), sitemap com {len(gerados)} URLs')
+open(os.path.join(OUT, 'robots.txt'), 'w', encoding='utf-8').write(robots)
+
+# Página de erro 404 (endereço que não existe)
+bloco_404 = '''<div class="page active" id="page-404">
+  <section class="py-section" style="background:var(--gray-bg);min-height:50vh">
+    <div class="container" style="text-align:center;max-width:640px">
+      <div class="section-label">Erro 404</div>
+      <h1 class="section-title" style="margin-bottom:12px">Página não encontrada</h1>
+      <p style="color:var(--text-muted);margin-bottom:28px">O endereço pode ter mudado. Use a pesquisa no topo da página ou escolha um caminho abaixo.</p>
+      <p style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap">
+        <a class="btn-primary" href="" style="text-decoration:none">IR PARA A HOME</a>
+        <a class="btn-secondary" href="blog/" style="text-decoration:none">VER O BLOG</a>
+        <a class="btn-secondary" href="contato''' + EXT + '''" style="text-decoration:none">FALE CONOSCO</a>
+      </p>
+    </div>
+  </section>
+</div>'''
+c404 = ajusta_cabeca('home', 'Página não encontrada | STRAHL', 'Página não encontrada no site da STRAHL.', '404')
+c404 = c404.replace('<meta charset="utf-8">', '<meta charset="utf-8">\n<meta name="robots" content="noindex">', 1)
+open(os.path.join(OUT, '404.html'), 'w', encoding='utf-8').write(
+    links_reais(c404 + '<main id="main-content">\n' + bloco_404 + '\n</main>\n\n' + rodape))
+open(os.path.join(OUT, '.nojekyll'), 'w').close()
+if MODO == 'producao':
+    saida.htaccess(OUT, REDIRECIONA, DOMINIO)
+
+saida.ajustar_html(OUT)
+problemas = saida.verificar(OUT, BASE, EXT)
+if problemas:
+    print(f'ERRO: {len(problemas)} link(s) ou imagem(ns) quebrado(s). Corrigir antes de publicar:')
+    for p in problemas[:60]:
+        print('  ', p)
+    sys.exit(1)
+print(f'{MODO}: pasta site/ pronta. {len(gerados)} páginas ({len(POSTS)} posts no blog), índice de busca {len(js_indice)//1024} KB, {len(REDIRECIONA)} redirecionamento(s), sitemap com {len(gerados)} URLs. Links e imagens conferidos: nenhum quebrado.')
