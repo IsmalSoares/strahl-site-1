@@ -1,7 +1,8 @@
 # STRAHL — Site Institucional
 
 ## Stack
-HTML/CSS/JS puro, sem framework. Um build em Python (só biblioteca padrão) gera o site estático na pasta `site/`.
+HTML/CSS/JS puro, sem framework. Um build em Python gera o site estático na pasta `site/`
+(biblioteca padrão + Pillow para as fotos WebP: `pip3 install pillow`; sem Pillow o site sai sem WebP).
 Sem banco de dados e sem PHP: qualquer hospedagem de arquivos serve (oficial: Hostinger).
 
 ## Estrutura de pastas
@@ -46,6 +47,12 @@ conforme a tabela `ROTAS` (ex.: `page-storm-block` → `site/linhas/storm-block-
 - Modos: `local` (links com `.html`), `teste` (piloto, com noindex), `producao` (www.strahl.com, sem noindex, com `.htaccess`).
 - As URLs mantêm as já indexadas do strahl.com (`/linhas/...`). A tabela `ROTAS` fica em `tools/build_urls.py`
   e em `assets/js/main.js` (as duas precisam ser iguais). Endereços antigos: `REDIRECIONA` (vira 301 no `.htaccess`).
+- Fotos: continuar colocando JPG/PNG em `assets/images/` e citando o .jpg/.png no `index-fonte.html`. O build cria a versão
+  WebP (lado maior até 1600 px), troca os endereços no site, põe `width`/`height` reais e `loading="lazy"` (menos nas
+  3 primeiras fotos da página). As tags `<meta>` (og:image) continuam com o JPG, que as redes sociais leem melhor.
+  Só refaz o WebP de foto que mudou (o primeiro build depois de apagar `site/` leva cerca de 1 minuto).
+- Vídeos do YouTube: colar o `<iframe>` normal (embed). O build troca por uma capa leve; o vídeo (youtube-nocookie)
+  só carrega quando a pessoa clica.
 - Versão do CSS/JS: o build põe sozinho `?v=<hash>` no `main.css` e `main.js` (não precisa trocar à mão).
 - Fotos que ainda não existem com `onerror="this.onerror=null;this.src='OUTRA.jpg'"`: o build já aponta para a substituta.
 - Blog (`www.strahl.com/blog/`): cada post é um arquivo `blog-fonte/posts/SLUG.html` (cabeçalho com titulo,
@@ -79,7 +86,7 @@ Novas páginas devem:
 ## Contexto do produto
 STRAHL é fabricante brasileiro de materiais elétricos industriais.
 Linha Cekton = plugues e tomadas industriais (principal linha do site).
-3076/CK = plugue 16A 2P+T · 4079/CK = plugue 125A 3P+T Alta Corrente · 5276/CK = plugue 32A 3P+N+T.
+3076/CK = plugue 16A 2P+T · 4079/CK = plugue 16A 3P+T (9h, 220-240V) · 5276/CK = plugue 32A 3P+N+T.
 
 ---
 

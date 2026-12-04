@@ -26,6 +26,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - name: Instalar Pillow (gera as fotos WebP)
+        run: pip install pillow
       - name: Gerar o site e conferir links e imagens
         run: python3 tools/build_urls.py teste
       - uses: actions/upload-pages-artifact@v3

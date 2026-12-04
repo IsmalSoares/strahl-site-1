@@ -233,7 +233,7 @@ open(os.path.join(OUT, '.nojekyll'), 'w').close()
 if MODO == 'producao':
     saida.htaccess(OUT, REDIRECIONA, DOMINIO)
 
-saida.ajustar_html(OUT)
+saida.ajustar_html(OUT, saida.otimizar_imagens(OUT))
 problemas = saida.verificar(OUT, BASE, EXT)
 if problemas:
     print(f'ERRO: {len(problemas)} link(s) ou imagem(ns) quebrado(s). Corrigir antes de publicar:')

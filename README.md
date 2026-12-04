@@ -18,6 +18,8 @@ Não usa banco de dados nem PHP.
 
 ## Do ajuste à publicação
 
+Uma vez só, no computador: `pip3 install pillow` (o build usa para gerar as fotos em WebP, mais leves).
+
 1. **Editar** as fontes.
 2. **Testar no computador**
    ```bash

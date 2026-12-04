@@ -658,3 +658,15 @@ function dsSetImgCustom(imgId, thumb, src) {
     var btn = Array.prototype.find.call(document.querySelectorAll('.blog-filtro'), function(b) { return b.getAttribute('data-cat') === cat; });
     if (btn) blogFiltro(btn);
   });
+
+// Vídeo do YouTube: o build troca o <iframe> por uma capa (.yt-facade); o vídeo só carrega no clique
+document.addEventListener('click', function (e) {
+  var capa = e.target.closest && e.target.closest('.yt-facade');
+  if (!capa) return;
+  var f = document.createElement('iframe');
+  f.src = 'https://www.youtube-nocookie.com/embed/' + capa.getAttribute('data-yt') + '?autoplay=1&rel=0';
+  f.title = capa.getAttribute('data-titulo') || 'Vídeo STRAHL';
+  f.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture';
+  f.allowFullscreen = true;
+  capa.replaceWith(f);
+});
