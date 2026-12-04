@@ -2759,3 +2759,7 @@ a.nav-link { text-decoration: none; }
 .yt-play::after { content: ""; position: absolute; left: 27px; top: 14px; border-style: solid; border-width: 10px 0 10px 18px; border-color: transparent transparent transparent #fff; }
 .yt-facade:hover .yt-play, .yt-facade:focus-visible .yt-play { transform: scale(1.08); }
 .yt-facade:focus-visible { outline: 3px solid #2e6da4; outline-offset: 2px; }
+
+/* Selo 40 anos em imagem (assets/images/selos/): mesmo espaço de 132x132 do selo antigo em CSS */
+.lr-warranty-seal--img { border: 0; border-radius: 0; }
+.lr-warranty-seal--img img { width: 132px; height: 132px; object-fit: contain; display: block; }
